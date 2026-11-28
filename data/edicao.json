@@ -1,12 +1,12 @@
 {
  "data": "Sábado, 28 de novembro de 2026",
- "edicao": "Edição da manhã",
- "atualizado": "28/11/2026 · 07h04 (Brasília)",
- "proxima": "Próxima atualização: 12h30",
- "mercado_hora": "Cotações de 18h46",
+ "edicao": "Edição do meio-dia",
+ "atualizado": "28/11/2026 · 12h32 (Brasília)",
+ "proxima": "Próxima atualização: 19h",
+ "mercado_hora": "Cotações de 06h22 (bitcoin) e fechamento de sexta (B3)",
  "mercado": [
   {
-   "nome": "Ibovespa · fechamento sex 27/11",
+   "nome": "Ibovespa · fechamento sex 27/11 (sem pregão no sábado)",
    "valor": "176.573 pts",
    "var": "-0,13%",
    "dir": "down"
@@ -14,32 +14,32 @@
   {
    "nome": "Dólar · fechamento sex 27/11",
    "valor": "R$ 5,51",
-   "var": "-3,99%",
+   "var": "-7,07% na semana",
    "dir": "down"
   },
   {
-   "nome": "Ibovespa na semana · B3",
-   "valor": "+6,13%",
-   "var": "melhor semana desde o 1º turno",
-   "dir": "up"
+   "nome": "Euro comercial · fechamento sex 27/11",
+   "valor": "R$ 6,03",
+   "var": "-4,31%",
+   "dir": "down"
   },
   {
-   "nome": "Selic · Copom de 4/11",
-   "valor": "13,75% a.a.",
-   "var": "mantida",
-   "dir": ""
+   "nome": "Bitcoin · sáb 06h22",
+   "valor": "US$ 59.557",
+   "var": "-3,4% em 24h",
+   "dir": "down"
   },
   {
-   "nome": "Desemprego · trimestre até out. · IBGE",
-   "valor": "5,1%",
-   "var": "menor da série",
-   "dir": ""
+   "nome": "DI jan/2030 · fechamento sex 27/11",
+   "valor": "13,785%",
+   "var": "ante 14,577%",
+   "dir": "down"
   }
  ],
  "agenda": [
   {
    "hora": "Sáb 28/11 · 15h",
-   "txt": "Classificação do GP do Catar de Fórmula 1, em Lusail",
+   "txt": "Classificação do GP do Catar de Fórmula 1; a corrida é domingo, às 13h",
    "cat": "esporte"
   },
   {
@@ -49,17 +49,17 @@
   },
   {
    "hora": "Sáb 28/11 · 21h",
-   "txt": "Botafogo x Bahia, no Nilton Santos, pela 37ª rodada do Brasileirão",
+   "txt": "Botafogo x Bahia, no Nilton Santos, abre a 37ª rodada do Brasileirão",
    "cat": "esporte"
   },
   {
    "hora": "Dom 29/11",
-   "txt": "Espanha vota em eleições gerais antecipadas",
+   "txt": "Espanha vota em eleições gerais antecipadas; Mega-Sena sorteia R$ 82 milhões às 11h",
    "cat": "mundo"
   },
   {
-   "hora": "Dom 29/11 · 13h",
-   "txt": "GP do Catar de Fórmula 1, penúltima etapa da temporada",
+   "hora": "Dom 29/11 · 18h30",
+   "txt": "Inter x Bragantino, Corinthians x Grêmio e Mirassol x Athletico-PR na briga contra a queda",
    "cat": "esporte"
   },
   {
@@ -162,15 +162,20 @@
  ],
  "manchete": {
   "kicker": "Libertadores",
-  "titulo": "Palmeiras e Estudiantes decidem a Libertadores hoje, às 17h, em Montevidéu; Verdão busca o tetra",
-  "resumo": "A final em jogo único no Estádio Centenário opõe o Palmeiras, três vezes campeão, ao Estudiantes, que tem quatro títulos. Montevidéu espera de 50 mil a 60 mil visitantes, e a partida tem transmissão de Globo, ESPN, GE TV e Disney+.",
-  "entenda": "O Palmeiras chegou à decisão depois de eliminar o Fluminense nos pênaltis, e o Estudiantes tirou o Flamengo, também nas cobranças, após dois empates sem gols. Os dois clubes se reencontram 58 anos depois da final de 1968, vencida pelos argentinos. Abel Ferreira deve definir entre Piquerez, que se recupera de lesão, e Arthur, e entre Vitor Roque e Maurício no ataque; o técnico Alexander Medina não terá o volante Baltasar Rodríguez, suspenso, nem Gabriel Neves. Com hotéis lotados em Montevidéu, parte das torcidas se hospedou em Punta del Este e Colônia, e o aeroporto de Carrasco prevê mais de 30 voos fretados. Uma vitória brasileira desempata a disputa histórica entre Brasil e Argentina, hoje com 25 títulos cada.",
+  "titulo": "Palmeiras e Estudiantes decidem a Libertadores às 17h, em Montevidéu; Piquerez treina sem limitação e Paulinho está fora",
+  "resumo": "A final em jogo único no Estádio Centenário opõe o Palmeiras, três vezes campeão, ao Estudiantes, dono de quatro títulos. O Verdão fez o último treino na sexta e deve ter Piquerez e Murilo, enquanto Paulinho, com lesão na panturrilha, não joga.",
+  "entenda": "O Palmeiras chegou à decisão depois de eliminar o Fluminense nos pênaltis, e o Estudiantes tirou o Flamengo, também nas cobranças. Os dois clubes se reencontram 58 anos depois da final de 1968, vencida pelos argentinos. A provável escalação de Abel Ferreira, segundo a CNN Brasil, tem Carlos Miguel; Giay, Gustavo Gómez, Murilo e Piquerez; Marlon Freitas e Andreas Pereira (ou Lucas Evangelista); Jhon Arias, Flaco López e Vitor Roque. O Estudiantes não terá o volante Baltasar Rodríguez, suspenso. O venezuelano Jesús Valenzuela apita a partida, que tem transmissão de Globo, ESPN, GE TV e Disney+. Uma vitória brasileira desempata a disputa histórica entre Brasil e Argentina, hoje com 25 títulos cada.",
   "fatos": [
-   "Jogo único às 17h (Brasília), no Estádio Centenário, em Montevidéu",
+   "Jogo único às 17h (Brasília), no Estádio Centenário, em Montevidéu, com arbitragem de Jesús Valenzuela (VEN)",
    "Palmeiras tem três títulos (1999, 2020 e 2021); Estudiantes tem quatro (1968, 1969, 1970 e 2009)",
    "Conmebol estima impacto de cerca de US$ 70 milhões na economia local"
   ],
   "fontes": [
+   {
+    "n": "CNN Brasil",
+    "u": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/veja-a-provavel-escalacao-do-palmeiras-para-a-final-contra-o-estudiantes/",
+    "d": "Último treino e escalação"
+   },
    {
     "n": "Terra",
     "u": "https://www.terra.com.br/parceiros/woo-magazine/palmeiras-e-estudiantes-disputam-a-final-da-libertadores-neste-sabado-veja-escalacoes,80c22ce19f6d3a8c6a78ecf6d580991e8f6k88t6.html",
@@ -195,11 +200,6 @@
     "n": "Gazeta Esportiva",
     "u": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-x-estudiantes-final-libertadores-2026/",
     "d": "Histórico do confronto"
-   },
-   {
-    "n": "CNN Brasil",
-    "u": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/libertadores-da-america/palmeiras-e-estudiantes-revivem-decisao-de-1968-na-final-da-libertadores/",
-    "d": "Reencontro de 1968"
    }
   ]
  },
@@ -208,8 +208,24 @@
    "id": "politica",
    "nome": "Política",
    "cor": "--pol",
-   "nota": "Casa Civil, transição na Fazenda e saúde de Bolsonaro",
+   "nota": "Esplanada de Lula 4, reações a Trabuco e saúde de Bolsonaro",
    "itens": [
+    {
+     "kicker": "Novo governo",
+     "quando": "Hoje",
+     "titulo": "Alckmin é cotado para a nova pasta da Segurança Pública e Gleisi para a Secom; novos nomes podem sair antes da cúpula do Mercosul",
+     "resumo": "Com Trabuco confirmado na Fazenda e Camilo Santana encaminhado para a Casa Civil, o vice-presidente Geraldo Alckmin (PSB) deve comandar o futuro Ministério da Segurança Pública, segundo fontes ouvidas pela Reuters, mas não houve anúncio oficial. Bruno Moretti (Planejamento) e Alexandre Padilha (Saúde) tendem a ficar, e Gleisi Hoffmann (PT) é discutida para a Secom. Novos anúncios podem vir antes da cúpula do Mercosul em Montevidéu, em 3 e 4 de dezembro.",
+     "fontes": [
+      {
+       "n": "Revista Fórum (Reuters, Band)",
+       "u": "https://revistaforum.com.br/politica/esplanada-dos-ministerios-lula-4"
+      },
+      {
+       "n": "SBT News",
+       "u": "https://sbtnews.sbt.com.br/colunas/coluna-do-tulio/camilo-santana-e-informado-que-sera-ministro-da-casa-civil"
+      }
+     ]
+    },
     {
      "kicker": "Novo governo",
      "quando": "Hoje",
@@ -254,15 +270,15 @@
      "lados": [
       {
        "quem": "Governistas e cúpula do Congresso",
-       "txt": "Alckmin falou em excelente notícia; Alcolumbre e Motta disseram receber o anúncio com otimismo, e Camilo Santana chamou a decisão de acertada."
+       "txt": "Alckmin falou em excelente notícia, Alcolumbre e Motta desejaram êxito, e Edinho Silva, presidente do PT, e Helder Barbalho (MDB) chamaram a escolha de acerto."
       },
       {
        "quem": "Críticos na esquerda",
-       "txt": "Lindbergh Farias e Carlos Zarattini (PT) cobraram posição sobre juros e investimento; deputados do PSOL como Glauber Braga e Sâmia Bomfim viram mau sinal para a área social."
+       "txt": "Lindbergh Farias (PT) lembrou a passagem de Joaquim Levy pela Fazenda, Carlos Zarattini (PT) cobrou posição sobre juros, e deputados do PSOL como Glauber Braga e Sâmia Bomfim criticaram a ida de um banqueiro para a pasta."
       },
       {
        "quem": "Oposição",
-       "txt": "Flávio Bolsonaro e Sóstenes Cavalcante (PL) apontaram contradição com o discurso da campanha; Nikolas Ferreira desejou sucesso e disse ver reconhecimento da necessidade de conter gastos."
+       "txt": "Flávio Bolsonaro e Sóstenes Cavalcante (PL) disseram que Lula contrariou o discurso de campanha; Nikolas Ferreira (PL) desejou sucesso ao ministro, e Kim Kataguiri (Missão) também criticou a escolha."
       }
      ],
      "fontes": [
@@ -281,6 +297,10 @@
       {
        "n": "Congresso em Foco",
        "u": "https://www.congressoemfoco.com.br/noticia/131946/parlamentares-e-autoridades-reagem-a-escolha-de-trabuco-para-a-fazenda"
+      },
+      {
+       "n": "Terra",
+       "u": "https://www.terra.com.br/noticias/brasil/politica/saiba-como-esquerda-e-direita-reagiram-a-trabuco-no-ministerio-da-fazenda,ab2b8737c528fc0ba783986a996fc7f8ev8404mb.html"
       }
      ]
     },
@@ -311,36 +331,6 @@
        "u": "https://www.metropoles.com/brasil/bolsonaro-tem-melhora-clinica-mas-segue-sem-previsao-de-alta-diz-boletim"
       }
      ]
-    },
-    {
-     "kicker": "Câmara",
-     "quando": "26/11",
-     "titulo": "PL, maior bancada da Câmara, segue sem decidir se lança candidato contra a reeleição de Hugo Motta",
-     "resumo": "Com 121 deputados, o partido avalia três caminhos para a eleição de 1º de fevereiro: candidato próprio, apoio a Motta (Republicanos-PB) ou candidatura com bancada liberada. O presidente da sigla, Valdemar Costa Neto, faz consultas reservadas, e a tendência é de divisão até a votação.",
-     "lados": [
-      {
-       "quem": "Ala por candidato próprio",
-       "txt": "Sóstenes Cavalcante e deputados mais jovens, como Lucas Pavanato, defendem lançar um nome do PL e dizem que Motta não cumpriu acordos com a direita."
-      },
-      {
-       "quem": "Ala pragmática",
-       "txt": "Deputados mais experientes alertam que ficar fora do bloco de Motta pode custar ao partido cargos na Mesa Diretora e o comando de comissões."
-      }
-     ],
-     "fontes": [
-      {
-       "n": "TV Sim Brasil (CNN)",
-       "u": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/11/26/pl-ainda-nao-decide-disputa-presidencia-camara-motta"
-      },
-      {
-       "n": "CNN Brasil",
-       "u": "https://www.cnnbrasil.com.br/politica/pl-deve-apoiar-reeleicao-de-hugo-na-camara-e-insistira-em-aliado-no-senado/"
-      },
-      {
-       "n": "Metrópoles",
-       "u": "https://www.metropoles.com/brasil/pavanato-diz-que-motta-traiu-direita-e-nao-tera-o-apoio-do-pl-a-reeleicao"
-      }
-     ]
     }
    ]
   },
@@ -348,13 +338,13 @@
    "id": "economia",
    "nome": "Economia",
    "cor": "--eco",
-   "nota": "Semana do câmbio, Black Friday e tarifas",
+   "nota": "Sábado sem pregão: balanço da semana do câmbio e queda das criptomoedas",
    "itens": [
     {
      "kicker": "Mercado",
-     "quando": "Ontem",
-     "titulo": "Dólar fecha a R$ 5,51 e acumula queda de mais de 7% na semana; Ibovespa termina sexta estável",
-     "resumo": "No primeiro pregão após a confirmação de Luiz Carlos Trabuco na Fazenda, a moeda americana caiu quase 4%. A bolsa chegou a 183,6 mil pontos pela manhã, mas a queda de Petrobras e Vale levou o índice a fechar em baixa de 0,13%, com alta de 6,13% na semana.",
+     "quando": "Hoje",
+     "titulo": "Sem pregão no sábado, mercado faz as contas da semana: dólar cai 7,07%, a maior queda semanal desde 2008",
+     "resumo": "A moeda americana, que abriu a semana a R$ 5,92, fechou a sexta a R$ 5,51 depois da confirmação de Luiz Carlos Trabuco na Fazenda; os juros futuros também recuaram, com o DI para 2030 a 13,785%. O Ibovespa fechou a sexta com leve baixa de 0,13%, pressionado por Petrobras e Vale, mas subiu 6,13% na semana. Um operador do banco BS2 vê espaço para o dólar ir a R$ 5,40 ou R$ 5,45 nas próximas semanas; em novembro, a moeda ainda acumula alta de 1,31%.",
      "foto": {
       "src": "fotos/real.jpg",
       "credito": "José Cruz/Agência Brasil (arquivo)"
@@ -371,6 +361,34 @@
       {
        "n": "Bloomberg Línea",
        "u": "https://www.bloomberglinea.com.br/brasil/ibovespa-corrige-alta-e-encerra-o-dia-em-leve-queda-dolar-recua-mais-de-7-na-semana/"
+      },
+      {
+       "n": "CNN Brasil",
+       "u": "https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-27-novembro-2026/"
+      },
+      {
+       "n": "Jovem Pan",
+       "u": "https://jovempan.com.br/economia/de-r-592-a-r-551-a-queda-do-dolar-apos-confirmacao-de-trabuco-na-fazenda/"
+      },
+      {
+       "n": "Metrópoles",
+       "u": "https://www.metropoles.com/brasil/dolar-despenca-3-e-abre-a-r-554-com-anuncio-de-trabuco-na-fazenda"
+      }
+     ]
+    },
+    {
+     "kicker": "Criptomoedas",
+     "quando": "Hoje",
+     "titulo": "Bitcoin perde a marca de US$ 60 mil e caminha para o pior mês de 2026",
+     "resumo": "Na manhã deste sábado, a criptomoeda era negociada perto de US$ 59,5 mil, com queda de 3,4% em 24 horas e de mais de 23% em novembro. Os fundos de bitcoin à vista nos EUA tiveram oito pregões seguidos de resgates, que somaram cerca de US$ 3,4 bilhões, e o ether também recuou.",
+     "fontes": [
+      {
+       "n": "BitNotícias",
+       "u": "https://bitnoticias.com.br/mercado/preco-do-bitcoin-hoje-28-de-novembro-de-2026"
+      },
+      {
+       "n": "Boca",
+       "u": "https://boca.com.br/economia/criptomoedas/bitcoin-abaixa-etf-outflows"
       }
      ]
     },
@@ -438,26 +456,6 @@
        "u": "https://www.seudinheiro.com/2026/internacional/eua-propoem-tarifa-adicional-sobre-acucar-brasileiro-e-sobretaxa-de-10-para-aeronaves-pads/"
       }
      ]
-    },
-    {
-     "kicker": "Comércio exterior",
-     "quando": "26/11",
-     "titulo": "Governo acusa Macron de desinformação após presidente francês chamar carne brasileira de ‘dopada’",
-     "resumo": "Em nota conjunta, os ministérios da Agricultura e das Relações Exteriores disseram que a declaração, feita a agricultores em Paris, tem motivação política e protecionista e lembraram que o Brasil vende carne para 177 mercados. A Abiec citou auditoria europeia favorável aos controles brasileiros. A UE restringe desde setembro a carne do Brasil por regras sobre antimicrobianos.",
-     "fontes": [
-      {
-       "n": "Metrópoles",
-       "u": "https://www.metropoles.com/brasil/brasil-rebate-macron-apos-presidente-chamar-carne-brasileira-de-dopada"
-      },
-      {
-       "n": "CNN Portugal (Lusa)",
-       "u": "https://cnnportugal.iol.pt/carne-brasileira/emmanuel-macron/governo-brasileiro-critica-macron-por-classificar-carne-brasileira-como-dopada-e-acusa-franca-de-desinformacao/20261127/6b091f230cf294b9345ebe80"
-      },
-      {
-       "n": "BP Money",
-       "u": "https://bpmoney.com.br/agro/brasil-rebate-macron-carne-dopada-mercosul-protecionismo/"
-      }
-     ]
     }
    ]
   },
@@ -465,13 +463,13 @@
    "id": "brasil",
    "nome": "Brasil",
    "cor": "--bra",
-   "nota": "Temporais, violência em SP e pane digital",
+   "nota": "Alerta de temporais, violência em SP e Mega-Sena acumulada",
    "itens": [
     {
      "kicker": "Clima",
      "quando": "Hoje",
-     "titulo": "Novembro termina com alerta de temporais; oito estados podem ter mais de 200 mm de chuva até segunda",
-     "resumo": "A previsão indica chuva forte neste sábado no leste do Paraná e numa faixa do litoral paulista até o Acre, e instabilidade no domingo e na segunda no Sudeste, Centro-Oeste e Norte. Na Grande São Paulo, o acumulado pode ficar entre 110 e 215 mm. Em Belo Horizonte, onde a regional Centro-Sul já passou de 168% da média do mês, a Defesa Civil previa chuva fraca na madrugada.",
+     "titulo": "Inmet mantém alerta de chuva forte, raios e granizo em São Paulo neste sábado; oito estados podem ter mais de 200 mm até segunda",
+     "resumo": "A capital paulista e Guarulhos estão sob alerta amarelo para chuva intensa, e o risco de temporais segue no domingo; no Rio, a previsão é de céu carregado e chuva em vários períodos, e Mato Grosso combina temporais com calor de até 37 °C. Na Grande São Paulo, o acumulado até segunda pode ficar entre 110 e 215 mm, e a instabilidade se estende ao Centro-Oeste e ao Norte.",
      "foto": {
       "src": "https://imagens.ebc.com.br/mkkkb_6IiPWVr4nQg-p5WTqirag=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/tnrgo_abr_130220193111.jpg?itok=zxp2ihDE",
       "credito": "Tânia Rêgo/Agência Brasil (arquivo)"
@@ -492,6 +490,18 @@
       {
        "n": "Sim Notícias (CNN Brasil)",
        "u": "https://simnoticias.com.br/cnn-brasil/fim-de-semana-deve-ser-marcado-por-temporais-em-grande-parte-do-brasil/"
+      },
+      {
+       "n": "Mix Vale",
+       "u": "https://www.mixvale.com.br/2026/11/28/alerta-de-chuva-forte-raios-e-granizo-atinge-sao-paulo-sp-neste-sabado-e-mantem-risco-no-fim-de-semana/"
+      },
+      {
+       "n": "NC News",
+       "u": "https://ncnews.com.br/2026/11/28/previsao-tempo-rio-de-janeiro-sabado-28-novembro/"
+      },
+      {
+       "n": "Cenário MT",
+       "u": "https://cenariomt.com.br/mato-grosso/previsao-do-tempo-em-mato-grosso-chuva-forte-risco-de-temporais-e-calor-de-ate-37-c-marcam-o-fim-de-semana/"
       }
      ]
     },
@@ -528,6 +538,22 @@
      ]
     },
     {
+     "kicker": "Loterias",
+     "quando": "Hoje",
+     "titulo": "Mega-Sena acumula e sorteia R$ 82 milhões no domingo; apostas vão até as 22h deste sábado",
+     "resumo": "O concurso 3.092 será sorteado às 11h, no Espaço da Sorte, em São Paulo, depois de nenhuma aposta acertar as seis dezenas no último sorteio. A aposta simples custa R$ 6 nas lotéricas ou nos canais digitais da Caixa.",
+     "foto": {
+      "src": "https://imagens.ebc.com.br/FHmy3erv9J18ISJ-_eyiD5qmOhw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/mcamg_abr_08052019_8678_1.jpg?itok=TnVYABtq",
+      "credito": "Marcelo Camargo/Agência Brasil (arquivo)"
+     },
+     "fontes": [
+      {
+       "n": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/mega-sena-sorteia-premio-de-r-82-milhoes-neste-domingo"
+      }
+     ]
+    },
+    {
      "kicker": "Investigação",
      "quando": "26/11",
      "titulo": "Operação contra o Grupo Fictor bloqueia até R$ 4,3 bilhões de 233 investigados em São Paulo",
@@ -553,13 +579,13 @@
    "id": "mundo",
    "nome": "Mundo",
    "cor": "--int",
-   "nota": "Drones sobre Moscou, eleição espanhola e acidente no Peru",
+   "nota": "Drones sobre Moscou, protestos na Albânia e eleição espanhola",
    "itens": [
     {
      "kicker": "Ucrânia",
      "quando": "Hoje",
      "titulo": "Rússia diz ter derrubado 1.246 drones ucranianos em uma noite; 462 foram lançados contra a região de Moscou",
-     "resumo": "Segundo o Ministério da Defesa russo, os ataques da noite de sexta para sábado atingiram 16 regiões, e o prefeito Sergei Sobianin disse que 123 aparelhos foram destruídos perto da capital. Canais no Telegram relataram ataques a uma estação de bombeamento de petróleo em Samara e a uma refinaria em Rostov; o governador de Samara diz que a defesa repeliu a ofensiva, e duas pessoas morreram em Kursk. Do lado ucraniano, ataques russos deixaram ao menos um morto em Zaporíjia e dezenas de feridos em Dnipropetrovsk, Kharkiv e Poltava.",
+     "resumo": "Segundo o Ministério da Defesa russo, os ataques da noite de sexta para sábado atingiram 16 regiões, e o prefeito Sergei Sobianin disse que 123 aparelhos foram destruídos perto da capital. Canais no Telegram relataram ataques a uma estação de bombeamento de petróleo em Samara e a uma refinaria em Rostov; o governador de Samara diz que a defesa repeliu a ofensiva, e duas pessoas morreram em Kursk. Do lado ucraniano, ataques russos deixaram ao menos um morto em Zaporíjia e dezenas de feridos em Dnipropetrovsk, Kharkiv e Poltava. Em Kiev, o grupo estatal Brave1 afirmou que um sistema a laser derrubou pela primeira vez um drone russo a jato, mas ressalvou que a tecnologia ainda não está pronta para uso em larga escala.",
      "fontes": [
       {
        "n": "Executive Digest (Lusa)",
@@ -576,6 +602,34 @@
       {
        "n": "112 Ucrânia",
        "u": "https://112.ua/en/rosijski-ataki-28-listopada-postrazdali-v-dnipropetrovskij-harkivskij-zaporizkij-i-poltavskij-oblastah-201182"
+      },
+      {
+       "n": "O Povo (AFP)",
+       "u": "https://www.opovo.com.br/noticias/mundo/2026/11/28/russia-afirma-que-derrubou-mais-de-1-200-drones-lancados-pela-ucrania.html"
+      },
+      {
+       "n": "Euronews",
+       "u": "https://pt.euronews.com/2026/11/28/russia-reporta-abate-de-centenas-de-drones-ucrania-utiliza-arma-laser-contra-aparelho-russ"
+      }
+     ]
+    },
+    {
+     "kicker": "Albânia",
+     "quando": "Hoje",
+     "titulo": "Protesto pela renúncia do premiê Edi Rama termina em confronto com a polícia em Tirana",
+     "resumo": "Milhares de pessoas foram às ruas no aniversário de 114 anos da independência; grupos mascarados quebraram janelas de ministérios e lançaram coquetéis molotov, e a polícia respondeu com gás lacrimogêneo e jatos d'água, segundo a AP. Os protestos começaram em maio contra um resort de luxo na costa sul ligado a uma empresa de Jared Kushner e ganharam a adesão de estudantes em setembro.",
+     "fontes": [
+      {
+       "n": "Tribuna do Sertão (AP)",
+       "u": "https://www.tribunadosertao.com.br/internacional/2026/11/28/1032198-confrontos-eclodem-na-capital-da-albania-enquanto-manifestantes-exigem-a-renuncia-do-primeiro-ministro-edi-rama"
+      },
+      {
+       "n": "Beloud",
+       "u": "https://www.beloud.com/news/149740275"
+      },
+      {
+       "n": "Agora Litoral",
+       "u": "https://agoralitoral.com.br/2026/11/28/confrontos-entre-policia-e-manifestantes-marcam-protesto-na-albania/"
       }
      ]
     },
@@ -583,7 +637,7 @@
      "kicker": "Espanha",
      "quando": "Hoje",
      "titulo": "Espanha vota amanhã com PP à frente na maioria das pesquisas e Vox em alta",
-     "resumo": "A média compilada pelo El País dá 31,4% ao PP de Alberto Núñez Feijóo, 29,1% ao PSOE de Pedro Sánchez e 17,9% ao Vox, e projeções indicam que a direita pode somar maioria de 176 das 350 cadeiras. O CIS, instituto oficial, aponta o PSOE à frente, com 34,4%. A eleição foi antecipada após derrota do governo no Congresso em outubro, e a divulgação de pesquisas está proibida desde 24 de novembro.",
+     "resumo": "A média compilada pelo El País dá 31,4% ao PP de Alberto Núñez Feijóo, 29,1% ao PSOE de Pedro Sánchez e 17,9% ao Vox; a vantagem do PP caiu de quase 6 para pouco mais de 2 pontos. O CIS, instituto oficial, aponta o PSOE à frente, com 34,4%. O PP apresentou queixa à Junta Eleitoral sobre o voto pelo correio, que teve mais de 1 milhão de pedidos aceitos.",
      "lados": [
       {
        "quem": "PP e Vox",
@@ -610,6 +664,10 @@
       {
        "n": "IstoÉ Dinheiro",
        "u": "https://istoedinheiro.com.br/eleicoes-espanha-2026-pesquisas-pp-psoe-vox"
+      },
+      {
+       "n": "Exame",
+       "u": "https://exame.com/mundo/quem-vai-vencer-as-eleicoes-da-espanha-veja-o-que-as-pesquisas-indicam/"
       }
      ]
     },
@@ -652,30 +710,6 @@
        "u": "https://observador.pt/2026/11/26/orcamento-da-uniao-europeia-italia-ve-acordo-sobre-orcamento-a-anos-luz-hungria-sem-esperanca-de-fecha-lo-este-ano/"
       }
      ]
-    },
-    {
-     "kicker": "Estados Unidos",
-     "quando": "Ontem",
-     "titulo": "Após tempestades no feriado de Ação de Graças, centésimo desfile da Macy's ocorre hoje em Nova York",
-     "resumo": "O desfile foi transferido de quinta para este sábado por causa do vento sobre os balões, depois de temporais que deixaram 600 mil clientes sem luz e puseram Nova Jersey e partes de Nova York em estado de emergência. Mais de 1.500 voos foram cancelados ou atrasados no feriado.",
-     "fontes": [
-      {
-       "n": "Euronews",
-       "u": "https://pt.euronews.com/2026/11/27/tempestades-no-dia-de-acao-de-gracas-inundam-costas-dos-eua-e-perturbam-viagens"
-      },
-      {
-       "n": "DNoticias (Lusa)",
-       "u": "https://www.dnoticias.pt/2026/11/26/514438-tempestades-afectam-mais-de-1500-voos-nos-eua-e-deixam-600-mil-sem-electricidade/"
-      },
-      {
-       "n": "Correio da Manhã",
-       "u": "https://www.cmjornal.pt/mundo/detalhe/tempestades-afetam-mais-de-1-500-voos-e-deixam-600-mil-clientes-sem-eletricidade-nos-eua"
-      },
-      {
-       "n": "EFE (Infobae)",
-       "u": "https://www.infobae.com/america/agencias/2026/11/27/temas-del-dia-de-efe-internacional-del-viernes-27-de-noviembre-1200-gmt/"
-      }
-     ]
     }
    ]
   },
@@ -683,8 +717,60 @@
    "id": "esporte",
    "nome": "Esporte",
    "cor": "--esp",
-   "nota": "Dia de final, Cruzeiro em 3º e despedida de Márquez",
+   "nota": "Dia de final, briga contra a queda e grid no Catar",
    "itens": [
+    {
+     "kicker": "Brasileirão",
+     "quando": "Hoje",
+     "titulo": "Botafogo recebe o Bahia às 21h e pode garantir a permanência; Inter corre risco de queda no domingo",
+     "resumo": "O Botafogo, 14º com 43 pontos, pode assegurar a permanência se vencer o Bahia, 6º com 54, no Nilton Santos; Ramon Abatti Abel apita, com transmissão do Premiere. No domingo, Inter (38), Corinthians, Grêmio e Mirassol (41) jogam pelas vagas restantes fora do rebaixamento, com Inter x Bragantino, Corinthians x Grêmio e Mirassol x Athletico-PR às 18h30; Remo e Chapecoense já caíram. A última rodada é na quarta (2).",
+     "fontes": [
+      {
+       "n": "Piauí Hoje",
+       "u": "https://piauihoje.com/noticias/esportes/brasileirao-botafogo-e-bahia-duelam-hoje-veja-a-classificacao-472585.html"
+      },
+      {
+       "n": "Terra",
+       "u": "https://www.terra.com.br/esportes/futebol/final-da-libertadores-e-37-rodada-do-brasileirao-agitam-o-fim-de-semana-esportivo,4bb0f84f05c8290cfebaa8139a6957c1vsiu8q50.html"
+      },
+      {
+       "n": "BNews",
+       "u": "https://www.bnews.com.br/noticias/esporte/botafogo-x-bahia-onde-assistir-arbitragem-e-provaveis-escalacoes-do-confronto-da-penultima-rodada-do-brasileirao.html"
+      },
+      {
+       "n": "Gazeta Esportiva",
+       "u": "https://www.gazetaesportiva.com/times/botafogo/botafogo-x-bahia-pelo-brasileirao-onde-assistir-estatisticas-historico-e-provaveis-escalacoes/"
+      },
+      {
+       "n": "Canal GOAT",
+       "u": "https://canalgoat.com.br/noticias/brasileirao-serie-a/botafogo-x-bahia-abre-o-fim-de-semana-da-37-rodada-domingo-pode-selar-o-rebaixamento-do-internacional.html"
+      }
+     ]
+    },
+    {
+     "kicker": "Fórmula 1",
+     "quando": "Hoje",
+     "titulo": "Classificação do GP do Catar é às 15h; Mercedes dominou a sexta e Bortoleto quer mais ritmo",
+     "resumo": "Kimi Antonelli liderou os dois treinos livres de sexta, com George Russell em segundo, e Gabriel Bortoleto foi 11º nas duas sessões, à frente do companheiro Nico Hülkenberg; Rafael Câmara, da Haas, ficou entre 15º e 17º. A corrida, penúltima da temporada, é no domingo, às 13h. Max Verstappen lidera o campeonato com 304 pontos, contra 267 de Lewis Hamilton.",
+     "fontes": [
+      {
+       "n": "F1Mania",
+       "u": "https://www.f1mania.net/f1/f1-bortoleto-destaca-sessao-de-classificacao-como-decisiva-para-a-audi/"
+      },
+      {
+       "n": "Super Rádio Tupi",
+       "u": "https://www.tupi.fm/sentinelas/f1-mercedes-domina-sexta-no-catar-e-brasileiros-superam-seus-companheiros/"
+      },
+      {
+       "n": "Grande Prêmio",
+       "u": "https://grandepremio.com/br/f1/bortoleto-destaca-dia-positivo-no-catar-mas-ve-audi-um-pouco-atras-da-racing-bulls"
+      },
+      {
+       "n": "Canal GOAT",
+       "u": "https://canalgoat.com.br/noticias/formula-1/gp-do-catar-mercedes-domina-a-sexta-feira-bortoleto-e-11-e-a-classificacao-define-o-grid-as-15h.html"
+      }
+     ]
+    },
     {
      "kicker": "Brasileirão",
      "quando": "Ontem",
@@ -706,26 +792,6 @@
       {
        "n": "Campo Grande News",
        "u": "https://www.campograndenews.com.br/esportes/cruzeiro-vence-fluminense-no-maracana-e-garante-3o-lugar-no-brasileirao"
-      }
-     ]
-    },
-    {
-     "kicker": "Brasileirão",
-     "quando": "Hoje",
-     "titulo": "Botafogo recebe o Bahia às 21h e pode garantir a permanência; Inter corre risco de queda no domingo",
-     "resumo": "O Botafogo, 14º com 43 pontos, assegura vaga na próxima Série A se vencer no Nilton Santos, enquanto o Bahia, 6º, mira a Libertadores. No domingo, Inter (38), Corinthians, Grêmio e Mirassol (41) jogam pelas duas vagas restantes fora do rebaixamento; Remo e Chapecoense já caíram, e o campeão Flamengo visita o Coritiba às 16h. A última rodada é na quarta (2), com dez jogos simultâneos.",
-     "fontes": [
-      {
-       "n": "Piauí Hoje",
-       "u": "https://piauihoje.com/noticias/esportes/brasileirao-botafogo-e-bahia-duelam-hoje-veja-a-classificacao-472585.html"
-      },
-      {
-       "n": "Terra",
-       "u": "https://www.terra.com.br/esportes/futebol/final-da-libertadores-e-37-rodada-do-brasileirao-agitam-o-fim-de-semana-esportivo,4bb0f84f05c8290cfebaa8139a6957c1vsiu8q50.html"
-      },
-      {
-       "n": "BNews",
-       "u": "https://www.bnews.com.br/noticias/esporte/botafogo-x-bahia-onde-assistir-arbitragem-e-provaveis-escalacoes-do-confronto-da-penultima-rodada-do-brasileirao.html"
       }
      ]
     },
@@ -772,26 +838,6 @@
        "u": "https://www.crash.net/motogp/news/1110937/1/marc-marquez-announces-motogp-retirement-days-after-winning-2026-title"
       }
      ]
-    },
-    {
-     "kicker": "Fórmula 1",
-     "quando": "Hoje",
-     "titulo": "Classificação do GP do Catar é às 15h; Mercedes dominou a sexta e Bortoleto quer mais ritmo",
-     "resumo": "Kimi Antonelli liderou o segundo treino com George Russell em segundo, e Lando Norris foi o terceiro. Gabriel Bortoleto, 11º nas duas sessões, disse que a Audi precisa de um pouco mais de velocidade e de um acerto que poupe os pneus. A corrida, penúltima da temporada, é no domingo, às 13h.",
-     "fontes": [
-      {
-       "n": "F1Mania",
-       "u": "https://www.f1mania.net/f1/f1-bortoleto-destaca-sessao-de-classificacao-como-decisiva-para-a-audi/"
-      },
-      {
-       "n": "Super Rádio Tupi",
-       "u": "https://www.tupi.fm/sentinelas/f1-mercedes-domina-sexta-no-catar-e-brasileiros-superam-seus-companheiros/"
-      },
-      {
-       "n": "Grande Prêmio",
-       "u": "https://grandepremio.com/br/f1/bortoleto-destaca-dia-positivo-no-catar-mas-ve-audi-um-pouco-atras-da-racing-bulls"
-      }
-     ]
     }
    ]
   },
@@ -799,7 +845,7 @@
    "id": "saude",
    "nome": "Saúde",
    "cor": "--sau",
-   "nota": "Dia D da dengue e avanço da covid",
+   "nota": "Piso da enfermagem, dengue, covid e mpox",
    "itens": [
     {
      "kicker": "Dengue",
@@ -822,10 +868,22 @@
      ]
     },
     {
+     "kicker": "Enfermagem",
+     "quando": "Ontem",
+     "titulo": "Ministério da Saúde revoga portaria que reduzia repasses federais para o piso da enfermagem",
+     "resumo": "A revogação saiu em edição extra do Diário Oficial de sexta e foi assinada pelo ministro Alexandre Padilha. A norma anulada previa corte de 30% na assistência da União já em novembro, fim dos repasses em 2033 e custeio do piso pelos empregadores em novos contratos.",
+     "fontes": [
+      {
+       "n": "Cofen",
+       "u": "https://www.cofen.gov.br/ministerio-da-saude-revoga-portaria-que-reduzia-repasses-para-o-pagamento-do-piso-da-enfermagem/"
+      }
+     ]
+    },
+    {
      "kicker": "Covid-19",
      "quando": "Hoje",
      "titulo": "Covid sobe em 23 estados e no DF pela sexta semana, mas só um terço das vacinas foi aplicado",
-     "resumo": "Dos 25,7 milhões de doses distribuídas em 2026, cerca de 8,5 milhões chegaram aos braços, segundo dados do Ministério da Saúde citados pela Folha. A positividade dos testes RT-PCR subiu de 1,5% para 2,51%, e a variante PJ.2.1, monitorada pela OMS, já aparece em mais da metade das amostras do Rio. No acumulado do ano, casos e mortes seguem bem abaixo de 2025.",
+     "resumo": "Dos 25,7 milhões de doses distribuídas em 2026, cerca de 8,5 milhões chegaram aos braços, segundo dados do Ministério da Saúde citados pela Folha. A positividade dos testes RT-PCR subiu de 1,5% para 2,51%, e a variante PJ.2.1, monitorada pela OMS, já aparece em mais da metade das amostras do Rio. No acumulado do ano, casos e mortes seguem bem abaixo de 2025. Na Bahia, que está em nível baixo segundo a Fiocruz, os casos graves caíram 67% no ano.",
      "fontes": [
       {
        "n": "ICL Notícias (Folhapress)",
@@ -842,18 +900,22 @@
       {
        "n": "Farol da Bahia",
        "u": "https://www.faroldabahia.com.br/noticia/em-meio-a-alta-de-casos-de-covid-brasil-aplica-so-um-terco-das-vacinas-distribuidas-pelo-sus"
+      },
+      {
+       "n": "TV Sim Brasil (Sesab)",
+       "u": "https://tvsimbrasil.com.br/ba/bahia/saude/noticia/2026/11/28/bahia-queda-67-casos-graves-covid-19-ano"
       }
      ]
     },
     {
-     "kicker": "Orçamento",
-     "quando": "26/11",
-     "titulo": "Relatório preliminar do Orçamento de 2027 reserva R$ 272 bilhões à saúde pública",
-     "resumo": "O texto foi aprovado pela Comissão Mista de Orçamento do Congresso, segundo a Agência Senado. O valor ainda pode mudar até a votação final da lei orçamentária.",
+     "kicker": "Mpox",
+     "quando": "Hoje",
+     "titulo": "Estado do Rio chega a 475 casos confirmados de mpox; Niterói concentra metade dos registros do Leste Fluminense",
+     "resumo": "Niterói passou de 26 para 31 casos em pouco mais de uma semana, e o estado tem ainda 673 notificações em investigação e uma morte confirmada no ano. A prefeitura orienta procurar atendimento em caso de lesões na pele com febre ou ínguas; a vacinação, limitada pelas doses disponíveis, começa por pessoas com HIV e imunidade baixa.",
      "fontes": [
       {
-       "n": "Boletim Brasil e Mundo Hoje (Agência Senado)",
-       "u": "https://github.com/devops-arnaldomenezes/boletim-brasil-mundo/releases/tag/edicao-2026-11-27"
+       "n": "Cidade de Niterói",
+       "u": "https://cidadedeniteroi.com/saude/mpox-niteroi-31-casos-leste-fluminense-28-novembro/"
       }
      ]
     }
@@ -886,6 +948,10 @@
       {
        "n": "Inep",
        "u": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/noticias/enem/enem-2026-inep-libera-para-consulta-gabaritos-e-cadernos-de-questoes-do-exame"
+      },
+      {
+       "n": "Inep",
+       "u": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/noticias/enem/resultados-do-enem-serao-divulgados-em-18-de-janeiro"
       }
      ]
     },
@@ -923,8 +989,20 @@
    "id": "ciencia",
    "nome": "Ciência e tecnologia",
    "cor": "--cie",
-   "nota": "IA na medicina, chips e satélites",
+   "nota": "IA no crédito e na medicina, chips e satélites",
    "itens": [
+    {
+     "kicker": "Startups",
+     "quando": "Hoje",
+     "titulo": "NeoSpace, comprada pelo Itaú por R$ 2,9 bilhões, vence a categoria de IA do Startup Awards",
+     "resumo": "A empresa usa inteligência artificial em crédito, gestão financeira e prevenção a fraudes; a venda, anunciada em outubro, ainda depende do aval do Cade e do Banco Central. Os fundadores já tinham vendido a Zup ao mesmo banco em 2019.",
+     "fontes": [
+      {
+       "n": "TV Sim Brasil",
+       "u": "https://tvsimbrasil.com.br/brasil/negocios/noticia/2026/11/28/neospace-vence-premio-ia-venda-itau"
+      }
+     ]
+    },
     {
      "kicker": "Saúde digital",
      "quando": "Ontem",
@@ -991,8 +1069,20 @@
    "id": "cultura",
    "nome": "Cultura e entretenimento",
    "cor": "--cul",
-   "nota": "Feira do livro, streaming e festival de música",
+   "nota": "Shows do fim de semana, feira do livro e streaming",
    "itens": [
+    {
+     "kicker": "Música",
+     "quando": "Hoje",
+     "titulo": "Sábado tem Gilberto Gil com Zeca Pagodinho, Alcione e Jorge Aragão no Mineirão, e Seal e BABYMETAL em São Paulo",
+     "resumo": "Em Belo Horizonte, o encontro de sambistas com Gil começa às 20h; em São Paulo, Seal canta no Nubank Parque e o grupo japonês BABYMETAL toca no Espaço Unimed, com ingressos esgotados. Salvador recebe João Gomes, Mestrinho e Jota.pê na Fonte Nova, e no domingo Sidney Magal divide o palco com os Gipsy Kings no Rio.",
+     "fontes": [
+      {
+       "n": "Foyer",
+       "u": "https://foyer.digital/post-shows-fim-de-semana-28-29-novembro-2026.html"
+      }
+     ]
+    },
     {
      "kicker": "Livros",
      "quando": "Hoje",
@@ -1030,27 +1120,23 @@
      ]
     },
     {
-     "kicker": "Música",
+     "kicker": "Cinema",
      "quando": "26/11",
-     "titulo": "Festival de Música Rádio Nacional anuncia final em 12 de dezembro, com show de Teresa Cristina",
-     "resumo": "Dez finalistas, escolhidos entre 1.512 canções, se apresentam em 12 de dezembro na Caixa Cultural Brasília, na edição que celebra os 90 anos da emissora. A votação popular fica aberta até amanhã (29).",
-     "foto": {
-      "src": "https://imagens.ebc.com.br/B_0gmn72yapg48-8pOzw5J4DyFc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/festival_de_musica_da_radio_nacional_fm_mcajr_abr_2811214168.jpg?itok=oaG4nNxH",
-      "credito": "Marcello Casal Jr/Agência Brasil (arquivo)"
-     },
+     "titulo": "Documentário de Nathan Fielder sobre Elizabeth Holmes e quarto ‘Entrando numa Fria’ estão entre as estreias nos cinemas",
+     "resumo": "‘Tudo Pode Ser Visto’ chega com aprovação alta da crítica, e ‘Entrando numa Grande Fria’ reúne de novo Robert De Niro e Ben Stiller, agora com Ariana Grande. A semana tem ainda ‘O Ser Querido’, de Rodrigo Sorogoyen, com Javier Bardem, e sete filmes brasileiros, como o documentário sobre Dona Onete.",
      "fontes": [
       {
-       "n": "Agência Brasil",
-       "u": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-11/festival-de-musica-radio-nacional-celebra-90-anos-da-emissora-com-show"
+       "n": "Além da Tela",
+       "u": "https://alemdatela.com/estreias-nos-cinemas-nathan-fielder-fockers-4-sorogoyen-e-dona-onete-em-26-11/"
       },
       {
-       "n": "BR230",
-       "u": "https://www.br230.com.br/festival-de-musica-radio-nacional-celebra-90-anos-da-emissora-com-show/"
+       "n": "Ingresso.com",
+       "u": "https://www.ingresso.com/noticias/lista-filmes-estreias-lancamentos-cinema-mes-novembro-2026"
       }
      ]
     }
    ]
   }
  ],
- "fontes": 80
+ "fontes": 89
 }
