@@ -1,15 +1,15 @@
 {
  "data": "Domingo, 29 de novembro de 2026",
- "edicao": "Edição da manhã",
- "atualizado": "29/11/2026 · 07h25 (Brasília)",
- "proxima": "Próxima atualização: 12h30",
- "mercado_hora": "Cotações de sexta (27/11), último pregão; sem negociação na B3 no fim de semana",
+ "edicao": "Edição do meio-dia",
+ "atualizado": "29/11/2026 · 12h55 (Brasília)",
+ "proxima": "Próxima atualização: 19h",
+ "mercado_hora": "Cotações de 12h50; B3 fechada no domingo, valores da bolsa e do câmbio são do último pregão (sex 27/11)",
  "mercado": [
   {
    "nome": "Ibovespa · fechamento sex 27/11",
    "valor": "176.573 pts",
-   "var": "-0,13%",
-   "dir": "down"
+   "var": "+6% na semana",
+   "dir": "up"
   },
   {
    "nome": "Dólar · fechamento sex 27/11",
@@ -18,47 +18,53 @@
    "dir": "down"
   },
   {
-   "nome": "Euro comercial · fechamento sex 27/11",
-   "valor": "R$ 6,03",
-   "var": "-4,31%",
-   "dir": "down"
-  },
-  {
    "nome": "DI jan/2030 · fechamento sex 27/11",
    "valor": "13,785%",
    "var": "ante 14,577%",
    "dir": "down"
+  },
+  {
+   "nome": "Bitcoin · dom 12h50",
+   "valor": "≈ US$ 58,5 mil",
+   "var": "abaixo de US$ 60 mil",
+   "dir": "down"
+  },
+  {
+   "nome": "Juros nos EUA · Fed decide em 09/12",
+   "valor": "3,75% a 4%",
+   "var": "CME FedWatch aponta alta",
+   "dir": "up"
   }
  ],
  "agenda": [
   {
    "hora": "Dom 29/11 · 13h",
-   "txt": "GP do Catar de Fórmula 1; Russell larga na pole, Bortoleto em 13º e Rafael Câmara em 18º",
+   "txt": "GP do Catar de Fórmula 1; Russell larga na pole, Bortoleto em 13º",
    "cat": "esporte"
   },
   {
    "hora": "Dom 29/11 · 17h",
-   "txt": "Fecham as urnas na Espanha (21h em Madri) e começa a divulgação dos resultados provisórios",
+   "txt": "Espanha começa a divulgar resultados provisórios das eleições gerais (21h em Madri)",
    "cat": "mundo"
   },
   {
    "hora": "Dom 29/11 · 18h30",
-   "txt": "Internacional x Bragantino, Corinthians x Grêmio e Mirassol x Athletico-PR decidem a briga contra a queda",
+   "txt": "Corinthians x Grêmio, Internacional x Bragantino e Mirassol x Athletico-PR decidem a briga contra a queda",
    "cat": "esporte"
   },
   {
    "hora": "Seg 30/11",
-   "txt": "Prazo da 1ª parcela do 13º salário; Ministério do Trabalho divulga o Novo Caged de outubro",
+   "txt": "Prazo da 1ª parcela do 13º salário; Caged de outubro e boletim Focus do Banco Central",
    "cat": "economia"
   },
   {
-   "hora": "Ter 01/12 · tarde",
-   "txt": "Valdemar Costa Neto (PL) diz que será recebido por Lula no Planalto",
+   "hora": "Ter 01/12",
+   "txt": "Lula recebe Valdemar Costa Neto (PL) no Planalto para tratar dos condenados do 8 de Janeiro",
    "cat": "politica"
   },
   {
    "hora": "Qua 02/12 · 21h30",
-   "txt": "Última rodada do Brasileirão, com Santos x Botafogo e Bahia x Atlético-MG",
+   "txt": "Última rodada do Brasileirão, com Santos x Botafogo, Remo x Corinthians, Mirassol x Grêmio e Cruzeiro x Internacional",
    "cat": "esporte"
   }
  ],
@@ -155,40 +161,40 @@
   }
  ],
  "manchete": {
-  "kicker": "Brasileirão",
-  "titulo": "Botafogo perde para o Bahia em casa e entra na reta final ameaçado; Internacional pode ser rebaixado hoje",
-  "resumo": "O Bahia venceu por 2 a 1 no Nilton Santos, garantiu vaga na Libertadores e deixou o Botafogo dois pontos acima da zona de rebaixamento. Neste domingo, o Internacional, 18º colocado, precisa vencer o Bragantino no Beira-Rio para não cair já na penúltima rodada.",
-  "entenda": "Com Remo e Chapecoense já rebaixados, quatro clubes disputam as outras duas vagas da Série B entre os 41 e os 43 pontos, e o Internacional aparece logo atrás, com 38. No sábado, Rodrigo Nestor abriu o placar para o Bahia no início do jogo, Alex Telles empatou de pênalti no segundo tempo e Michel Araújo marcou o gol da vitória a cinco minutos do fim; o técnico Tite foi vaiado por parte da torcida. A rodada segue neste domingo com Corinthians x Grêmio, Mirassol x Athletico-PR e Internacional x Bragantino, todos às 18h30. Segundo as contas publicadas pela imprensa esportiva, o Internacional cai se perder e Mirassol, Corinthians e Grêmio pontuarem, ou se empatar e houver vencedor no clássico em Itaquera com vitória do Mirassol. A última rodada é na quarta-feira (2), quando o Botafogo visita o Santos.",
+  "kicker": "8 de Janeiro",
+  "titulo": "PT diz que anistia é inegociável às vésperas do encontro de Lula com Valdemar sobre condenados do 8 de Janeiro",
+  "resumo": "Lula recebe o presidente do PL na terça-feira (1º), no Planalto, para discutir a situação dos presos e condenados pelos atos de 8 de janeiro de 2023. Valdemar diz que o PL não fará oposição radical se houver acordo, enquanto o presidente do PT, Edinho Silva, afirma que o partido não aceita anistia.",
+  "entenda": "A reunião foi articulada a pedido de Valdemar Costa Neto, que procurou Edinho Silva, e o dirigente do PL afirma que Jair Bolsonaro, condenado a 27 anos e 3 meses no processo da trama golpista, autorizou a conversa e pediu que qualquer benefício alcance todos os condenados. Do lado do governo, aliados de Lula tratam o encontro como gesto de pacificação, mas o PT separa diálogo político de perdão a crimes contra o Estado Democrático de Direito; nos três indultos de Natal desde 2023, Lula deixou esses condenados de fora. A partir de fevereiro, o PL terá a maior bancada da Câmara, com 121 deputados.",
   "fatos": [
-   "Bahia 2 x 1 Botafogo: gols de Rodrigo Nestor e Michel Araújo; Alex Telles descontou de pênalti",
-   "Botafogo é o 14º, com 43 pontos; Corinthians, Grêmio e Mirassol têm 41 e o Internacional, 38",
-   "Bahia chega a 57 pontos e confirma presença na Libertadores de 2027"
+   "Encontro está marcado para terça-feira, 1º de dezembro, no Palácio do Planalto",
+   "Segundo relatório do ministro Alexandre de Moraes, 200 pessoas seguem presas pelo 8 de Janeiro: 183 em prisão definitiva e 17 em prisão processual",
+   "Valdemar fala em anistia ou indulto; Edinho Silva diz que anistia a envolvidos na trama golpista é inegociável para o PT"
   ],
   "fontes": [
    {
-    "n": "Gazeta Esportiva",
-    "u": "https://www.gazetaesportiva.com/times/botafogo/bahia-vence-botafogo-garante-libertadores-brasileirao-2026/",
-    "d": "Gols e tabela"
-   },
-   {
-    "n": "ESPN",
-    "u": "https://www.espn.com.br/futebol/brasileirao/artigo/_/id/17576325/botafogo-perde-bahia-em-casa-ve-fantasma-rebaixamento-crescer-tite-e-xingado-torcedores",
-    "d": "Vaias a Tite"
-   },
-   {
     "n": "Metrópoles",
-    "u": "https://www.metropoles.com/esportes/na-zona-internacional-pode-ser-rebaixado-para-a-serie-b-neste-domingo",
-    "d": "Cenários do Inter"
+    "u": "https://www.metropoles.com/brasil/presidente-do-pt-anistia-inegociavel-lula-valdemar",
+    "d": "posição do PT"
    },
    {
-    "n": "Espaço do Povo",
-    "u": "https://espacodopovo.com.br/brasileirao-2026-tabela-jogos-37-rodada/",
-    "d": "Classificação atualizada"
+    "n": "O Antagonista",
+    "u": "https://oantagonista.com.br/brasil/pl-nao-fara-oposicao-radical-a-lula-se-houver-acordo-sobre-8-1-diz-valdemar/",
+    "d": "condições do PL"
    },
    {
-    "n": "oGol",
-    "u": "https://www.ogol.com.br/noticias/bahia-vence-garante-vaga-na-libertadores-e-mantem-botafogo-na-luta-contra-o-z4/1272509",
-    "d": "Vaga do Bahia"
+    "n": "CNN Brasil (Itatiaia)",
+    "u": "https://www.itatiaia.com.br/politica/lula-valdemar-costa-neto-reuniao-presos-8-janeiro/",
+    "d": "pacificação e indultos"
+   },
+   {
+    "n": "Estado de Minas",
+    "u": "https://www.em.com.br/politica/2026/11/7546169-valdemar-costa-neto-sobre-reuniao-com-lula-fazer-um-entendimento.html",
+    "d": "fala de Valdemar"
+   },
+   {
+    "n": "Revista Fórum",
+    "u": "https://revistaforum.com.br/politica/edinho-anistia-valdemar-lula/",
+    "d": "recado de Edinho"
    }
   ]
  },
@@ -197,7 +203,7 @@
    "id": "politica",
    "nome": "Política",
    "cor": "--pol",
-   "nota": "Trabuco defendido por Lula, encontro com Valdemar e saúde de Bolsonaro",
+   "nota": "Encontro Lula-Valdemar, saúde de Bolsonaro e montagem do ministério",
    "itens": [
     {
      "kicker": "Novo governo",
@@ -218,10 +224,6 @@
        "txt": "Flávio Bolsonaro e Sóstenes Cavalcante (PL) disseram que Lula contrariou o discurso de campanha; Nikolas Ferreira (PL) desejou sucesso ao ministro, e Kim Kataguiri (Missão) também criticou a escolha."
       }
      ],
-     "foto": {
-      "src": "fotos/lula.jpg",
-      "credito": "Paulo Pinto/Agência Brasil (arquivo)"
-     },
      "fontes": [
       {
        "n": "Bahia.ba",
@@ -242,36 +244,26 @@
      ]
     },
     {
-     "kicker": "Oposição",
+     "kicker": "Bolsonaro",
      "quando": "Ontem",
-     "titulo": "Valdemar confirma encontro com Lula na terça para negociar anistia a condenados do 8 de Janeiro",
-     "resumo": "O presidente do PL disse que a conversa, prevista para a tarde de 1º de dezembro no Planalto, teve aval de Jair Bolsonaro e tratará dos presos que considera políticos. Ele afirmou que o partido fará oposição, mas votará projetos de interesse do país.",
-     "lados": [
-      {
-       "quem": "PL",
-       "txt": "Valdemar compara o caso às anistias da ditadura que beneficiaram Lula, Dilma e FHC e diz que o presidente pode resolver a questão se tiver boa vontade."
-      },
-      {
-       "quem": "Governo",
-       "txt": "O Planalto não confirmou o encontro nem comentou a pauta até a noite de sábado; a concessão de indulto é atribuição do presidente."
-      }
-     ],
+     "titulo": "Bolsonaro segue em melhora e passa a dieta cremosa, mas continua na UTI sem previsão de alta",
+     "resumo": "Boletim do Hospital DF Star divulgado na noite de sábado (28) registra melhora clínica do ex-presidente, internado desde 20 de novembro com suboclusão intestinal e tratado de broncopneumonia nos dois pulmões. O cardiologista Brasil Caiado disse que o quadro pulmonar é menos grave que o de março.",
+     "foto": {
+      "src": "https://imagens.ebc.com.br/WAi2FCaz7XgY5wC4pGFFxYy78go=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/09/17/hospital-df-star-mc_abr_17092025-1.jpg?itok=cWVAvarJ",
+      "credito": "Marcelo Camargo/Agência Brasil (arquivo)"
+     },
      "fontes": [
       {
-       "n": "Jovem Pan",
-       "u": "https://jovempan.com.br/politica/valdemar-costa-neto-diz-que-tera-reuniao-com-lula-na-proxima-semana/"
+       "n": "Gazeta do Povo",
+       "u": "https://www.gazetadopovo.com.br/republica/bolsonaro-evolui-alimentacao-hospital-sem-previsao-alta/"
       },
       {
-       "n": "Correio Braziliense",
-       "u": "https://www.correiobraziliense.com.br/politica/2026/11/7546110-valdemar-costa-neto-diz-que-se-encontrara-com-lula.html"
+       "n": "Metrópoles",
+       "u": "https://metropoles.com/brasil/bolsonaro-apresenta-melhora-em-novo-boletim-medico"
       },
       {
-       "n": "CNN Brasil",
-       "u": "https://www.cnnbrasil.com.br/blogs/jussara-soares/politica/lula-se-reune-com-valdemar-costa-neto-na-terca-feira-1o/"
-      },
-      {
-       "n": "Terra (Estadão Conteúdo)",
-       "u": "https://www.terra.com.br/noticias/brasil/politica/presidente-do-pl-diz-que-vai-se-encontrar-com-lula-sobre-81-e-que-bolsonaro-concordou-com-reuniao,81e06051e7bf0e44613d8d96f215d9a4dtnt25f7.html"
+       "n": "Paraíba Online",
+       "u": "https://paraibaonline.com.br/brasil/2026/11/29/bolsonaro-apresenta-melhora-clinica-mas-segue-sem-previsao-de-alta/"
       }
      ]
     },
@@ -304,30 +296,6 @@
      ]
     },
     {
-     "kicker": "Bolsonaro",
-     "quando": "Ontem",
-     "titulo": "Bolsonaro passa a dieta cremosa e segue em melhora, mas continua na UTI sem previsão de alta",
-     "resumo": "O boletim do Hospital DF Star da noite de sábado relata evolução clínica e laboratorial do ex-presidente, internado desde 20 de novembro com suboclusão intestinal e broncopneumonia. A equipe estima mais 7 a 10 dias de antibiótico na veia.",
-     "foto": {
-      "src": "https://imagens.ebc.com.br/WAi2FCaz7XgY5wC4pGFFxYy78go=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/09/17/hospital-df-star-mc_abr_17092025-1.jpg?itok=cWVAvarJ",
-      "credito": "Marcelo Camargo/Agência Brasil (arquivo)"
-     },
-     "fontes": [
-      {
-       "n": "InfoMoney (O Globo)",
-       "u": "https://www.infomoney.com.br/politica/bolsonaro-segue-em-melhora-clinica-e-passou-a-dieta-cremosa-diz-boletim-medico/"
-      },
-      {
-       "n": "Gazeta do Povo",
-       "u": "https://www.gazetadopovo.com.br/republica/bolsonaro-boa-evolucao-tratamento-segue-uti-sem-previsao-alta/"
-      },
-      {
-       "n": "Jornal Opção",
-       "u": "https://www.jornalopcao.com.br/ultimas-noticias/bolsonaro-apresenta-funcionamento-intestinal-espontaneo-diz-boletim-medico-900665/"
-      }
-     ]
-    },
-    {
      "kicker": "Novo governo",
      "quando": "Ontem",
      "titulo": "Podemos conversa com emissários de Lula e quer indicar um deputado para o próximo ministério, diz Folha",
@@ -349,8 +317,28 @@
    "id": "economia",
    "nome": "Economia",
    "cor": "--eco",
-   "nota": "Prazo do 13º, reunião da Opep+ e balanço da semana",
+   "nota": "Opep+, prazo do 13º, criptomoedas e contas públicas",
    "itens": [
+    {
+     "kicker": "Petróleo",
+     "quando": "Hoje",
+     "titulo": "Opep+ se reúne e grupo de oito países encerra encontro sem citar cotas de produção para 2027",
+     "resumo": "Os membros que vinham ampliando a oferta se reuniram por videoconferência neste domingo e mantiveram as metas já fixadas, sem mencionar 2027 no comunicado, segundo a Reuters. A reunião ampla da aliança também ocorreu hoje, e todas as cotas em vigor vencem no fim de 2026.",
+     "fontes": [
+      {
+       "n": "Daily Sabah (Reuters)",
+       "u": "https://www.dailysabah.com/business/energy/opec-skips-to-mention-any-2027-quotas-after-meeting"
+      },
+      {
+       "n": "Yahoo Notícias",
+       "u": "https://es-us.noticias.yahoo.com/miembros-opep-referencia-cuotas-petr%C3%B3leo-144625440.html"
+      },
+      {
+       "n": "IstoÉ Dinheiro",
+       "u": "https://istoedinheiro.com.br/opep-producao-petroleo-dezembro-cotas-2027"
+      }
+     ]
+    },
     {
      "kicker": "Calendário",
      "quando": "Hoje",
@@ -368,28 +356,28 @@
      ]
     },
     {
-     "kicker": "Petróleo",
+     "kicker": "Criptomoedas",
      "quando": "Hoje",
-     "titulo": "Opep+ se reúne hoje por videoconferência para definir cotas de produção de 2027",
-     "resumo": "Os 21 países do grupo liderado por Arábia Saudita e Rússia vão discutir a oferta a partir de janeiro e a redistribuição das metas nacionais. A reunião ocorre em meio ao bloqueio dos EUA ao Irã e a interrupções nos estreitos de Ormuz e Bab el-Mandeb; analistas ouvidos pela EFE preveem negociação difícil.",
+     "titulo": "Bitcoin passa o domingo perto de US$ 58 mil e ether cai para cerca de US$ 1.650",
+     "resumo": "A maior criptomoeda segue abaixo de US$ 60 mil, com índices de sentimento do mercado em nível de medo extremo. Analistas citam a saída de recursos de fundos nos EUA e a expectativa de alta de juros pelo Fed em dezembro.",
      "fontes": [
       {
-       "n": "La Prensa de Monagas (EFE)",
-       "u": "https://laprensademonagas.com/la-opep-se-reune-este-domingo-para-definir-sus-cuotas-de-produccion-petrolera-para-2027/"
+       "n": "BitNotícias",
+       "u": "https://bitnoticias.com.br/mercado/preco-do-ethereum-hoje-29-de-novembro-de-2026"
       },
       {
-       "n": "InfoMoney",
-       "u": "https://www.infomoney.com.br/mercados/opep-considera-manter-a-producao-de-petroleo-em-meio-a-debates-sobre-auditoria/"
+       "n": "KuCoin News",
+       "u": "https://www.kucoin.com/news/insight/BTC/6b0bc8fcfe5fdf0007d5e01d"
       },
       {
-       "n": "Infobae (EFE)",
-       "u": "https://www.infobae.com/america/agencias/2026/11/29/domingo-29-de-noviembre-de-2026-0200-gmt/"
+       "n": "La Nación",
+       "u": "https://www.lanacion.com.ar/economia/IA/bitcoin-hoy-precio-cotizacion-y-variacion-del-mercado-al-29-de-noviembre-nid29112026/"
       }
      ]
     },
     {
      "kicker": "Mercado",
-     "quando": "Ontem",
+     "quando": "27/11",
      "titulo": "Dólar fecha a semana em R$ 5,51, com queda de 7,07%, a maior desde 2008; Ibovespa sobe 6% no período",
      "resumo": "A moeda americana, que abriu a semana a R$ 5,92, fechou a sexta a R$ 5,51 depois da confirmação de Luiz Carlos Trabuco na Fazenda; os juros futuros também recuaram, com o DI para 2030 a 13,785%. O Ibovespa fechou a sexta com leve baixa de 0,13%, pressionado por Petrobras e Vale, mas subiu 6,13% na semana. Um operador do banco BS2 vê espaço para o dólar ir a R$ 5,40 ou R$ 5,45 nas próximas semanas; em novembro, a moeda ainda acumula alta de 1,31%.",
      "foto": {
@@ -424,38 +412,14 @@
      ]
     },
     {
-     "kicker": "Varejo",
-     "quando": "Ontem",
-     "titulo": "Black Friday movimenta R$ 5,45 bilhões no comércio online, alta de 3%, mas tíquete médio cai 5,5%",
-     "resumo": "Levantamento da Confi, com dados da Neotrust, mostra 10,49 milhões de pedidos na sexta-feira (27), alta de 10,5%, com gasto médio de R$ 519,79 por compra. Beleza e perfumaria cresceram 21,2%, enquanto eletrônicos e informática recuaram. Somando quinta e sexta, as vendas chegaram a R$ 8,39 bilhões.",
+     "kicker": "Contas públicas",
+     "quando": "27/11",
+     "titulo": "Governo Central tem superávit de R$ 52,3 bilhões em outubro, o maior para o mês desde 1997",
+     "resumo": "O resultado do Tesouro superou a projeção de R$ 43,4 bilhões do mercado, com receitas de petróleo e gás 42,4% acima da inflação e corte de 30,8% nos gastos discricionários. No ano, o déficit acumulado é de R$ 37,9 bilhões, ante R$ 63,7 bilhões em 2025.",
      "fontes": [
       {
-       "n": "Times Brasil",
-       "u": "https://timesbrasil.com.br/empresas-e-negocios/black-friday-neotrust-aponta-r-545-bilhoes-em-vendas-no-e-commerce/"
-      },
-      {
-       "n": "O Tempo (Folhapress)",
-       "u": "https://www.otempo.com.br/economia/2026/11/28/black-friday-movimenta-r-5-4-bilhoes-mas-consumidor-gasta-menos-por-compra"
-      }
-     ]
-    },
-    {
-     "kicker": "Criptomoedas",
-     "quando": "Ontem",
-     "titulo": "Bitcoin perde os US$ 60 mil e ether cai abaixo de US$ 1.700 com saída de fundos nos EUA",
-     "resumo": "Na manhã de sábado, a criptomoeda era negociada perto de US$ 59,5 mil, com queda de 3,4% em 24 horas e de mais de 23% em novembro. Os fundos de bitcoin à vista nos EUA tiveram oito pregões seguidos de resgates, que somaram cerca de US$ 3,4 bilhões, e o ether também recuou. O ether recuou mais de 3% em 24 horas, e os ETFs de Ethereum nos EUA tiveram o nono pregão seguido de resgates, segundo a Farside Investors citada pelo BitNotícias.",
-     "fontes": [
-      {
-       "n": "BitNotícias",
-       "u": "https://bitnoticias.com.br/mercado/preco-do-bitcoin-hoje-28-de-novembro-de-2026"
-      },
-      {
-       "n": "Boca",
-       "u": "https://boca.com.br/economia/criptomoedas/bitcoin-abaixa-etf-outflows"
-      },
-      {
-       "n": "BitNotícias",
-       "u": "https://bitnoticias.com.br/mercado/preco-do-ethereum-hoje-28-de-novembro-de-2026"
+       "n": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/contas-do-governo-tem-superavit-de-r-523-bilhoes-em-outubro"
       }
      ]
     }
@@ -465,45 +429,33 @@
    "id": "brasil",
    "nome": "Brasil",
    "cor": "--bra",
-   "nota": "Mega-Sena de R$ 82 milhões, chuva no Sudeste e violência em SP",
+   "nota": "Chuva no Sudeste, metrô de SP e violência",
    "itens": [
     {
-     "kicker": "Loterias",
-     "quando": "Hoje",
-     "titulo": "Mega-Sena sorteia hoje prêmio estimado em R$ 82 milhões",
-     "resumo": "O concurso acumulou após nenhuma aposta acertar as seis dezenas no sorteio anterior. As apostas foram encerradas na noite de sábado.",
-     "foto": {
-      "src": "https://imagens.ebc.com.br/FHmy3erv9J18ISJ-_eyiD5qmOhw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/mcamg_abr_08052019_8678_1.jpg?itok=TnVYABtq",
-      "credito": "Marcelo Camargo/Agência Brasil (arquivo)"
-     },
-     "fontes": [
-      {
-       "n": "Agência Brasil",
-       "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/mega-sena-sorteia-premio-de-r-82-milhoes-neste-domingo"
-      }
-     ]
-    },
-    {
      "kicker": "Clima",
-     "quando": "Ontem",
-     "titulo": "Inmet manteve alerta de chuva forte em SP, RJ e 391 cidades de Minas no sábado; Marinha previu ondas de até 3 metros",
-     "resumo": "O alerta amarelo vale até as 23h59 do sábado e prevê até 50 mm de chuva no dia e rajadas de até 60 km/h no Vale do Paraíba, no litoral norte paulista, no Rio e em Minas. A Marinha avisou para mar agitado entre Ilhabela (SP) e Campos dos Goytacazes (RJ). Em Manaus, após dias de fumaça de queimadas, o alerta de chuva traz previsão de melhora do ar.",
+     "quando": "Hoje",
+     "titulo": "Inmet mantém alerta laranja de chuva forte em SP, MG e RJ; novembro já é o 3º mais chuvoso em SP desde 1961",
+     "resumo": "O alerta vale para todo o domingo, com previsão de 50 a 100 mm por dia em regiões como Campinas, Vale do Paraíba, Sul de Minas e Grande Rio. Na capital paulista, choveu 259,8 mm em 27 dias, 80% acima da média do mês, e a instabilidade deve seguir até terça.",
      "foto": {
       "src": "https://imagens.ebc.com.br/mkkkb_6IiPWVr4nQg-p5WTqirag=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/tnrgo_abr_130220193111.jpg?itok=zxp2ihDE",
       "credito": "Tânia Rêgo/Agência Brasil (arquivo)"
      },
      "fontes": [
       {
-       "n": "Estado de Minas",
-       "u": "https://www.em.com.br/gerais/2026/11/7546036-mais-de-390-cidades-mineiras-estao-sob-alerta-amarelo-de-chuva-veja-quais.html"
+       "n": "CNN Brasil",
+       "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/novembro-de-2026-ja-e-o-terceiro-mais-chuvoso-da-serie-historica-de-sp/"
       },
       {
-       "n": "Clima ao Vivo",
-       "u": "https://www.climaaovivo.com.br/noticias/alerta-do-inmet-e-da-marinha-para-chuva-intensa-em-mg-sp-e-rj-e-ondas-de-3-metros-no-litoral-neste-sabado-28-11-26"
+       "n": "Itatiaia",
+       "u": "https://www.itatiaia.com.br/brasil/brasil-geral/brasil-geral-brasil-geral/inmet-alerta-para-risco-de-chuva-forte-em-sp-mg-e-rj-neste-domingo-29-veja-regioes/"
       },
       {
-       "n": "Amazonas Hoje",
-       "u": "https://amazonashoje.com.br/noticias/apos-dias-sob-nuvem-de-fumaca-e-suspensao-de-aulas-inmet-emite-alerta-de-chuvas-intensas-para-manaus/"
+       "n": "SBT News",
+       "u": "https://sbtnews.sbt.com.br/noticia/brasil/inmet-alerta-chuvas-fortes-sp-mg-rj-domingo-29"
+      },
+      {
+       "n": "IstoÉ",
+       "u": "https://istoe.com.br/inmet-alerta-chuva-forte-sp-rj-mg-29-novembro-2026"
       }
      ]
     },
@@ -550,13 +502,13 @@
    "id": "mundo",
    "nome": "Mundo",
    "cor": "--int",
-   "nota": "Espanha nas urnas, ataques na Ucrânia e crise da moeda iraniana",
+   "nota": "Espanha nas urnas, Zelensky e o cessar-fogo e crise no Irã",
    "itens": [
     {
      "kicker": "Espanha",
      "quando": "Hoje",
      "titulo": "Espanha vota hoje em eleições gerais antecipadas; maioria das pesquisas dá vantagem ao PP de Feijóo",
-     "resumo": "Cerca de 38,7 milhões de eleitores escolhem 350 deputados e 209 senadores, com urnas abertas das 9h às 20h no horário de Madri e resultados provisórios a partir das 21h (17h em Brasília). O chefe de governo será eleito depois pelo Congresso, em votação de investidura.",
+     "resumo": "Cerca de 38,7 milhões de eleitores escolhem 350 deputados; são necessárias 176 cadeiras para a maioria. A pesquisa 40dB/El País deu PP 31,8%, PSOE 30,9% e Vox 17,3%, e os resultados provisórios começam a sair às 17h de Brasília.",
      "lados": [
       {
        "quem": "PP e Vox",
@@ -569,6 +521,10 @@
      ],
      "fontes": [
       {
+       "n": "O Liberal (Estadão Conteúdo)",
+       "u": "https://www.oliberal.com/mundo/espanha-escolhe-primeiro-ministro-em-eleicoes-antecipadas-em-meio-a-protestos-1.1199422"
+      },
+      {
        "n": "Infomigrante",
        "u": "https://infomigrante.es/2026/11/29/elecciones-generales-espana-29n-2026/"
       },
@@ -579,19 +535,23 @@
       {
        "n": "Vozpópuli",
        "u": "https://www.vozpopuli.com/espana/encuestas-elecciones-generales-del-29-n-resultado-de-psoe-pp-vox-y-frente-amplio-y-ganador-segun-los-ultimos-sondeos.html"
-      },
-      {
-       "n": "Infobae (EFE)",
-       "u": "https://www.infobae.com/espana/agencias/2026/11/28/hoy-sera-noticia-domingo-29-de-noviembre/"
       }
      ]
     },
     {
-     "kicker": "Guerra na Ucrânia",
+     "kicker": "Ucrânia",
      "quando": "Hoje",
-     "titulo": "Ataques russos matam ao menos 10 civis na Ucrânia; nova onda de 140 drones atinge o país na madrugada",
-     "resumo": "Sete pessoas morreram em um ataque a uma empresa em Nizhyn e uma mulher morreu em Kiev, onde o prefeito relatou danos à infraestrutura crítica. A Força Aérea ucraniana diz ter derrubado 101 dos 140 drones lançados nesta madrugada; Moscou afirma ter abatido 1.246 drones ucranianos na noite de sexta para sábado.",
+     "titulo": "Zelensky diz estar pronto para cessar-fogo na linha de frente atual, mas rejeita acordo que faça a Ucrânia pagar pela guerra",
+     "resumo": "Em entrevista à Al Jazeera, o presidente ucraniano afirmou não reconhecer a anexação de territórios e pediu novas sanções a Moscou e mais ajuda militar. A declaração vem após ataques russos com cerca de 140 drones na madrugada e ao menos 10 civis mortos.",
      "fontes": [
+      {
+       "n": "Diário de Notícias",
+       "u": "https://www.dn.pt/internacional/zelensky-ucrnia-pronta-para-um-cessar-fogo-mas-recusa-acordo-que-a-faa-pagar-pela-guerra-da-rssia"
+      },
+      {
+       "n": "SpaceMoney",
+       "u": "https://www.spacemoney.com.br/economia/exterior/zelensky-cessar-fogo-front-atual-pressao-eua"
+      },
       {
        "n": "Observador (Lusa)",
        "u": "https://observador.pt/liveblogs/ataques-russos-matam-10-civis-na-ucrania-e-moscovo-anuncia-destruicao-de-mais-de-1-000-drones/"
@@ -599,14 +559,6 @@
       {
        "n": "Censor.net",
        "u": "https://censor.net/en/news/4036107/101-out-of-140-enemy-drones-shot-down-air-force"
-      },
-      {
-       "n": "O Povo (AFP)",
-       "u": "https://www.opovo.com.br/noticias/mundo/2026/11/28/russia-afirma-que-derrubou-mais-de-1-200-drones-lancados-pela-ucrania.html"
-      },
-      {
-       "n": "Euronews",
-       "u": "https://pt.euronews.com/2026/11/28/russia-reporta-abate-de-centenas-de-drones-ucrania-utiliza-arma-laser-contra-aparelho-russ"
       }
      ]
     },
@@ -656,8 +608,28 @@
    "id": "esporte",
    "nome": "Esporte",
    "cor": "--esp",
-   "nota": "GP do Catar, domingo decisivo contra a queda e tetra do Palmeiras",
+   "nota": "Domingo decisivo contra a queda, GP do Catar e tetra do Palmeiras",
    "itens": [
+    {
+     "kicker": "Brasileirão",
+     "quando": "Hoje",
+     "titulo": "Corinthians x Grêmio, Inter x Bragantino e Mirassol x Athletico-PR decidem hoje quem segue ameaçado de queda",
+     "resumo": "Os jogos começam às 18h30. Corinthians, Grêmio e Mirassol têm 41 pontos, e o Internacional, 18º com 38, precisa vencer para não ser rebaixado já nesta rodada; Remo e Chapecoense estão na Série B.",
+     "fontes": [
+      {
+       "n": "ESPN",
+       "u": "https://www.espn.com.br/futebol/brasileirao/artigo/_/id/17571354/quem-pode-cair-hoje-contas-todos-times-brigam-contra-rebaixamento-brasileirao"
+      },
+      {
+       "n": "Metrópoles",
+       "u": "https://www.metropoles.com/esportes/corinthians-x-gremio-onde-assistir-ao-duelo-direto-contra-o-rebaixamento"
+      },
+      {
+       "n": "Canal GOAT",
+       "u": "https://canalgoat.com.br/noticias/brasileirao-serie-a/domingo-de-decisoes-inter-pode-cair-corinthians-e-gremio-fazem-confronto-direto-e-flamengo-campeao-visita-o-coritiba.html"
+      }
+     ]
+    },
     {
      "kicker": "Fórmula 1",
      "quando": "Hoje",
@@ -684,21 +656,17 @@
     },
     {
      "kicker": "Brasileirão",
-     "quando": "Hoje",
-     "titulo": "Domingo tem Corinthians x Grêmio em confronto direto contra a queda e Flamengo, campeão, visita o Coritiba",
-     "resumo": "Corinthians, Grêmio e Mirassol estão empatados com 41 pontos, dois a menos que o Botafogo, e um deles pode entrar na zona de rebaixamento ao fim da rodada. O Mirassol, que abre a zona de rebaixamento, recebe o Athletico-PR, e o Atlético-MG enfrenta o Vasco às 19h30.",
+     "quando": "Ontem",
+     "titulo": "Botafogo perde para o Bahia por 2 a 1 no Nilton Santos e fica perto da zona de rebaixamento",
+     "resumo": "Com a vitória, o Bahia garantiu vaga na Libertadores. O Botafogo, 14º colocado, fecha o campeonato contra o Santos na quarta-feira (2), às 21h30.",
      "fontes": [
       {
-       "n": "Espaço do Povo",
-       "u": "https://espacodopovo.com.br/brasileirao-2026-tabela-jogos-37-rodada/"
+       "n": "ESPN",
+       "u": "https://www.espn.com.br/futebol/brasileirao/artigo/_/id/17571354/quem-pode-cair-hoje-contas-todos-times-brigam-contra-rebaixamento-brasileirao"
       },
       {
-       "n": "Gazeta Esportiva",
-       "u": "https://gazetaesportiva.com/times/corinthians/corinthians-x-gremio-brasileirao-37-rodada-onde-assistir-escalacoes"
-      },
-      {
-       "n": "CartaCapital",
-       "u": "https://www.cartacapital.com.br/esporte/corinthians-x-gremio-provaveis-escalacoes-arbitragem-onde-assistir-retrospecto-e-palpites/"
+       "n": "Alô Alô Bahia",
+       "u": "https://aloalobahia.com/esportes/2026/11/29/brasileirao-serie-a-jogos-de-hoje-29-11-podem-definir-rebaixamento-e-novas-vagas-na-libertadores/"
       }
      ]
     },
@@ -719,30 +687,6 @@
       {
        "n": "Perfil (442)",
        "u": "https://442.perfil.com/noticias/futbol/palmeiras-vs-estudiantes-por-la-final-de-la-copa-libertadores-2026.phtml"
-      }
-     ]
-    },
-    {
-     "kicker": "Brasileirão",
-     "quando": "27/11",
-     "titulo": "Cruzeiro vence o Fluminense por 1 a 0 no Maracanã e garante o 3º lugar",
-     "resumo": "Kaio Jorge marcou aos 2 minutos, e o time mineiro segurou a vantagem mesmo com a expulsão de Jonathan Jesus no segundo tempo; o Fluminense finalizou 21 vezes e acertou a trave. Com a sétima vitória seguida, o Cruzeiro chegou a 69 pontos e assegurou vaga direta na fase de grupos da Libertadores 2027. O Flu, com 63, encerra a campanha contra o Bragantino na quarta.",
-     "fontes": [
-      {
-       "n": "Terra",
-       "u": "https://www.terra.com.br/esportes/cruzeiro/cruzeiro-vence-o-fluminense-no-maracana-e-garante-terceiro-lugar,3bec3ba2c5a86352f6e296e58da93cafr7egymkt.html"
-      },
-      {
-       "n": "TV Sim Brasil",
-       "u": "https://tvsimbrasil.com.br/rj/rio-de-janeiro/esportes/noticia/2026/11/28/fluminense-cruzeiro-21-finalizacoes-marcao-lamenta-derrota"
-      },
-      {
-       "n": "Metrópoles",
-       "u": "https://www.metropoles.com/esportes/brasileirao-confira-os-melhores-momentos-de-fluminense-x-cruzeiro"
-      },
-      {
-       "n": "Campo Grande News",
-       "u": "https://www.campograndenews.com.br/esportes/cruzeiro-vence-fluminense-no-maracana-e-garante-3o-lugar-no-brasileirao"
       }
      ]
     }
@@ -777,9 +721,13 @@
     {
      "kicker": "Covid",
      "quando": "27/11",
-     "titulo": "Saúde reforça vacinação contra a covid e envia 2,1 milhões de doses extras enquanto monitora a variante PJ.2.1",
-     "resumo": "A Fiocruz identificou a linhagem, derivada da ômicron, no DF e em oito estados; no Rio, ela responde por 58% dos genomas sequenciados. A OMS considera o risco global baixo e não vê sinais de casos mais graves nem de perda de eficácia das vacinas.",
+     "titulo": "Casos graves de covid seguem em alta em nove unidades da federação, e Saúde reforça vacinação",
+     "resumo": "O boletim InfoGripe da Fiocruz aponta aumento de síndrome respiratória por covid em estados do Sul, do Sudeste, na Bahia e no DF, com Pará e Rio de Janeiro em nível de alerta. O ministério enviou 2,1 milhões de doses extras e monitora a variante PJ.2.1, ainda sem relação comprovada com a alta.",
      "fontes": [
+      {
+       "n": "Fiocruz",
+       "u": "https://agencia.fiocruz.br/infogripe-casos-de-covid-19-seguem-aumentando-no-brasil"
+      },
       {
        "n": "Brasil de Fato",
        "u": "https://www.brasildefato.com.br/2026/11/27/ministerio-da-saude-reforca-vacinacao-contra-covid-19-e-monitora-nova-variante/"
@@ -787,14 +735,6 @@
       {
        "n": "Ministério da Saúde",
        "u": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/novembro/ministerio-da-saude-reforca-vacinacao-contra-covid-19-com-mensagens-a-populacao-e-envio-de-doses-aos-estados"
-      },
-      {
-       "n": "ICL Notícias (Folhapress)",
-       "u": "https://iclnoticias.com.br/alta-casos-covid-brasil-vacinas-sus/"
-      },
-      {
-       "n": "TMC",
-       "u": "https://tmc.com.br/brasil/covid-19-avanca-23-estados-so-terco-vacinas-distribuidas-foi-aplicado/"
       }
      ]
     },
@@ -828,11 +768,39 @@
    "id": "educacao",
    "nome": "Educação",
    "cor": "--edu",
-   "nota": "Reaplicação do Enem, Pé-de-Meia e aulas em Manaus",
+   "nota": "Corrida do MEC, reaplicação do Enem e Pé-de-Meia",
    "itens": [
     {
+     "kicker": "MEC",
+     "quando": "Hoje",
+     "titulo": "Lula participa da Corrida do MEC na Esplanada e diz que vai manter investimentos em educação no quarto mandato",
+     "resumo": "O evento marcou os 96 anos do ministério e teve cerca de 7 mil inscritos; Lula fez o percurso de 3 km em cerca de 35 minutos ao lado de Janja e dos ministros Leonardo Barchini e Alexandre Padilha. Segundo o SBT News, o presidente pretende manter Barchini na Educação.",
+     "foto": {
+      "src": "https://imagens.ebc.com.br/E-tyVL-yHclNCiEjYYBvGz8CBRc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/29/pzzb1764.jpg?itok=Xttt5bIG",
+      "credito": "Fabio Rodrigues-Pozzebom/Agência Brasil"
+     },
+     "fontes": [
+      {
+       "n": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/lula-participa-de-corrida-do-mec-em-brasilia"
+      },
+      {
+       "n": "SBT News",
+       "u": "https://sbtnews.sbt.com.br/noticia/politica/lula-caminha-com-barchini-em-evento-do-mec-neste-domingo"
+      },
+      {
+       "n": "Jovem Pan",
+       "u": "https://jovempan.com.br/politica/lula-participa-de-corrida-do-mec-em-brasilia/"
+      },
+      {
+       "n": "Metrópoles",
+       "u": "https://www.metropoles.com/brasil/ao-lado-de-janja-lula-participa-de-corrida-na-esplanada-dos-ministerios"
+      }
+     ]
+    },
+    {
      "kicker": "Enem",
-     "quando": "Ontem",
+     "quando": "27/11",
      "titulo": "Inep divulga resultado dos pedidos de reaplicação do Enem; nova prova é em 15 e 16 de dezembro",
      "resumo": "A resposta está na Página do Participante. A reaplicação atende quem teve problemas logísticos, como falta de energia em 39 locais no primeiro dia e em 11 no segundo, ou doença; as notas saem em 18 de janeiro.",
      "foto": {
@@ -952,8 +920,48 @@
    "id": "cultura",
    "nome": "Cultura e entretenimento",
    "cor": "--cul",
-   "nota": "Morte de Mike Love, samba no Mineirão e feira do livro",
+   "nota": "Mortes de Pádua Moreira e Mike Love e o luto de Fábio Assunção",
    "itens": [
+    {
+     "kicker": "Dublagem",
+     "quando": "Hoje",
+     "titulo": "Morre aos 84 anos Pádua Moreira, voz brasileira de Zazu, Darth Vader e Palpatine",
+     "resumo": "A morte do dublador alagoano foi anunciada neste domingo pela Dublapédia Brasil, sem causa divulgada. Em cinco décadas de carreira, ele também dirigiu a dublagem dos três primeiros episódios de Star Wars lançados entre 1999 e 2005 e deu voz ao Lotso, de Toy Story 3.",
+     "fontes": [
+      {
+       "n": "Omelete",
+       "u": "https://www.omelete.com.br/filmes/morre-padua-moreira-dublador-zazu-darth-vader-palpatine-84-anos"
+      },
+      {
+       "n": "CinePOP",
+       "u": "https://cinepop.com.br/morre-padua-moreira-dublador-de-o-rei-leao-aladdin-e-ratatouille-777780/"
+      },
+      {
+       "n": "O Vício",
+       "u": "https://ovicio.com.br/padua-moreira-lenda-da-dublagem-brasileira-morre-aos-84-anos/"
+      }
+     ]
+    },
+    {
+     "kicker": "Famosos",
+     "quando": "Hoje",
+     "titulo": "Fábio Assunção homenageia o irmão Fernando, morto aos 52 anos, e recebe apoio de colegas",
+     "resumo": "O ator contou nas redes que o irmão morreu dormindo na quarta-feira (25) e que os dois tinham se reaproximado cinco meses antes, na morte do pai. Artistas como Cássio Gabus Mendes, Maisa e Adriane Galisteu deixaram mensagens de solidariedade.",
+     "fontes": [
+      {
+       "n": "Metrópoles",
+       "u": "https://www.metropoles.com/colunas/fabia-oliveira/famosos-se-solidarizam-com-fabio-assuncao-apos-morte-do-irmao"
+      },
+      {
+       "n": "Jovem Pan (Estadão Conteúdo)",
+       "u": "https://jovempan.com.br/entretenimento/famosos/fabio-assuncao-lamenta-morte-do-irmao-sinto-falta-do-que-nao-vivemos-juntos/"
+      },
+      {
+       "n": "Band",
+       "u": "https://www.band.com.br/entretenimento/celebridades/fabio-assuncao-lamenta-morte-do-irmao-aos-52-anos-e-faz-desabafo"
+      }
+     ]
+    },
     {
      "kicker": "Morte",
      "quando": "Ontem",
@@ -1009,29 +1017,9 @@
        "u": "https://www.dnoticias.pt/2026/11/28/514585-saiba-o-que-hoje-e-noticia/"
       }
      ]
-    },
-    {
-     "kicker": "Streaming",
-     "quando": "Ontem",
-     "titulo": "Streaming tem ‘Homem-Aranha: Um Novo Dia’ na HBO Max e novos títulos de fim de semana na Netflix",
-     "resumo": "O filme da Marvel chegou à HBO Max, e o Disney+ segue com a terceira temporada de ‘Percy Jackson e os Olimpianos’. Na Netflix, a semana teve o documentário sobre Tyson Fury e a animação ‘Quasímodo: A Alma de Paris’, e o sábado traz ‘Os 12 Jogos de Natal de Salish’ e ‘O Tarô da Morte’.",
-     "fontes": [
-      {
-       "n": "O Tempo",
-       "u": "https://www.otempo.com.br/entretenimento/filmes-e-series/2026/11/26/o-que-assistir-no-fim-de-semana-confira-as-estreias-da-netflix-hbo-max-e-disney"
-      },
-      {
-       "n": "TMC",
-       "u": "https://tmc.com.br/entretenimento/estreias-do-streaming-nesta-semana-27-novembo-3-dezembro-2026/"
-      },
-      {
-       "n": "IstoÉ Gente",
-       "u": "https://istoe.com.br/netflix-lancamentos-filmes-series-23-29-novembro-2026"
-      }
-     ]
     }
    ]
   }
  ],
- "fontes": 74
+ "fontes": 73
 }
