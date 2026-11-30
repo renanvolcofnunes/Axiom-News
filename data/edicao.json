@@ -1,66 +1,61 @@
 {
  "data": "Segunda-feira, 30 de novembro de 2026",
- "edicao": "Edição da manhã",
- "atualizado": "30/11/2026 · 07h06 (Brasília)",
- "proxima": "Próxima atualização: 12h30",
- "mercado_hora": "Cotações de 07h06; a B3 abre às 10h, e os valores de bolsa, câmbio e juros são do último pregão (sex 27/11)",
+ "edicao": "Edição do meio-dia",
+ "atualizado": "30/11/2026 · 12h50 (Brasília)",
+ "proxima": "Próxima atualização: 19h",
+ "mercado_hora": "Cotações de 10h20–10h54; Caged sai às 14h30",
  "mercado": [
   {
-   "nome": "Ibovespa · fechamento sex 27/11",
-   "valor": "176.573 pts",
-   "var": "+6% na semana",
+   "nome": "Ibovespa · abertura 10h",
+   "valor": "177.006 pts",
+   "var": "+0,24%",
    "dir": "up"
   },
   {
-   "nome": "Dólar · fechamento sex 27/11",
-   "valor": "R$ 5,51",
-   "var": "-7,07% na semana",
-   "dir": "down"
+   "nome": "Dólar · 10h20",
+   "valor": "R$ 5,56",
+   "var": "+0,86%",
+   "dir": "up"
   },
   {
-   "nome": "DI jan/2030 · fechamento sex 27/11",
-   "valor": "13,785%",
-   "var": "ante 14,577%",
-   "dir": "down"
+   "nome": "IPCA 2026 · Focus de hoje",
+   "valor": "5,17%",
+   "var": "ante 5,15%",
+   "dir": "up"
   },
   {
-   "nome": "Petróleo Brent · seg 30/11, manhã",
-   "valor": "US$ 95,09",
-   "var": "Opep+ adia decisão de cotas",
+   "nome": "Selic · Focus para fim de 2026",
+   "valor": "13,75%",
+   "var": "estável; 13% em 2027",
    "dir": ""
   },
   {
-   "nome": "Selic · Copom decide em 09/12",
-   "valor": "13,75%",
-   "var": "Focus: IPCA 2026 em 5,15%",
+   "nome": "Petróleo Brent · seg 30/11, manhã",
+   "valor": "US$ 95",
+   "var": "Opep+ congela cotas",
    "dir": ""
   }
  ],
  "agenda": [
   {
    "hora": "Seg 30/11 · 14h30",
-   "txt": "Ministério do Trabalho divulga o Caged de outubro; prazo final da 1ª parcela do 13º e boletim Focus pela manhã",
+   "txt": "Ministério do Trabalho divulga o Caged de outubro; às 15h30, Tesouro apresenta a dívida pública",
    "cat": "economia"
   },
   {
-   "hora": "Seg 30/11",
-   "txt": "Começa em Haia o julgamento de Rodrigo Duterte; em Paris, Corte de Apelação decide o caso Sarkozy",
-   "cat": "mundo"
+   "hora": "Ter 01/12 · 10h",
+   "txt": "Velório de Eunício Oliveira no Salão Negro do Congresso, até 13h",
+   "cat": "politica"
   },
   {
    "hora": "Ter 01/12 · 14h30",
-   "txt": "Relator apresenta parecer da PEC da Maioridade Penal; às 16h, Lula recebe Valdemar Costa Neto (PL) no Planalto",
+   "txt": "Relator apresenta parecer da PEC da Maioridade Penal; às 16h, Lula recebe Valdemar Costa Neto (PL)",
    "cat": "politica"
   },
   {
-   "hora": "Ter 01/12",
-   "txt": "Previsão de velório de Eunício Oliveira no Salão Negro do Congresso",
-   "cat": "politica"
-  },
-  {
-   "hora": "Qua 02/12 · 21h30",
-   "txt": "Última rodada do Brasileirão define os dois últimos rebaixados",
-   "cat": "esporte"
+   "hora": "Qua 02/12",
+   "txt": "IBGE divulga o PIB do 3º trimestre; às 21h30, última rodada do Brasileirão define os dois últimos rebaixados",
+   "cat": "economia"
   },
   {
    "hora": "Dom 06/12",
@@ -161,45 +156,44 @@
   }
  ],
  "manchete": {
-  "kicker": "Luto no Congresso",
-  "titulo": "Morre aos 74 anos Eunício Oliveira, ex-presidente do Senado; Congresso e Ceará decretam três dias de luto",
-  "resumo": "O deputado federal do MDB do Ceará morreu na noite de domingo (29) no Hospital Sírio-Libanês, em Brasília, onde tratava leucemia e mielodisplasia. O corpo será velado no Salão Negro do Congresso, com cerimônia prevista para terça-feira (1º).",
-  "entenda": "Eunício presidiu o Senado e o Congresso entre 2017 e 2019 e chegou a exercer a Presidência da República de forma interina por três dias em 2017. Antes, foi deputado federal a partir de 1999, ministro das Comunicações no primeiro governo Lula (2004-2005) e senador eleito em 2010 com mais de 2,6 milhões de votos. Voltou à Câmara na eleição de 2022 e, em junho deste ano, anunciou que se afastaria da política para cuidar da saúde, desistindo de disputar o Senado. Presidia o diretório do MDB no Ceará.",
+  "kicker": "Mercado",
+  "titulo": "Ibovespa abre a semana acima de 177 mil pontos, dólar sobe para R$ 5,56 e Focus volta a elevar a inflação esperada",
+  "resumo": "A bolsa abriu em alta de 0,24% nesta segunda-feira, enquanto o dólar recuperava parte da queda de quase 4% da sexta, num dia de formação da Ptax de fim de mês. O boletim Focus elevou a projeção do IPCA de 2026 para 5,17% e a de 2027 para 5,19%, acima do teto da meta, e manteve a Selic em 13,75%.",
+  "foto": {
+   "src": "https://imagens.ebc.com.br/3VXrOhYg0p-Bt2kaFhwd1s2UePI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/banco_central_economia_0413202009.jpg?itok=FonBpLQc",
+   "credito": "Marcello Casal jr/Agência Brasil (arquivo)"
+  },
+  "entenda": "O mercado vem de uma semana de forte alta da bolsa e queda do dólar depois que o Planalto confirmou, na quinta (26), Luiz Carlos Trabuco, presidente do conselho do Bradesco, como ministro da Fazenda a partir de janeiro de 2027. A pesquisa Focus desta semana foi fechada na sexta (27), um dia após o anúncio, e ainda mostra inflação acima do teto de 4,5% neste ano e no próximo. Em artigo publicado no Estadão nesta segunda, Trabuco tratou o custo do capital como ponto central do chamado Custo Brasil. À tarde saem os dados de emprego formal de outubro e da dívida pública.",
   "fatos": [
-   "Davi Alcolumbre (Senado), Hugo Motta (Câmara) e o governador Elmano de Freitas (Ceará) decretaram luto oficial de três dias",
-   "Políticos de diferentes partidos, como Camilo Santana (PT) e Eduardo Braga (MDB), publicaram mensagens de pesar",
-   "Nascido em Lavras da Mangabeira (CE) em 1952, deixa a esposa, Mônica, e quatro filhos"
+   "Focus: PIB de 2026 estável em 1,7% e de 2027 reduzido de 1% para 0,9%; dólar de fim de ano passou de R$ 5,55 para R$ 5,60",
+   "O Banco Central fez dois leilões de venda de dólares com recompra, de até US$ 2 bilhões cada, a partir das 10h30",
+   "O Caged de outubro sai às 14h30, com expectativa de cerca de 100 mil vagas formais, e o Tesouro apresenta a dívida pública às 15h30"
   ],
   "fontes": [
    {
-    "n": "CNN Brasil",
-    "u": "https://www.cnnbrasil.com.br/politica/morre-o-deputado-federal-eunicio-oliveira-ex-presidente-do-senado/",
-    "d": "luto no Senado"
-   },
-   {
-    "n": "Rádio Senado",
-    "u": "https://www12.senado.leg.br/radio/1/noticia/2026/11/29/ex-presidente-do-senado-eunicio-oliveira-morre-neste-domingo-aos-74-anos",
-    "d": "trajetória e doença"
-   },
-   {
     "n": "Metrópoles",
-    "u": "https://www.metropoles.com/brasil/camilo-santana-lamenta-morte-de-eunicio-oliveira-e-exalta-parceria-no-ce",
-    "d": "local da morte"
+    "u": "https://www.metropoles.com/brasil/ibovespa-hoje-30-11",
+    "d": "abertura do Ibovespa"
    },
    {
-    "n": "O Povo",
-    "u": "https://www.opovo.com.br/noticias/politica/2026/11/29/governo-senado-e-camara-decretam-luto-de-tres-dias-em-razao-da-morte-de-eunicio-de-oliveira.html",
-    "d": "velório e luto"
+    "n": "IstoÉ Dinheiro",
+    "u": "https://istoedinheiro.com.br/dolar-hoje-30-11-2026-cotacao-ptax-trabuco",
+    "d": "dólar e Ptax"
    },
    {
-    "n": "Agenda do Poder",
-    "u": "https://agendadopoder.com.br/eunicio-oliveira-sera-velado-no-congresso-alcolumbre-e-motta-decretam-luto-de-tres-dias/",
-    "d": "biografia"
+    "n": "Agência Brasil",
+    "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/mercado-eleva-projecoes-de-inflacao-e-dolar-para-2026",
+    "d": "boletim Focus"
    },
    {
-    "n": "Portal IN",
-    "u": "https://www.portalin.com.br/poder/elmano-de-freitas-anuncia-luto-no-ceara-por-eunicio-oliveira-congresso-tambem-presta-homenagem/",
-    "d": "luto no Ceará"
+    "n": "InfoMoney",
+    "u": "https://www.infomoney.com.br/mercados/caged-focus-divida-publica-agenda-30112026/",
+    "d": "agenda do dia"
+   },
+   {
+    "n": "O Antagonista (Crusoé)",
+    "u": "https://oantagonista.com.br/economia/crusoe-o-ultimo-artigo-de-trabuco-antes-da-fazenda/",
+    "d": "artigo de Trabuco"
    }
   ]
  },
@@ -208,8 +202,32 @@
    "id": "politica",
    "nome": "Política",
    "cor": "--pol",
-   "nota": "Montagem do ministério, PEC da Maioridade e reunião Lula-Valdemar",
+   "nota": "Velório de Eunício, montagem do ministério e PEC da Maioridade",
    "itens": [
+    {
+     "kicker": "Luto no Congresso",
+     "quando": "Hoje",
+     "titulo": "Corpo de Eunício Oliveira, ex-presidente do Senado, será velado na terça no Salão Negro do Congresso",
+     "resumo": "O deputado do MDB do Ceará morreu no domingo (29), aos 74 anos, no Hospital Sírio-Libanês, em Brasília, onde tratava leucemia e mielodisplasia. O velório será das 10h às 13h de terça (1º); Senado, Câmara e governo do Ceará decretaram três dias de luto. Ele presidiu o Senado de 2017 a 2019 e foi ministro das Comunicações no primeiro governo Lula.",
+     "fontes": [
+      {
+       "n": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/morre-eunicio-oliveira-deputado-federal-e-ex-presidente-do-senado"
+      },
+      {
+       "n": "Metrópoles",
+       "u": "https://www.metropoles.com/brasil/velorio-de-eunicio-oliveira-sera-nesta-terca-1o-12-no-congresso-nacional"
+      },
+      {
+       "n": "Agência Senado",
+       "u": "https://www12.senado.leg.br/noticias/materias/2026/11/30/eunicio-oliveira-deixa-trajetoria-de-destaque-na-politica-nacional"
+      },
+      {
+       "n": "CNN Brasil",
+       "u": "https://www.cnnbrasil.com.br/politica/morre-o-deputado-federal-eunicio-oliveira-ex-presidente-do-senado/"
+      }
+     ]
+    },
     {
      "kicker": "Novo governo",
      "quando": "Hoje",
@@ -288,14 +306,18 @@
     },
     {
      "kicker": "Bolsonaro",
-     "quando": "Ontem",
-     "titulo": "Bolsonaro passa a dieta pastosa e tem boa evolução clínica, mas segue sem previsão de alta",
-     "resumo": "Boletim do Hospital DF Star divulgado na noite de domingo (29) diz que o ex-presidente, internado desde 20 de novembro com suboclusão intestinal e broncopneumonia, segue com antibióticos e fisioterapia. O boletim não informa se ele continua na UTI; segundo o cardiologista Brasil Caiado, a equipe não descarta cirurgia.",
+     "quando": "Hoje",
+     "titulo": "Boletim desta segunda diz que Bolsonaro segue em melhora clínica, mas sem previsão de alta",
+     "resumo": "Segundo o Hospital DF Star, o ex-presidente, internado desde 20 de novembro com suboclusão intestinal e broncopneumonia, avança na dieta oral e continua com antibióticos e fisioterapia. Ele cumpre prisão domiciliar após a condenação no processo da trama golpista.",
      "foto": {
       "src": "https://imagens.ebc.com.br/WAi2FCaz7XgY5wC4pGFFxYy78go=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/09/17/hospital-df-star-mc_abr_17092025-1.jpg?itok=cWVAvarJ",
       "credito": "Marcelo Camargo/Agência Brasil (arquivo)"
      },
      "fontes": [
+      {
+       "n": "BandNews FM Curitiba",
+       "u": "https://bandnewsfmcuritiba.com/bolsonaro-apresenta-melhora-clinica-mas-segue-sem-previsao-de-alta"
+      },
       {
        "n": "Metrópoles",
        "u": "https://www.metropoles.com/brasil/hospital-divulga-novo-boletim-medico-de-jair-bolsonaro-neste-domingo-29"
@@ -303,10 +325,6 @@
       {
        "n": "O Liberal (Estadão Conteúdo)",
        "u": "https://www.oliberal.com/politica/df-star-bolsonaro-apresenta-boa-evolucao-clinica-e-avanca-para-dieta-pastosa-diz-boletim-1.1199611"
-      },
-      {
-       "n": "TV Sim Brasil",
-       "u": "https://tvsimbrasil.com.br/df/brasilia/saude/noticia/2026/11/29/bolsonaro-melhora-clinica-segue-sem-previsao-alta"
       }
      ],
      "destaque": false
@@ -317,14 +335,38 @@
    "id": "economia",
    "nome": "Economia",
    "cor": "--eco",
-   "nota": "Caged, Focus e 13º no dia; petróleo e mercado",
+   "nota": "Futuro ministro da Fazenda, Caged, 13º e petróleo",
    "itens": [
+    {
+     "kicker": "Fazenda",
+     "quando": "Hoje",
+     "titulo": "Em artigo antes de assumir a Fazenda, Trabuco aponta juros entre os maiores do mundo como centro do Custo Brasil",
+     "resumo": "No texto publicado no Estadão nesta segunda, o futuro ministro diz que reduzir o Custo Brasil exige paciência e diálogo e lista custo do capital, logística, insegurança e incerteza regulatória. Analistas citados pelo InfoMoney leem a escolha como sinal de ajuste fiscal mais firme, ainda que gradual; investidores esperam compromissos concretos do governo.",
+     "fontes": [
+      {
+       "n": "O Antagonista (Crusoé)",
+       "u": "https://oantagonista.com.br/economia/crusoe-o-ultimo-artigo-de-trabuco-antes-da-fazenda/"
+      },
+      {
+       "n": "InfoMoney",
+       "u": "https://www.infomoney.com.br/mercados/caged-focus-divida-publica-agenda-30112026/"
+      },
+      {
+       "n": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/trabuco-aceita-convite-de-lula-para-comandar-fazenda-diz-planalto"
+      }
+     ]
+    },
     {
      "kicker": "Calendário",
      "quando": "Hoje",
-     "titulo": "Prazo da 1ª parcela do 13º termina hoje; Caged de outubro sai às 14h30 e Focus pela manhã",
-     "resumo": "Empresas têm até esta segunda-feira para pagar a primeira metade do 13º salário, e a segunda vence em 20 de dezembro; o Dieese estima que o benefício injete quase R$ 400 bilhões na economia. O ministro Luiz Marinho apresenta os dados de emprego formal de outubro à tarde, e o Banco Central publica o boletim Focus, que na última edição projetou IPCA de 5,15% em 2026, acima do teto da meta.",
+     "titulo": "Caged de outubro sai às 14h30, com previsão de 100 mil vagas; prazo da 1ª parcela do 13º termina hoje",
+     "resumo": "O ministro Luiz Marinho apresenta os dados de emprego formal à tarde, e o Tesouro divulga às 15h30 a dívida pública de outubro. Empresas têm até esta segunda para pagar a primeira metade do 13º salário; a segunda vence em 20 de dezembro, e o Dieese estima injeção de quase R$ 400 bilhões na economia.",
      "fontes": [
+      {
+       "n": "InfoMoney",
+       "u": "https://www.infomoney.com.br/mercados/caged-focus-divida-publica-agenda-30112026/"
+      },
       {
        "n": "Agência Brasil",
        "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/empresas-tem-ate-30-de-novembro-para-pagar-primeira-parcela-do-13o"
@@ -336,10 +378,6 @@
       {
        "n": "Rádio Nacional (EBC)",
        "u": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/economia/audio/2026-11/dieese-13o-pode-injetar-quase-r400-bilhoes-na-economia-brasileira"
-      },
-      {
-       "n": "SBT News",
-       "u": "https://sbtnews.sbt.com.br/noticia/economia/boletim-focus-mercado-eleva-projecao-para-o-ipca-a-5-15"
       }
      ]
     },
@@ -378,42 +416,6 @@
        "u": "https://estadodoparaonline.com/lula-afirma-que-investimentos-no-brasil-devem-superar-20-do-pib"
       }
      ]
-    },
-    {
-     "kicker": "Mercado",
-     "quando": "27/11",
-     "titulo": "Dólar fecha a semana em R$ 5,51, com queda de 7,07%, a maior desde 2008; Ibovespa sobe 6% no período",
-     "resumo": "A moeda americana, que abriu a semana a R$ 5,92, fechou a sexta a R$ 5,51 depois da confirmação de Luiz Carlos Trabuco na Fazenda; os juros futuros também recuaram, com o DI para 2030 a 13,785%. O Ibovespa fechou a sexta com leve baixa de 0,13%, pressionado por Petrobras e Vale, mas subiu 6,13% na semana. Um operador do banco BS2 vê espaço para o dólar ir a R$ 5,40 ou R$ 5,45 nas próximas semanas; em novembro, a moeda ainda acumula alta de 1,31%.",
-     "foto": {
-      "src": "fotos/real.jpg",
-      "credito": "José Cruz/Agência Brasil (arquivo)"
-     },
-     "fontes": [
-      {
-       "n": "Agência Brasil",
-       "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/dolar-cai-quase-4-e-fecha-em-r-551-apos-anuncio-de-trabuco"
-      },
-      {
-       "n": "B3 Bora Investir",
-       "u": "https://borainvestir.b3.com.br/noticias/mercado/petrobras-e-vale-limitam-ganhos-mas-ibovespa-b3-sobe-6-na-semana-dolar-cai-a-r-551/"
-      },
-      {
-       "n": "Bloomberg Línea",
-       "u": "https://www.bloomberglinea.com.br/brasil/ibovespa-corrige-alta-e-encerra-o-dia-em-leve-queda-dolar-recua-mais-de-7-na-semana/"
-      },
-      {
-       "n": "CNN Brasil",
-       "u": "https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-27-novembro-2026/"
-      },
-      {
-       "n": "Jovem Pan",
-       "u": "https://jovempan.com.br/economia/de-r-592-a-r-551-a-queda-do-dolar-apos-confirmacao-de-trabuco-na-fazenda/"
-      },
-      {
-       "n": "Metrópoles",
-       "u": "https://www.metropoles.com/brasil/dolar-despenca-3-e-abre-a-r-554-com-anuncio-de-trabuco-na-fazenda"
-      }
-     ]
     }
    ]
   },
@@ -421,18 +423,22 @@
    "id": "brasil",
    "nome": "Brasil",
    "cor": "--bra",
-   "nota": "Chuva no Sudeste e feriados municipais",
+   "nota": "Chuva no Sudeste, feriado local e violência em SP",
    "itens": [
     {
      "kicker": "Clima",
      "quando": "Hoje",
-     "titulo": "Capital paulista tem alerta de tempestade nesta segunda, e novembro já é o 3º mais chuvoso da série do CGE",
-     "resumo": "O Inmet prevê até 50 mm de chuva, rajadas de vento e possível granizo na cidade de São Paulo, com maior chance de chuva no fim da tarde; o mês acumula 214,3 mm, cerca de 61% acima da média. O alerta da Defesa Civil para todo o estado vale até terça; desde o dia 25, as chuvas deixaram três mortos e mais de 400 casas atingidas.",
+     "titulo": "Defesa Civil mantém alerta de chuva forte em São Paulo até terça, com risco de alagamentos e deslizamentos",
+     "resumo": "Campinas, Vale do Paraíba, Litoral Norte e Serra da Mantiqueira são as áreas de maior atenção, segundo a Defesa Civil paulista; o Inmet prevê até 100 mm no estado ao longo da semana. Na capital, novembro já é o 3º mais chuvoso da série do CGE, e as chuvas desde o dia 25 deixaram três mortos no estado.",
      "foto": {
       "src": "https://imagens.ebc.com.br/mkkkb_6IiPWVr4nQg-p5WTqirag=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/tnrgo_abr_130220193111.jpg?itok=zxp2ihDE",
       "credito": "Tânia Rêgo/Agência Brasil (arquivo)"
      },
      "fontes": [
+      {
+       "n": "Jovem Pan",
+       "u": "https://jovempan.com.br/brasil/semana-tem-previsao-de-chuva-em-sp-e-em-outras-regioes-do-pais-veja/"
+      },
       {
        "n": "NC News",
        "u": "https://ncnews.com.br/2026/11/30/sao-paulo-alerta-tempestades-segunda-30-novembro/"
@@ -478,6 +484,18 @@
        "u": "https://www.opovo.com.br/noticias/curiosidades/2026/11/30/hoje-30-de-novembro-e-feriado-veja-onde-e-quem-folga-nesta-segunda-feira.html"
       }
      ]
+    },
+    {
+     "kicker": "Segurança",
+     "quando": "27/11",
+     "titulo": "Cantor de pagode Pedro Guimarães, de 39 anos, é morto a tiros em tentativa de assalto na zona sul de São Paulo",
+     "resumo": "Segundo reportagem do SPTV citada pela TV Foco, ele descarregava instrumentos do carro para um show quando foi abordado por dois homens de moto. Imagens de câmeras de segurança mostram que ele foi baleado após reagir; o caso veio a público no fim de semana.",
+     "fontes": [
+      {
+       "n": "TV Foco",
+       "u": "https://tvfoco.uai.com.br/luto-jornal-da-globo-confirma-morte-de-cantor-aos-39-anos/"
+      }
+     ]
     }
    ]
   },
@@ -485,8 +503,76 @@
    "id": "mundo",
    "nome": "Mundo",
    "cor": "--int",
-   "nota": "Espanha, julgamento de Duterte, Ormuz, terremoto no Alasca e Ucrânia",
+   "nota": "Sarkozy, julgamento de Duterte, Ormuz, Espanha e Ucrânia",
    "itens": [
+    {
+     "kicker": "França",
+     "quando": "Hoje",
+     "titulo": "Corte de Apelação de Paris mantém condenação de Sarkozy por associação criminosa no caso do financiamento líbio",
+     "resumo": "Os juízes confirmaram que o ex-presidente teve papel decisivo na busca de dinheiro da Líbia para a campanha de 2007; a pena ainda será definida, junto com a análise das demais acusações. Em primeira instância, ele havia sido condenado a cinco anos e chegou a ficar 20 dias preso em 2025. Sarkozy nega irregularidades.",
+     "fontes": [
+      {
+       "n": "Euronews (AFP)",
+       "u": "https://www.euronews.com/2026/11/30/france-appeal-court-says-sarkozy-guilty-in-libya-financing-case"
+      },
+      {
+       "n": "Antena 1",
+       "u": "https://www.antena1.com.br/noticias/corte-de-apelacao-de-paris-mantem-condenacao-de-sarkozy-por-conspiracao-criminosa"
+      },
+      {
+       "n": "RTÉ",
+       "u": "https://www.rte.ie/news/europe/2026/1130/1601156-nicolas-sarkozy-court/"
+      }
+     ]
+    },
+    {
+     "kicker": "Tribunal Penal Internacional",
+     "quando": "Hoje",
+     "titulo": "Duterte se declara inocente no primeiro dia de julgamento no Tribunal Penal Internacional",
+     "resumo": "O ex-presidente das Filipinas, de 81 anos, negou as três acusações ligadas a mortes na campanha antidrogas que comandou como prefeito de Davao e como presidente. A polícia filipina reconhece 6.252 mortes, e a promotoria fala em até 30 mil; a defesa sustenta que não houve política de Estado, e a sentença não deve sair antes de 2028.",
+     "fontes": [
+      {
+       "n": "SBT News",
+       "u": "https://sbtnews.sbt.com.br/noticia/mundo/comeca-julgamento-de-ex-presidente-filipino-no-tpi"
+      },
+      {
+       "n": "A Voz do Campo (g1)",
+       "u": "https://avozdocampo.com/mundo/ex-presidente-filipino-rodrigo-duterte-se-declara-inocente-de-crimes-contra-a-humanidade-em-julgamento-no-tpi/"
+      },
+      {
+       "n": "Executive Digest",
+       "u": "https://executivedigest.sapo.pt/rodrigo-duterte-comeca-a-ser-julgado-hoje-no-tribunal-penal-internacional-por-crimes-contra-a-humanidade-o-que-esta-em-causa/"
+      },
+      {
+       "n": "TPI",
+       "u": "https://www.icc-cpi.int/news/opening-duterte-trial-30-november-2026-practical-information"
+      }
+     ]
+    },
+    {
+     "kicker": "Oriente Médio",
+     "quando": "Hoje",
+     "titulo": "EUA dizem ter destruído drone naval iraniano que tentava minar Ormuz; Irã mantém proposta para reabrir o estreito",
+     "resumo": "Segundo o Comando Central americano, um avião dos EUA atingiu na madrugada desta segunda um drone da Guarda Revolucionária antes que qualquer mina fosse ativada, e as rotas principais seguem livres. No domingo, o chanceler Abbas Araghchi disse que a proposta iraniana de reabrir a passagem em dois dias continua de pé se Washington atender às exigências de Teerã; até a publicação, o Irã não havia comentado o novo incidente.",
+     "fontes": [
+      {
+       "n": "TV Sim Brasil",
+       "u": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/11/30/eua-destroem-drone-iraniano-ormuz"
+      },
+      {
+       "n": "Jornal Impresso Brasil (Al Jazeera)",
+       "u": "https://jornalimpressobrasil.com.br/2026/11/30/a-proposta-de-dois-dias-do-ira-para-abrir-o-estreito-de-ormuz-esta-em-discussao-araghchi-diz-que-guerra-eua-israel-no-ira-noticias/"
+      },
+      {
+       "n": "Infobae (EFE)",
+       "u": "https://www.infobae.com/america/agencias/2026/11/30/lunes-30-de-noviembre-de-2026-0800-gmt/"
+      },
+      {
+       "n": "Anadolu",
+       "u": "https://www.aa.com.tr/en/world/morning-briefing-nov-30-2026/4142481"
+      }
+     ]
+    },
     {
      "kicker": "Espanha",
      "quando": "Ontem",
@@ -508,70 +594,6 @@
       {
        "n": "Agência Brasil",
        "u": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/partido-popular-conservador-e-de-direita-vence-eleicoes-na-espanha"
-      }
-     ]
-    },
-    {
-     "kicker": "Tribunal Penal Internacional",
-     "quando": "Hoje",
-     "titulo": "Começa em Haia o julgamento de Rodrigo Duterte por crimes contra a humanidade",
-     "resumo": "O ex-presidente das Filipinas, de 81 anos, responde a três acusações ligadas a mortes na campanha antidrogas que comandou como prefeito e presidente; a acusação fala em até 30 mil mortos. A promotoria prevê menos de 100 testemunhas, e a decisão deve ficar para 2028.",
-     "fontes": [
-      {
-       "n": "Executive Digest",
-       "u": "https://executivedigest.sapo.pt/rodrigo-duterte-comeca-a-ser-julgado-hoje-no-tribunal-penal-internacional-por-crimes-contra-a-humanidade-o-que-esta-em-causa/"
-      },
-      {
-       "n": "TPI",
-       "u": "https://www.icc-cpi.int/news/opening-duterte-trial-30-november-2026-practical-information"
-      },
-      {
-       "n": "GMA News",
-       "u": "https://www.gmanetwork.com/news/topstories/nation/1011161/live-updates-rodrigo-duterte-trial-at-icc-day-1-nov-30-2026/story/"
-      }
-     ]
-    },
-    {
-     "kicker": "Oriente Médio",
-     "quando": "Hoje",
-     "titulo": "Irã diz que proposta para reabrir Ormuz segue na mesa e ameaça data centers dos EUA se a guerra for retomada",
-     "resumo": "Teerã condiciona a normalização do tráfego no estreito ao fim do bloqueio naval americano aos seus portos; no fim de semana, a Guarda Revolucionária disse que dois petroleiros bateram em minas na passagem, versão não confirmada de forma independente. O Comando Central dos EUA nega que o Irã controle o estreito e diz ter desabilitado a propulsão de um cargueiro que tentou furar o bloqueio.",
-     "fontes": [
-      {
-       "n": "Infobae (EFE)",
-       "u": "https://www.infobae.com/america/agencias/2026/11/30/lunes-30-de-noviembre-de-2026-0800-gmt/"
-      },
-      {
-       "n": "Anadolu",
-       "u": "https://www.aa.com.tr/en/world/morning-briefing-nov-30-2026/4142481"
-      },
-      {
-       "n": "24 Notícias (Sapo)",
-       "u": "https://24noticias.sapo.pt/atualidade/artigos/irao-diz-que-dois-petroleiros-foram-atingidos-por-minas-no-estreito-de-ormuz-e-ameaca-manter-restricoes-a-navegacao"
-      },
-      {
-       "n": "Canal MT",
-       "u": "https://www.canalmt.com.br/2026/11/29/veja-video-bloqueio-ao-ira-exercito-dos-eua-dispara-contra-navio-que-tentava-furar-cerco/"
-      }
-     ]
-    },
-    {
-     "kicker": "Alasca",
-     "quando": "Hoje",
-     "titulo": "Terremoto de magnitude 7,4 atinge as Ilhas Aleutas, e alerta de tsunami é cancelado",
-     "resumo": "O tremor ocorreu no mar de Bering, a cerca de 300 km de Attu, perto da meia-noite pelo horário de Brasília. As ilhas mais próximas do epicentro são desabitadas, e o impacto foi estimado como mínimo; sirenes tocaram por engano em partes do estado de Washington.",
-     "fontes": [
-      {
-       "n": "Correio da Manhã (Lusa)",
-       "u": "https://cmjornal.pt/mundo/detalhe/aviso-de-tsunami-cancelado-apos-sismo-de-magnitude-7-4-atingir-aleutas-no-alasca"
-      },
-      {
-       "n": "Excélsior",
-       "u": "https://www.excelsior.com.mx/internacional/terremoto-alaska-islas-aleutianas"
-      },
-      {
-       "n": "Anadolu",
-       "u": "https://www.aa.com.tr/en/world/morning-briefing-nov-30-2026/4142481"
       }
      ]
     },
@@ -601,14 +623,22 @@
    "id": "esporte",
    "nome": "Esporte",
    "cor": "--esp",
-   "nota": "Reta final do Brasileirão, F1 e Copa do Brasil",
+   "nota": "Briga contra a queda, festa do Flamengo e fim da F1",
    "itens": [
     {
      "kicker": "Brasileirão",
-     "quando": "Ontem",
-     "titulo": "Corinthians e Mirassol vencem e saem da zona; Grêmio e Inter ficam com 41 pontos e dependem da última rodada",
-     "resumo": "O Corinthians bateu o Grêmio por 3 a 1, o Mirassol fez 3 a 0 no Athletico-PR, e o Internacional venceu o Bragantino por 1 a 0; Corinthians e Mirassol têm 44 pontos, o Botafogo, 43, e Inter e Grêmio, 41, dentro do Z4 com Remo e Chapecoense, já rebaixados. Na quarta (2), o Corinthians se salva com empate diante do Remo, o Botafogo precisa vencer o Santos, e Grêmio e Inter precisam ganhar de Mirassol e Cruzeiro.",
+     "quando": "Hoje",
+     "titulo": "Grêmio e Inter vão à última rodada no Z4 e podem cair juntos; jogos decisivos são na quarta, às 21h30",
+     "resumo": "Com 41 pontos, o Internacional visita o Cruzeiro no Mineirão, e o Grêmio recebe o Mirassol em Porto Alegre, em jogos simultâneos; o Botafogo, primeiro fora da zona, tem 43, e Corinthians e Mirassol, 44. Os dois gaúchos caem se nenhum deles vencer; uma vitória pode bastar dependendo dos tropeços de Botafogo e Mirassol e do saldo de gols.",
      "fontes": [
+      {
+       "n": "Itatiaia",
+       "u": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/brasileirao-serie-a/internacional-e-gremio-vao-a-ultima-rodada-do-brasileiro-no-z4-e-podem-cair-juntos-veja-cenarios/"
+      },
+      {
+       "n": "CNN Brasil",
+       "u": "https://www.cnnbrasil.com.br/esportes/brasileirao/veja-as-chances-de-rebaixamento-no-brasileirao-apos-a-penultima-rodada/"
+      },
       {
        "n": "Diário do Grande ABC",
        "u": "https://www.dgabc.com.br/Noticia/4371441/como-fica-a-briga-contra-o-rebaixamento-na-ultima-rodada-do-brasileirao-2026-"
@@ -616,39 +646,19 @@
       {
        "n": "Espaço do Povo",
        "u": "https://espacodopovo.com.br/brasileirao-2026-tabela-jogos-37-rodada/"
-      },
-      {
-       "n": "Metrópoles",
-       "u": "https://www.metropoles.com/esportes/confira-os-melhores-momentos-dos-jogos-deste-domingo-29-11-do-brasileirao"
-      }
-     ]
-    },
-    {
-     "kicker": "Fórmula 1",
-     "quando": "Ontem",
-     "titulo": "Antonelli vence o GP do Catar, a 10ª vitória no ano, e Bortoleto pontua em 10º",
-     "resumo": "O italiano da Mercedes, já campeão, terminou 31 segundos à frente de George Russell, que largou na pole e perdeu tempo no pit stop; Oscar Piastri foi o terceiro, e Rafael Câmara chegou em 16º. A temporada termina no GP de Abu Dhabi, no domingo (6), às 10h.",
-     "fontes": [
-      {
-       "n": "Mix Vale",
-       "u": "https://www.mixvale.com.br/2026/11/29/antonelli-vence-no-catar-e-chega-a-10a-vitoria-abu-dhabi-fecha-a-f1-2026/"
-      },
-      {
-       "n": "Terra",
-       "u": "https://www.terra.com.br/esportes/automobilismo/formula1/f1-antonelli-vence-o-grande-premio-do-catar-2026-bortoleto-e-decimo-e-camara-16,b162ae7dce02e7456079426aacdd7ea6lc0p755d.html"
-      },
-      {
-       "n": "Grande Prêmio",
-       "u": "https://grandepremio.com/br/f1/antonelli-passeia-no-azar-de-russell-e-vence-gp-do-catar-de-f1-bortoleto-pontua/"
       }
      ]
     },
     {
      "kicker": "Brasileirão",
-     "quando": "Ontem",
-     "titulo": "Campeão, Flamengo cede empate ao Coritiba no fim, 2 a 2, e Pedro iguala Viveros na artilharia",
-     "resumo": "Pedro, de pênalti, e Samuel Lino viraram o jogo no Couto Pereira, mas Tinga empatou para o Coritiba, que tinha marcado com Josué. Pedro chega a 21 gols, como Kevin Viveros, do Athletico; o Coritiba, 12º com 46 pontos, segue na briga por vaga na Sul-Americana. Na mesma rodada, o Vasco venceu o Atlético-MG por 2 a 0 no Mineirão, e o Santos bateu o Vitória por 3 a 2.",
+     "quando": "Hoje",
+     "titulo": "Flamengo prepara festa do título no Maracanã na quarta, e futuro de Leonardo Jardim segue indefinido",
+     "resumo": "O troféu do Brasileirão será entregue no jogo contra a Chapecoense, na última rodada; no domingo, o time cedeu empate de 2 a 2 ao Coritiba, e Pedro chegou a 21 gols, igualando Kevin Viveros na artilharia. O técnico não confirmou se fica em 2027; o contrato permite saída sem multa ao fim da temporada.",
      "fontes": [
+      {
+       "n": "NETFLA",
+       "u": "https://netfla.com.br/noticias/noticias-do-flamengo-hoje-30-11-2026"
+      },
       {
        "n": "CNN Brasil",
        "u": "https://www.cnnbrasil.com.br/esportes/brasileirao/campeao-flamengo-empata-com-coritiba-e-ve-pedro-colando-na-artilharia/"
@@ -660,10 +670,30 @@
       {
        "n": "Metrópoles",
        "u": "https://www.metropoles.com/esportes/brasileirao-coritiba-e-flamengo-empatam-em-2-x-2-no-couto-pereira"
+      }
+     ]
+    },
+    {
+     "kicker": "Fórmula 1",
+     "quando": "Ontem",
+     "titulo": "Antonelli vence no Catar após oferecer a vitória a Russell; Abu Dhabi decide só o 3º lugar do Mundial",
+     "resumo": "O italiano da Mercedes, já campeão com 427 pontos, terminou 31 segundos à frente e perguntou à equipe se devia devolver a posição ao companheiro, prejudicado por um pedaço de placa preso sob o carro. Verstappen garantiu o vice; Russell (282), Hamilton (275) e Norris (274) disputam o 3º lugar no domingo (6). Bortoleto foi o 10º no Catar.",
+     "fontes": [
+      {
+       "n": "Autoracing",
+       "u": "https://www.autoracing.com.br/antonelli-explica-oferta-devolver-vitoria-russell-catar/"
       },
       {
-       "n": "Metrópoles",
-       "u": "https://www.metropoles.com/esportes/confira-os-melhores-momentos-dos-jogos-deste-domingo-29-11-do-brasileirao"
+       "n": "Autosport",
+       "u": "https://www.autosport.pt/formula1/f1-gp-abu-dhabi-o-que-falta-decidir/"
+      },
+      {
+       "n": "Mix Vale",
+       "u": "https://www.mixvale.com.br/2026/11/29/antonelli-vence-no-catar-e-chega-a-10a-vitoria-abu-dhabi-fecha-a-f1-2026/"
+      },
+      {
+       "n": "Terra",
+       "u": "https://www.terra.com.br/esportes/automobilismo/formula1/f1-antonelli-vence-o-grande-premio-do-catar-2026-bortoleto-e-decimo-e-camara-16,b162ae7dce02e7456079426aacdd7ea6lc0p755d.html"
       }
      ]
     },
@@ -671,7 +701,7 @@
      "kicker": "Palmeiras",
      "quando": "28/11",
      "titulo": "Tetra da Libertadores, Palmeiras volta a decidir no domingo, contra o Grêmio, a Copa do Brasil em jogo único",
-     "resumo": "O time de Abel Ferreira venceu o Estudiantes por 1 a 0 no sábado, em Montevidéu, e conquistou a quarta Libertadores. A final da Copa do Brasil será no domingo (6), às 16h, no Mané Garrincha, em Brasília, a primeira em jogo único na história do torneio.",
+     "resumo": "O time de Abel Ferreira venceu o Estudiantes por 1 a 0 no sábado e conquistou a quarta Libertadores; o Brasil já tem seis clubes garantidos na edição de 2027. A final da Copa do Brasil será no domingo (6), às 16h, no Mané Garrincha, em Brasília, a primeira em jogo único; se o Grêmio cair, a vaga extra passa ao 8º colocado do Brasileirão.",
      "fontes": [
       {
        "n": "Gazeta Esportiva",
@@ -680,6 +710,10 @@
       {
        "n": "Lance!",
        "u": "https://www.lance.com.br/futebol-nacional/palmeiras-e-gremio-decidem-copa-do-brasil-em-jogo-unico-veja-data-e-horario.html"
+      },
+      {
+       "n": "Itatiaia",
+       "u": "https://www.itatiaia.com.br/esportes/futebol/futebol-internacional/copa-libertadores/com-seis-brasileiros-libertadores-de-2027-chega-a-35-clubes-classificados-veja-os-times"
       }
      ]
     },
@@ -768,6 +802,22 @@
    "nota": "Enade, cursos de Medicina e Pé-de-Meia",
    "itens": [
     {
+     "kicker": "Pé-de-Meia",
+     "quando": "Hoje",
+     "titulo": "Pé-de-Meia: nascidos em novembro e dezembro recebem hoje a 8ª parcela",
+     "resumo": "Termina nesta segunda o calendário escalonado de pagamento: R$ 200 para o ensino médio regular e R$ 225 para a EJA, para quem teve ao menos 80% de frequência em setembro. Segundo o MEC, cerca de 6 milhões de estudantes já foram atendidos desde 2024.",
+     "foto": {
+      "src": "https://imagens.ebc.com.br/-wzDRqKS5ARLF558l4gUMxah_q4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/06/25/img_7267.jpg_0.jpg?itok=DKDGRpwi",
+      "credito": "Rafa Neddermeyer/Agência Brasil (arquivo)"
+     },
+     "fontes": [
+      {
+       "n": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/pe-de-meia-nascidos-em-novembro-e-dezembro-recebem-8a-parcela"
+      }
+     ]
+    },
+    {
      "kicker": "Enade",
      "quando": "Ontem",
      "titulo": "Concluintes de 18 áreas fazem o Enade; faltar sem justificativa impede a colação de grau",
@@ -838,22 +888,6 @@
       {
        "n": "Gazeta do Povo",
        "u": "https://www.gazetadopovo.com.br/vida-e-cidadania/governo-lula-aceitou-acordo-que-pode-anistiar-99-cursos-de-medicina-com-mau-desempenho/"
-      }
-     ]
-    },
-    {
-     "kicker": "Pé-de-Meia",
-     "quando": "Hoje",
-     "titulo": "Pé-de-Meia: último dia do calendário de pagamento da parcela de novembro",
-     "resumo": "O valor é de R$ 200 no ensino médio regular e de R$ 225 na EJA, para quem teve ao menos 80% de frequência em setembro. O calendário escalonado de pagamentos se encerra em 30 de novembro.",
-     "foto": {
-      "src": "fotos/pedemeia.jpg",
-      "credito": "Antônio Cruz/Agência Brasil (arquivo)"
-     },
-     "fontes": [
-      {
-       "n": "Agência Brasil",
-       "u": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/pe-de-meia-nascidos-em-setembro-e-outubro-recebem-parcela-de-r-200"
       }
      ]
     },
@@ -977,7 +1011,7 @@
      "kicker": "Televisão",
      "quando": "Ontem",
      "titulo": "Morre aos 69 anos Alvino Batista Soares, o Sombra do Programa do Ratinho",
-     "resumo": "O locutor, que aparecia só em silhueta atrás de uma tela iluminada, trabalhava com Ratinho desde 1993, no rádio, na Record e no SBT. A morte foi anunciada pelo apresentador neste domingo; a causa não foi confirmada pela família, e colegas como Celso Portiolli e Marquito publicaram homenagens.",
+     "resumo": "O locutor, que aparecia só em silhueta atrás de uma tela iluminada, trabalhava com Ratinho desde 1993. Segundo o apresentador, ele morreu no domingo por complicações no fígado; o velório foi realizado na manhã desta segunda, em São Paulo, e colegas como Celso Portiolli e Kiko, do KLB, publicaram homenagens.",
      "fontes": [
       {
        "n": "Terra",
@@ -994,6 +1028,10 @@
       {
        "n": "Área VIP",
        "u": "https://www.areavip.com.br/famosos/famosos-lamentam-morte-do-sombra-integrante-do-programa-do-ratinho/"
+      },
+      {
+       "n": "Correio Braziliense",
+       "u": "https://tvprime.correiobraziliense.com.br/noticia/415907/celebridades/abalado-pelo-luto-kiko-do-klb-lamenta-falecimento-sempre-querido-29112026"
       }
      ]
     },
@@ -1022,6 +1060,18 @@
      ]
     },
     {
+     "kicker": "TV",
+     "quando": "Hoje",
+     "titulo": "Globo exibe na Tela Quente 'Minha Primeira Namorada', estreia de Jonathan Haagensen na direção",
+     "resumo": "A comédia romântica, gravada no Rio em abril deste ano e codirigida por Kátia Lund, vai ao ar às 22h40, depois de 'Quem Ama Cuida'. Na trama, um cantor de pagode reencontra o primeiro amor quando uma música antiga dedicada a ela viraliza.",
+     "fontes": [
+      {
+       "n": "AdoroCinema",
+       "u": "https://www.adorocinema.com/noticias/filmes/noticia-1000234524/"
+      }
+     ]
+    },
+    {
      "kicker": "Famosos",
      "quando": "Ontem",
      "titulo": "Guilherme Piva, de ‘Quem Ama Cuida’, anuncia a morte do pai, que tratava câncer de pulmão",
@@ -1036,5 +1086,5 @@
    ]
   }
  ],
- "fontes": 66
+ "fontes": 72
 }
