@@ -1,9 +1,9 @@
 {
- "data": "Domingo, 29 de novembro de 2026",
- "edicao": "Edição da noite",
- "atualizado": "29/11/2026 · 20h35 (Brasília)",
- "proxima": "Próxima atualização: amanhã, 7h",
- "mercado_hora": "Cotações de 12h50; B3 fechada no domingo, valores da bolsa e do câmbio são do último pregão (sex 27/11)",
+ "data": "Segunda-feira, 30 de novembro de 2026",
+ "edicao": "Edição da manhã",
+ "atualizado": "30/11/2026 · 07h06 (Brasília)",
+ "proxima": "Próxima atualização: 12h30",
+ "mercado_hora": "Cotações de 07h06; a B3 abre às 10h, e os valores de bolsa, câmbio e juros são do último pregão (sex 27/11)",
  "mercado": [
   {
    "nome": "Ibovespa · fechamento sex 27/11",
@@ -24,48 +24,48 @@
    "dir": "down"
   },
   {
-   "nome": "Bitcoin · dom 12h50",
-   "valor": "≈ US$ 58,5 mil",
-   "var": "abaixo de US$ 60 mil",
-   "dir": "down"
+   "nome": "Petróleo Brent · seg 30/11, manhã",
+   "valor": "US$ 95,09",
+   "var": "Opep+ adia decisão de cotas",
+   "dir": ""
   },
   {
-   "nome": "Juros nos EUA · Fed decide em 09/12",
-   "valor": "3,75% a 4%",
-   "var": "CME FedWatch aponta alta",
-   "dir": "up"
+   "nome": "Selic · Copom decide em 09/12",
+   "valor": "13,75%",
+   "var": "Focus: IPCA 2026 em 5,15%",
+   "dir": ""
   }
  ],
  "agenda": [
   {
-   "hora": "Seg 30/11",
-   "txt": "Prazo da 1ª parcela do 13º salário; Caged de outubro e boletim Focus do Banco Central",
+   "hora": "Seg 30/11 · 14h30",
+   "txt": "Ministério do Trabalho divulga o Caged de outubro; prazo final da 1ª parcela do 13º e boletim Focus pela manhã",
    "cat": "economia"
   },
   {
    "hora": "Seg 30/11",
-   "txt": "Último dia do calendário da parcela de novembro do Pé-de-Meia",
-   "cat": "educacao"
+   "txt": "Começa em Haia o julgamento de Rodrigo Duterte; em Paris, Corte de Apelação decide o caso Sarkozy",
+   "cat": "mundo"
   },
   {
-   "hora": "Até ter 01/12",
-   "txt": "Defesa Civil mantém alerta de chuva persistente e risco de deslizamentos em São Paulo",
-   "cat": "brasil"
+   "hora": "Ter 01/12 · 14h30",
+   "txt": "Relator apresenta parecer da PEC da Maioridade Penal; às 16h, Lula recebe Valdemar Costa Neto (PL) no Planalto",
+   "cat": "politica"
   },
   {
-   "hora": "Ter 01/12 · 16h",
-   "txt": "Lula recebe Valdemar Costa Neto (PL) no Planalto para tratar dos condenados do 8 de Janeiro",
+   "hora": "Ter 01/12",
+   "txt": "Previsão de velório de Eunício Oliveira no Salão Negro do Congresso",
    "cat": "politica"
   },
   {
    "hora": "Qua 02/12 · 21h30",
-   "txt": "Última rodada do Brasileirão define os dois últimos rebaixados, com Grêmio x Mirassol e Cruzeiro x Inter",
+   "txt": "Última rodada do Brasileirão define os dois últimos rebaixados",
    "cat": "esporte"
   },
   {
-   "hora": "Qua 09/12",
-   "txt": "Copom e Fed anunciam decisões sobre juros no Brasil e nos EUA",
-   "cat": "economia"
+   "hora": "Dom 06/12",
+   "txt": "GP de Abu Dhabi fecha a F1 às 10h; Palmeiras e Grêmio decidem a Copa do Brasil às 16h, em Brasília",
+   "cat": "esporte"
   }
  ],
  "acervo": [
@@ -161,40 +161,45 @@
   }
  ],
  "manchete": {
-  "kicker": "Espanha",
-  "titulo": "PP vence as eleições gerais na Espanha e, somado ao Vox, passa da maioria absoluta no Congresso",
-  "resumo": "Com cerca de 90% das urnas apuradas, o Partido Popular de Alberto Núñez Feijóo é o mais votado e, com o Vox, soma por volta de 186 das 350 cadeiras, acima das 176 necessárias para a maioria. O PSOE de Pedro Sánchez fica em segundo lugar, e o bloco de esquerda não alcança cadeiras para manter o governo.",
-  "entenda": "Sánchez, no poder desde 2018, convocou eleições antecipadas e pediu voto em massa ao votar pela manhã; Feijóo pediu que os espanhóis votassem 'com memória e não com medo'. A participação chegou perto de 68%, cerca de 15 pontos acima de 2023, e mais de 1,6 milhão de jovens votaram pela primeira vez numa eleição geral. Os números ainda são provisórios: o Supremo suspendeu os votos de cerca de 163 mil pessoas que obtiveram a nacionalidade pela chamada 'lei dos netos', que foram separados e não entram na contagem. A formação do governo depende agora de negociação entre PP e Vox no novo Congresso.",
+  "kicker": "Luto no Congresso",
+  "titulo": "Morre aos 74 anos Eunício Oliveira, ex-presidente do Senado; Congresso e Ceará decretam três dias de luto",
+  "resumo": "O deputado federal do MDB do Ceará morreu na noite de domingo (29) no Hospital Sírio-Libanês, em Brasília, onde tratava leucemia e mielodisplasia. O corpo será velado no Salão Negro do Congresso, com cerimônia prevista para terça-feira (1º).",
+  "entenda": "Eunício presidiu o Senado e o Congresso entre 2017 e 2019 e chegou a exercer a Presidência da República de forma interina por três dias em 2017. Antes, foi deputado federal a partir de 1999, ministro das Comunicações no primeiro governo Lula (2004-2005) e senador eleito em 2010 com mais de 2,6 milhões de votos. Voltou à Câmara na eleição de 2022 e, em junho deste ano, anunciou que se afastaria da política para cuidar da saúde, desistindo de disputar o Senado. Presidia o diretório do MDB no Ceará.",
   "fatos": [
-   "São necessárias 176 das 350 cadeiras para a maioria absoluta; a soma de PP e Vox passou desse número já com cerca de 40% apurado",
-   "Participação perto de 68%, a mais alta em anos, segundo a apuração parcial",
-   "Segundo o Diario de Pontevedra, Sánchez telefonou a Feijóo para cumprimentá-lo pela vitória"
+   "Davi Alcolumbre (Senado), Hugo Motta (Câmara) e o governador Elmano de Freitas (Ceará) decretaram luto oficial de três dias",
+   "Políticos de diferentes partidos, como Camilo Santana (PT) e Eduardo Braga (MDB), publicaram mensagens de pesar",
+   "Nascido em Lavras da Mangabeira (CE) em 1952, deixa a esposa, Mônica, e quatro filhos"
   ],
   "fontes": [
    {
-    "n": "Infobae",
-    "u": "https://www.infobae.com/espana/2026/11/29/elecciones-generales-en-espana-29-n-en-directo-apertura-de-las-mesas-electorales-y-ultima-hora-de-los-candidatos/",
-    "d": "apuração e participação"
+    "n": "CNN Brasil",
+    "u": "https://www.cnnbrasil.com.br/politica/morre-o-deputado-federal-eunicio-oliveira-ex-presidente-do-senado/",
+    "d": "luto no Senado"
    },
    {
-    "n": "Telecinco",
-    "u": "https://www.telecinco.es/noticias/espana/20261129/elecciones-generales-2026-directo-ultima-hora-resultados-29n_19_020821129.html",
-    "d": "maioria de 186 cadeiras"
+    "n": "Rádio Senado",
+    "u": "https://www12.senado.leg.br/radio/1/noticia/2026/11/29/ex-presidente-do-senado-eunicio-oliveira-morre-neste-domingo-aos-74-anos",
+    "d": "trajetória e doença"
    },
    {
-    "n": "Diario de Pontevedra",
-    "u": "https://www.diariodepontevedra.es/elecciones-generales-29n/elecciones-generales-29n-directo/202611290830001478914.html",
-    "d": "ligação de Sánchez"
+    "n": "Metrópoles",
+    "u": "https://www.metropoles.com/brasil/camilo-santana-lamenta-morte-de-eunicio-oliveira-e-exalta-parceria-no-ce",
+    "d": "local da morte"
    },
    {
-    "n": "El Español",
-    "u": "https://www.elespanol.com/espana/20261129/resultados-elecciones-generales-espana-2026-escrutinio-directo-abascal-pedro-sanchez-feijoo-encuestas-ultima-hora-psoe-vox/1003744472492_10.html",
-    "d": "contagem por partido"
+    "n": "O Povo",
+    "u": "https://www.opovo.com.br/noticias/politica/2026/11/29/governo-senado-e-camara-decretam-luto-de-tres-dias-em-razao-da-morte-de-eunicio-de-oliveira.html",
+    "d": "velório e luto"
    },
    {
-    "n": "Semana",
-    "u": "https://www.semana.com/mundo/articulo/el-pp-y-vox-arrasan-en-las-elecciones-en-espana-pedro-sanchez-fue-derrotado-por-mayoria-absoluta/202601/",
-    "d": "fim do ciclo de Sánchez"
+    "n": "Agenda do Poder",
+    "u": "https://agendadopoder.com.br/eunicio-oliveira-sera-velado-no-congresso-alcolumbre-e-motta-decretam-luto-de-tres-dias/",
+    "d": "biografia"
+   },
+   {
+    "n": "Portal IN",
+    "u": "https://www.portalin.com.br/poder/elmano-de-freitas-anuncia-luto-no-ceara-por-eunicio-oliveira-congresso-tambem-presta-homenagem/",
+    "d": "luto no Ceará"
    }
   ]
  },
@@ -203,11 +208,53 @@
    "id": "politica",
    "nome": "Política",
    "cor": "--pol",
-   "nota": "Reação ao encontro Lula-Valdemar, saúde de Bolsonaro e montagem do ministério",
+   "nota": "Montagem do ministério, PEC da Maioridade e reunião Lula-Valdemar",
    "itens": [
     {
-     "kicker": "8 de Janeiro",
+     "kicker": "Novo governo",
      "quando": "Hoje",
+     "titulo": "Lula define primeiro os ministérios-chave, e Centrão espera anúncios para negociar o resto da Esplanada",
+     "resumo": "Depois de Luiz Carlos Trabuco na Fazenda, os próximos nomes esperados são Camilo Santana (PT) na Casa Civil e Geraldo Alckmin (PSB) na futura pasta da Segurança Pública, antes da viagem de Lula à Cúpula do Mercosul, em 3 e 4 de dezembro. Segundo a CNN e o Metrópoles, o presidente quer ligar o tamanho de cada partido no governo aos votos que ele entrega no Congresso; MDB, PSD, União Brasil, PP e Republicanos somam 207 dos 513 deputados eleitos.",
+     "fontes": [
+      {
+       "n": "Metrópoles",
+       "u": "https://www.metropoles.com/brasil/centrao-espera-definicao-de-ministros-chave-para-negociar-cargos-no-lula-4"
+      },
+      {
+       "n": "Juruá 24 Horas (CNN Brasil)",
+       "u": "https://jurua24horas.com/noticia/lula-blinda-ministerios-chave-enquanto-define-tamanho-do-centrao-no-governo"
+      },
+      {
+       "n": "Jornal de Brasília (Folhapress)",
+       "u": "https://jornaldebrasilia.com.br/noticias/politica-e-poder/centrao-escolhe-nomes-coringa-para-ministerios-enquanto-espera-lula-distribuir-pastas/"
+      }
+     ]
+    },
+    {
+     "kicker": "Câmara",
+     "quando": "Hoje",
+     "titulo": "Relator deve apresentar na terça o parecer da PEC que reduz a maioridade penal para 16 anos",
+     "resumo": "O deputado Mendonça Filho (PL-PE) apresenta o texto na comissão especial às 14h30 de terça-feira (1º). A proposta precisa de 308 votos em dois turnos no plenário, e a data de votação depende de Hugo Motta; Davi Alcolumbre disse que pretende votá-la no Senado no dia seguinte à aprovação na Câmara.",
+     "lados": [
+      {
+       "quem": "Governo",
+       "txt": "Defende que a redução valha apenas para crimes hediondos."
+      },
+      {
+       "quem": "Oposição",
+       "txt": "Quer a redução para 16 anos de forma ampla, sem restringir o tipo de crime."
+      }
+     ],
+     "fontes": [
+      {
+       "n": "Juruá 24 Horas (CNN Brasil)",
+       "u": "https://jurua24horas.com/noticia/relator-deve-apresentar-parecer-da-pec-da-maioridade-na-terca-feira-1o"
+      }
+     ]
+    },
+    {
+     "kicker": "8 de Janeiro",
+     "quando": "Ontem",
      "titulo": "Parlamentares bolsonaristas rejeitam acordo com Lula por anistia; Valdemar diz que só pedirá anistia e não quer cargos",
      "resumo": "Às vésperas do encontro de terça-feira (1º), às 16h, no Planalto, deputados e senadores eleitos da direita criticaram a reunião do presidente do PL com Lula. Valdemar Costa Neto afirmou à Folha que o partido não quer ministérios e que a única pauta é a anistia; o presidente do PT, Edinho Silva, repetiu que a anistia não está em negociação.",
      "lados": [
@@ -240,110 +287,29 @@
      ]
     },
     {
-     "kicker": "Novo governo",
-     "quando": "Ontem",
-     "titulo": "Em live com Janones, Lula diz que o país terá orgulho de Trabuco na Fazenda e pede quatro anos de dedicação ao banqueiro",
-     "resumo": "Durante transmissão no YouTube no sábado, o presidente chamou Luiz Carlos Trabuco de amigo e companheiro e elogiou os ex-ministros Fernando Haddad e Guido Mantega. Trabuco segue sendo o único nome do primeiro escalão anunciado oficialmente.",
-     "lados": [
-      {
-       "quem": "Governistas e cúpula do Congresso",
-       "txt": "Alckmin falou em excelente notícia, Alcolumbre e Motta desejaram êxito, e Edinho Silva, presidente do PT, e Helder Barbalho (MDB) chamaram a escolha de acerto."
-      },
-      {
-       "quem": "Críticos na esquerda",
-       "txt": "Lindbergh Farias (PT) lembrou a passagem de Joaquim Levy pela Fazenda, Carlos Zarattini (PT) cobrou posição sobre juros, e deputados do PSOL como Glauber Braga e Sâmia Bomfim criticaram a ida de um banqueiro para a pasta."
-      },
-      {
-       "quem": "Oposição",
-       "txt": "Flávio Bolsonaro e Sóstenes Cavalcante (PL) disseram que Lula contrariou o discurso de campanha; Nikolas Ferreira (PL) desejou sucesso ao ministro, e Kim Kataguiri (Missão) também criticou a escolha."
-      }
-     ],
-     "fontes": [
-      {
-       "n": "Bahia.ba",
-       "u": "https://bahia.ba/politica/lula-diz-que-brasil-tera-orgulho-do-amigo-trabuco-na-fazenda/"
-      },
-      {
-       "n": "O Tempo",
-       "u": "https://www.otempo.com.br/politica/congresso/2026/11/28/lula-avanca-na-montagem-do-novo-governo-veja-quem-sao-os-ministros-escolhidos-e-os-cotados"
-      },
-      {
-       "n": "Gazeta do Povo",
-       "u": "https://www.gazetadopovo.com.br/economia/mercado-celebra-luiz-trabuco-ministro-fazenda-esquerda-protesta/"
-      },
-      {
-       "n": "CartaCapital",
-       "u": "https://www.cartacapital.com.br/politica/escolha-de-trabuco-para-a-fazenda-divide-lulistas-e-provoca-criticas-da-oposicao/"
-      }
-     ]
-    },
-    {
      "kicker": "Bolsonaro",
      "quando": "Ontem",
-     "titulo": "Bolsonaro segue em melhora e passa a dieta cremosa, mas continua na UTI sem previsão de alta",
-     "resumo": "Boletim do Hospital DF Star divulgado na noite de sábado (28) registra melhora clínica do ex-presidente, internado desde 20 de novembro com suboclusão intestinal e tratado de broncopneumonia nos dois pulmões. O cardiologista Brasil Caiado disse que o quadro pulmonar é menos grave que o de março.",
+     "titulo": "Bolsonaro passa a dieta pastosa e tem boa evolução clínica, mas segue sem previsão de alta",
+     "resumo": "Boletim do Hospital DF Star divulgado na noite de domingo (29) diz que o ex-presidente, internado desde 20 de novembro com suboclusão intestinal e broncopneumonia, segue com antibióticos e fisioterapia. O boletim não informa se ele continua na UTI; segundo o cardiologista Brasil Caiado, a equipe não descarta cirurgia.",
      "foto": {
       "src": "https://imagens.ebc.com.br/WAi2FCaz7XgY5wC4pGFFxYy78go=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/09/17/hospital-df-star-mc_abr_17092025-1.jpg?itok=cWVAvarJ",
       "credito": "Marcelo Camargo/Agência Brasil (arquivo)"
      },
      "fontes": [
       {
-       "n": "Gazeta do Povo",
-       "u": "https://www.gazetadopovo.com.br/republica/bolsonaro-evolui-alimentacao-hospital-sem-previsao-alta/"
-      },
-      {
        "n": "Metrópoles",
-       "u": "https://metropoles.com/brasil/bolsonaro-apresenta-melhora-em-novo-boletim-medico"
+       "u": "https://www.metropoles.com/brasil/hospital-divulga-novo-boletim-medico-de-jair-bolsonaro-neste-domingo-29"
       },
       {
-       "n": "Paraíba Online",
-       "u": "https://paraibaonline.com.br/brasil/2026/11/29/bolsonaro-apresenta-melhora-clinica-mas-segue-sem-previsao-de-alta/"
+       "n": "O Liberal (Estadão Conteúdo)",
+       "u": "https://www.oliberal.com/politica/df-star-bolsonaro-apresenta-boa-evolucao-clinica-e-avanca-para-dieta-pastosa-diz-boletim-1.1199611"
+      },
+      {
+       "n": "TV Sim Brasil",
+       "u": "https://tvsimbrasil.com.br/df/brasilia/saude/noticia/2026/11/29/bolsonaro-melhora-clinica-segue-sem-previsao-alta"
       }
-     ]
-    },
-    {
-     "kicker": "Novo governo",
-     "quando": "Ontem",
-     "titulo": "Alckmin aceita comandar o futuro Ministério da Segurança Pública e Camilo Santana deve ir para a Casa Civil, dizem aliados",
-     "resumo": "Os nomes devem ser oficializados nesta semana, antes da viagem de Lula à Cúpula do Mercosul, no Uruguai, em 3 e 4 de dezembro. A nova pasta depende da promulgação da PEC da Segurança Pública, já aprovada pelas duas Casas do Congresso.",
-     "fontes": [
-      {
-       "n": "Tribuna do Sertão (O Globo)",
-       "u": "https://www.tribunadosertao.com.br/poder-e-governo/2026/11/28/1032269-alckmin-aceita-convite-de-lula-para-comandar-seguranca-publica"
-      },
-      {
-       "n": "Revista Fórum",
-       "u": "https://revistaforum.com.br/politica/alckmin-ministerio-seguranca-publica/"
-      },
-      {
-       "n": "Diario de Pernambuco (Correio Braziliense)",
-       "u": "https://www.diariodepernambuco.com.br/politica/2026/11/11730189-lula-prepara-novos-anuncios-e-deve-confirmar-camilo-santana-e-alckmin.html"
-      },
-      {
-       "n": "O Povo (Estadão Conteúdo)",
-       "u": "https://mais.opovo.com.br/jornal/politica/2026/11/27/lula-escolhe-como-ministros-camilo-na-casa-civil-e-alckmin-na-seguranca.html"
-      },
-      {
-       "n": "CNN Brasil",
-       "u": "https://www.cnnbrasil.com.br/politica/alcolumbre-diz-que-deve-promulgar-pec-da-seguranca-em-cerca-de-15-dias/"
-      }
-     ]
-    },
-    {
-     "kicker": "Novo governo",
-     "quando": "Ontem",
-     "titulo": "Podemos conversa com emissários de Lula e quer indicar um deputado para o próximo ministério, diz Folha",
-     "resumo": "O partido negocia participação no quarto mandato do presidente, segundo o jornal. Lula também estuda criar uma pasta para a população idosa e pode trazer Gleisi Hoffmann de volta ao governo.",
-     "fontes": [
-      {
-       "n": "Repórter PB (Folha)",
-       "u": "https://www.reporterpb.com.br/noticia-extra/2026/11/28/podemos-conversa-com-emissarios-de-lula-e-quer-indicar-deputado-para-o-governo/145809.html"
-      },
-      {
-       "n": "O Tempo",
-       "u": "https://www.otempo.com.br/politica/congresso/2026/11/28/lula-avanca-na-montagem-do-novo-governo-veja-quem-sao-os-ministros-escolhidos-e-os-cotados"
-      }
-     ]
+     ],
+     "destaque": false
     }
    ]
   },
@@ -351,31 +317,55 @@
    "id": "economia",
    "nome": "Economia",
    "cor": "--eco",
-   "nota": "Meta de investimento, 13º, Opep+ e criptomoedas",
+   "nota": "Caged, Focus e 13º no dia; petróleo e mercado",
    "itens": [
+    {
+     "kicker": "Calendário",
+     "quando": "Hoje",
+     "titulo": "Prazo da 1ª parcela do 13º termina hoje; Caged de outubro sai às 14h30 e Focus pela manhã",
+     "resumo": "Empresas têm até esta segunda-feira para pagar a primeira metade do 13º salário, e a segunda vence em 20 de dezembro; o Dieese estima que o benefício injete quase R$ 400 bilhões na economia. O ministro Luiz Marinho apresenta os dados de emprego formal de outubro à tarde, e o Banco Central publica o boletim Focus, que na última edição projetou IPCA de 5,15% em 2026, acima do teto da meta.",
+     "fontes": [
+      {
+       "n": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/empresas-tem-ate-30-de-novembro-para-pagar-primeira-parcela-do-13o"
+      },
+      {
+       "n": "Ministério do Trabalho",
+       "u": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro/dados-do-novo-caged-de-outubro-serao-apresentados-na-segunda-feira-30"
+      },
+      {
+       "n": "Rádio Nacional (EBC)",
+       "u": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/economia/audio/2026-11/dieese-13o-pode-injetar-quase-r400-bilhoes-na-economia-brasileira"
+      },
+      {
+       "n": "SBT News",
+       "u": "https://sbtnews.sbt.com.br/noticia/economia/boletim-focus-mercado-eleva-projecao-para-o-ipca-a-5-15"
+      }
+     ]
+    },
     {
      "kicker": "Petróleo",
      "quando": "Hoje",
-     "titulo": "Opep+ se reúne e grupo de oito países encerra encontro sem citar cotas de produção para 2027",
-     "resumo": "Os membros que vinham ampliando a oferta se reuniram por videoconferência neste domingo e mantiveram as metas já fixadas, sem mencionar 2027 no comunicado, segundo a Reuters. A reunião ampla da aliança também ocorreu hoje, e todas as cotas em vigor vencem no fim de 2026.",
+     "titulo": "Opep+ congela cotas até março de 2027 e adia para junho a decisão sobre o resto do ano; Brent fica perto de US$ 95",
+     "resumo": "Sete países do grupo, entre eles Arábia Saudita e Rússia, mantiveram as metas de produção em reunião por videoconferência no domingo, no segundo adiamento em um mês, à espera de um estudo sobre capacidade de produção. O barril do Brent começou a segunda-feira cotado a cerca de US$ 95, abaixo do pico de US$ 120 deste ano.",
      "fontes": [
+      {
+       "n": "TV Sim Brasil",
+       "u": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/11/30/opep-adia-decisao-cotas-petroleo-ate-junho"
+      },
       {
        "n": "Daily Sabah (Reuters)",
        "u": "https://www.dailysabah.com/business/energy/opec-skips-to-mention-any-2027-quotas-after-meeting"
       },
       {
-       "n": "Yahoo Notícias",
-       "u": "https://es-us.noticias.yahoo.com/miembros-opep-referencia-cuotas-petr%C3%B3leo-144625440.html"
-      },
-      {
-       "n": "IstoÉ Dinheiro",
-       "u": "https://istoedinheiro.com.br/opep-producao-petroleo-dezembro-cotas-2027"
+       "n": "Diário Económico",
+       "u": "https://www.diarioeconomico.co.mz/2026/11/30/mercados/commodities/brent-perto-de-92-dolares-com-a-opep-a-adiar-decisoes/"
       }
      ]
     },
     {
      "kicker": "Investimento",
-     "quando": "Hoje",
+     "quando": "Ontem",
      "titulo": "Lula diz que investimento precisa passar de 20% do PIB e cobra crescimento mais rápido no quarto mandato",
      "resumo": "Depois de caminhar 3 km na Corrida do MEC, em Brasília, o presidente afirmou que a taxa de investimento, hoje em 16,7% do PIB, é baixa ante os 21% de 2010. Ele defendeu ampliar a indústria e exportar mais conhecimento, e não só matérias-primas.",
      "fontes": [
@@ -386,42 +376,6 @@
       {
        "n": "Estado do Pará Online",
        "u": "https://estadodoparaonline.com/lula-afirma-que-investimentos-no-brasil-devem-superar-20-do-pib"
-      }
-     ]
-    },
-    {
-     "kicker": "Calendário",
-     "quando": "Hoje",
-     "titulo": "Primeira parcela do 13º salário tem de ser paga até segunda-feira (30); Caged de outubro sai no mesmo dia",
-     "resumo": "Empregadores com carteira assinada devem depositar a primeira metade do benefício até 30 de novembro; a segunda vence em 20 de dezembro. O Ministério do Trabalho apresenta na segunda os dados de emprego formal de outubro.",
-     "fontes": [
-      {
-       "n": "Bem Paraná",
-       "u": "https://www.bemparana.com.br/noticias/economia/13o-salario-deve-ser-pago-ate-segunda-feira-30-de-novembro-veja-quem-tem-direito/"
-      },
-      {
-       "n": "Ministério do Trabalho",
-       "u": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro/dados-do-novo-caged-de-outubro-serao-apresentados-na-segunda-feira-30"
-      }
-     ]
-    },
-    {
-     "kicker": "Criptomoedas",
-     "quando": "Hoje",
-     "titulo": "Bitcoin passa o domingo perto de US$ 58 mil e ether cai para cerca de US$ 1.650",
-     "resumo": "A maior criptomoeda segue abaixo de US$ 60 mil, com índices de sentimento do mercado em nível de medo extremo. Analistas citam a saída de recursos de fundos nos EUA e a expectativa de alta de juros pelo Fed em dezembro.",
-     "fontes": [
-      {
-       "n": "BitNotícias",
-       "u": "https://bitnoticias.com.br/mercado/preco-do-ethereum-hoje-29-de-novembro-de-2026"
-      },
-      {
-       "n": "KuCoin News",
-       "u": "https://www.kucoin.com/news/insight/BTC/6b0bc8fcfe5fdf0007d5e01d"
-      },
-      {
-       "n": "La Nación",
-       "u": "https://www.lanacion.com.ar/economia/IA/bitcoin-hoy-precio-cotizacion-y-variacion-del-mercado-al-29-de-noviembre-nid29112026/"
       }
      ]
     },
@@ -467,70 +421,61 @@
    "id": "brasil",
    "nome": "Brasil",
    "cor": "--bra",
-   "nota": "Chuva em SP, metrô e violência",
+   "nota": "Chuva no Sudeste e feriados municipais",
    "itens": [
     {
      "kicker": "Clima",
      "quando": "Hoje",
-     "titulo": "Defesa Civil de SP renova alerta de chuva persistente até terça; semana teve três mortes e mais de 400 casas atingidas",
-     "resumo": "O estado segue com risco de deslizamentos e inundações, com chuva moderada a forte prevista até 1º de dezembro, e o gabinete de crise do El Niño foi acionado. Em Monte Alegre do Sul, um deslizamento matou uma jovem de 21 anos e um bebê; em Ubatuba, um homem morreu arrastado pelo rio Indaiá. Sumaré tem o maior número de casas afetadas, 249.",
+     "titulo": "Capital paulista tem alerta de tempestade nesta segunda, e novembro já é o 3º mais chuvoso da série do CGE",
+     "resumo": "O Inmet prevê até 50 mm de chuva, rajadas de vento e possível granizo na cidade de São Paulo, com maior chance de chuva no fim da tarde; o mês acumula 214,3 mm, cerca de 61% acima da média. O alerta da Defesa Civil para todo o estado vale até terça; desde o dia 25, as chuvas deixaram três mortos e mais de 400 casas atingidas.",
      "foto": {
       "src": "https://imagens.ebc.com.br/mkkkb_6IiPWVr4nQg-p5WTqirag=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/tnrgo_abr_130220193111.jpg?itok=zxp2ihDE",
       "credito": "Tânia Rêgo/Agência Brasil (arquivo)"
      },
      "fontes": [
       {
+       "n": "NC News",
+       "u": "https://ncnews.com.br/2026/11/30/sao-paulo-alerta-tempestades-segunda-30-novembro/"
+      },
+      {
        "n": "TV Sim Brasil",
        "u": "https://tvsimbrasil.com.br/sp/sao-paulo/infra/noticia/2026/11/29/chuva-mata-duas-sp-defesa-civil-renova-alerta"
       },
       {
-       "n": "Diário do Grande ABC",
-       "u": "https://www.dgabc.com.br/Noticia/4371360/defesa-civil-sp-tem-chuvas-persistentes-com-risco-de-deslizamentos-e-inundacoes"
-      },
-      {
-       "n": "CNN Brasil",
-       "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/novembro-de-2026-ja-e-o-terceiro-mais-chuvoso-da-serie-historica-de-sp/"
-      },
-      {
-       "n": "Itatiaia",
-       "u": "https://www.itatiaia.com.br/brasil/brasil-geral/brasil-geral-brasil-geral/inmet-alerta-para-risco-de-chuva-forte-em-sp-mg-e-rj-neste-domingo-29-veja-regioes/"
+       "n": "CGE",
+       "u": "https://www.cgesp.org/v3/noticias.jsp"
       }
      ]
     },
     {
-     "kicker": "São Paulo",
+     "kicker": "Minas Gerais",
      "quando": "Ontem",
-     "titulo": "Linha 17-Ouro do Metrô de SP fica seis horas parada por queda de energia e volta a operar à tarde",
-     "resumo": "A falha na subestação de Campo Belo interrompeu a linha, que atende oito estações, das 6h15 às 12h15 do sábado. O Metrô acionou ônibus gratuitos do Paese durante a paralisação, e a operação foi normalizada no início da tarde.",
-     "foto": {
-      "src": "https://imagens.ebc.com.br/jslEtDUqPx_N94tNMiGI3viwuAY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/08/05/_int1688.jpg?itok=mTNNAzwV",
-      "credito": "Paulo Pinto/Agência Brasil (arquivo)"
-     },
-     "destaque": false,
+     "titulo": "Juiz de Fora recebe 117 mm de chuva em três horas e entra em alerta máximo; Matias Barbosa decreta emergência",
+     "resumo": "O temporal levou a cidade ao nível mais alto de alerta para deslizamentos, e em Matias Barbosa o rio Paraibuna transbordou, e as aulas foram suspensas. O Inmet mantém aviso de perigo para áreas de Minas e do Rio, com previsão de novas pancadas à tarde e à noite.",
      "fontes": [
+      {
+       "n": "Agenda do Poder",
+       "u": "https://agendadopoder.com.br/rio-de-janeiro-e-minas-gerais-seguem-sob-alerta-de-perigo-para-chuva-nesta-segunda-feira/"
+      },
       {
        "n": "Agência Brasil",
-       "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/linha-17-ouro-do-metro-de-sao-paulo-volta-operar-apos-falha"
+       "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/tempestade-coloca-juiz-de-fora-mg-em-alerta-maximo"
+      },
+      {
+       "n": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-11/matias-barbosa-mg-decreta-situacao-de-emergencia-e-suspende-aulas"
       }
      ]
     },
     {
-     "kicker": "Violência",
-     "quando": "27/11",
-     "titulo": "Cantor Pedro Guimarães, da banda Os Primos, é morto a tiros em tentativa de assalto na zona sul de SP",
-     "resumo": "O músico de 39 anos foi abordado por criminosos em duas motos na avenida Bosque da Saúde quando guardava um instrumento no carro de um amigo. Segundo a SSP, os suspeitos usavam capacetes e bolsas parecidas com as de entregadores e ainda não foram identificados.",
+     "kicker": "Feriado",
+     "quando": "Hoje",
+     "titulo": "Dia do Evangélico é feriado em Brasília e em 98 cidades; não há feriado nacional",
+     "resumo": "Segundo a lista da Febraban, a folga vale no DF, em 24 municípios paulistas e em cidades como Barreira e Pindoretama, no Ceará, e pode alterar o funcionamento de bancos e órgãos públicos locais. O próximo feriado nacional é o Natal, numa sexta-feira.",
      "fontes": [
       {
-       "n": "Correio (BA)",
-       "u": "https://www.correio24horas.com.br/brasil/cantor-de-pagode-de-39-anos-morre-baleado-durante-tentativa-de-assalto-1126"
-      },
-      {
-       "n": "Metrópoles",
-       "u": "https://www.metropoles.com/sao-paulo/cantor-reage-e-assalto-e-morre-baleado-em-avenida-na-zona-sul-de-sao-paulo"
-      },
-      {
-       "n": "Diário do Grande ABC",
-       "u": "https://www.dgabc.com.br/Noticia/4371232/cantor-e-morto-a-tiros-durante-tentativa-de-assalto-na-zona-sul-de-sp"
+       "n": "O Povo",
+       "u": "https://www.opovo.com.br/noticias/curiosidades/2026/11/30/hoje-30-de-novembro-e-feriado-veja-onde-e-quem-folga-nesta-segunda-feira.html"
       }
      ]
     }
@@ -540,14 +485,66 @@
    "id": "mundo",
    "nome": "Mundo",
    "cor": "--int",
-   "nota": "Ormuz, cessar-fogo na Ucrânia e referendos na Suíça",
+   "nota": "Espanha, julgamento de Duterte, Ormuz, terremoto no Alasca e Ucrânia",
    "itens": [
+    {
+     "kicker": "Espanha",
+     "quando": "Ontem",
+     "titulo": "Com 99,97% apurado, PP e Vox somam 184 cadeiras e terão maioria absoluta no Congresso espanhol",
+     "resumo": "O Partido Popular, de Alberto Núñez Feijóo, ficou com 132 deputados e 32,5% dos votos; o PSOE de Pedro Sánchez, com 116 e 28,9%; o Vox, de Santiago Abascal, subiu de 33 para 52. Sánchez telefonou a Feijóo para reconhecer a derrota, e o formato do novo governo depende de acordo entre PP e Vox; nos EUA, Trump disse que o resultado é uma boa notícia.",
+     "fontes": [
+      {
+       "n": "Euronews",
+       "u": "https://pt.euronews.com/2026/11/30/trump-reage-a-derrota-eleitoral-de-sanchez-e-diz-que-merece-perder"
+      },
+      {
+       "n": "Metrópoles",
+       "u": "https://www.metropoles.com/mundo/direita-vence-eleicoes-na-espanha-e-vox-amplia-bancada-no-parlamento"
+      },
+      {
+       "n": "Anadolu",
+       "u": "https://www.aa.com.tr/en/world/morning-briefing-nov-30-2026/4142481"
+      },
+      {
+       "n": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/partido-popular-conservador-e-de-direita-vence-eleicoes-na-espanha"
+      }
+     ]
+    },
+    {
+     "kicker": "Tribunal Penal Internacional",
+     "quando": "Hoje",
+     "titulo": "Começa em Haia o julgamento de Rodrigo Duterte por crimes contra a humanidade",
+     "resumo": "O ex-presidente das Filipinas, de 81 anos, responde a três acusações ligadas a mortes na campanha antidrogas que comandou como prefeito e presidente; a acusação fala em até 30 mil mortos. A promotoria prevê menos de 100 testemunhas, e a decisão deve ficar para 2028.",
+     "fontes": [
+      {
+       "n": "Executive Digest",
+       "u": "https://executivedigest.sapo.pt/rodrigo-duterte-comeca-a-ser-julgado-hoje-no-tribunal-penal-internacional-por-crimes-contra-a-humanidade-o-que-esta-em-causa/"
+      },
+      {
+       "n": "TPI",
+       "u": "https://www.icc-cpi.int/news/opening-duterte-trial-30-november-2026-practical-information"
+      },
+      {
+       "n": "GMA News",
+       "u": "https://www.gmanetwork.com/news/topstories/nation/1011161/live-updates-rodrigo-duterte-trial-at-icc-day-1-nov-30-2026/story/"
+      }
+     ]
+    },
     {
      "kicker": "Oriente Médio",
      "quando": "Hoje",
-     "titulo": "Irã diz que dois petroleiros bateram em minas em Ormuz; EUA disparam contra cargueiro que tentou furar bloqueio",
-     "resumo": "A Marinha da Guarda Revolucionária afirma que um superpetroleiro com mais de 2 milhões de barris e outro navio foram atingidos no estreito, informação não confirmada de forma independente. O Comando Central dos EUA nega que o Irã controle a passagem e diz ter desabilitado a propulsão do cargueiro Pacific Archer, que saiu de Bandar Abbas, sem ferir a tripulação.",
+     "titulo": "Irã diz que proposta para reabrir Ormuz segue na mesa e ameaça data centers dos EUA se a guerra for retomada",
+     "resumo": "Teerã condiciona a normalização do tráfego no estreito ao fim do bloqueio naval americano aos seus portos; no fim de semana, a Guarda Revolucionária disse que dois petroleiros bateram em minas na passagem, versão não confirmada de forma independente. O Comando Central dos EUA nega que o Irã controle o estreito e diz ter desabilitado a propulsão de um cargueiro que tentou furar o bloqueio.",
      "fontes": [
+      {
+       "n": "Infobae (EFE)",
+       "u": "https://www.infobae.com/america/agencias/2026/11/30/lunes-30-de-noviembre-de-2026-0800-gmt/"
+      },
+      {
+       "n": "Anadolu",
+       "u": "https://www.aa.com.tr/en/world/morning-briefing-nov-30-2026/4142481"
+      },
       {
        "n": "24 Notícias (Sapo)",
        "u": "https://24noticias.sapo.pt/atualidade/artigos/irao-diz-que-dois-petroleiros-foram-atingidos-por-minas-no-estreito-de-ormuz-e-ameaca-manter-restricoes-a-navegacao"
@@ -555,82 +552,46 @@
       {
        "n": "Canal MT",
        "u": "https://www.canalmt.com.br/2026/11/29/veja-video-bloqueio-ao-ira-exercito-dos-eua-dispara-contra-navio-que-tentava-furar-cerco/"
+      }
+     ]
+    },
+    {
+     "kicker": "Alasca",
+     "quando": "Hoje",
+     "titulo": "Terremoto de magnitude 7,4 atinge as Ilhas Aleutas, e alerta de tsunami é cancelado",
+     "resumo": "O tremor ocorreu no mar de Bering, a cerca de 300 km de Attu, perto da meia-noite pelo horário de Brasília. As ilhas mais próximas do epicentro são desabitadas, e o impacto foi estimado como mínimo; sirenes tocaram por engano em partes do estado de Washington.",
+     "fontes": [
+      {
+       "n": "Correio da Manhã (Lusa)",
+       "u": "https://cmjornal.pt/mundo/detalhe/aviso-de-tsunami-cancelado-apos-sismo-de-magnitude-7-4-atingir-aleutas-no-alasca"
       },
       {
-       "n": "Correio da Manhã",
-       "u": "https://cmjornal.pt/mais-cm/especiais/conflito-no-medio-oriente/detalhe/exercito-dos-eua-rejeita-acusacoes-iranianas-sobre-taxas-a-navios-no-estreito-de-ormuz"
+       "n": "Excélsior",
+       "u": "https://www.excelsior.com.mx/internacional/terremoto-alaska-islas-aleutianas"
+      },
+      {
+       "n": "Anadolu",
+       "u": "https://www.aa.com.tr/en/world/morning-briefing-nov-30-2026/4142481"
       }
      ]
     },
     {
      "kicker": "Ucrânia",
-     "quando": "Hoje",
-     "titulo": "Zelensky diz estar pronto para cessar-fogo na linha de frente atual, mas rejeita acordo que faça a Ucrânia pagar pela guerra",
-     "resumo": "Em entrevista à Al Jazeera, o presidente ucraniano afirmou não reconhecer a anexação de territórios e pediu novas sanções a Moscou e mais ajuda militar. A declaração vem após ataques russos com cerca de 140 drones na madrugada e ao menos 10 civis mortos.",
+     "quando": "Ontem",
+     "titulo": "Zelensky diz aceitar cessar-fogo na atual linha de frente; Kremlin espera nova rodada com EUA e Ucrânia",
+     "resumo": "Em entrevista à Al Jazeera, o presidente ucraniano disse estar pronto para parar os combates onde estão e passar à diplomacia, sem reconhecer as anexações russas. Moscou exige a retirada ucraniana de quatro regiões e a renúncia à Otan, e diz esperar uma reunião trilateral antes do fim do ano, ainda sem data.",
      "fontes": [
       {
-       "n": "Diário de Notícias",
-       "u": "https://www.dn.pt/internacional/zelensky-ucrnia-pronta-para-um-cessar-fogo-mas-recusa-acordo-que-a-faa-pagar-pela-guerra-da-rssia"
+       "n": "Terra (Ansa)",
+       "u": "https://www.terra.com.br/noticias/mundo/zelensky-diz-estar-pronto-para-cessar-fogo-com-russia-na-linha-de-frente,03b0348864d85d8e2f971dbea0421154kbucgzbo.html"
       },
       {
-       "n": "SpaceMoney",
-       "u": "https://www.spacemoney.com.br/economia/exterior/zelensky-cessar-fogo-front-atual-pressao-eua"
+       "n": "Revista Oeste",
+       "u": "https://revistaoeste.com/mundo/zelensky-diz-que-aceita-cessar-fogo-nas-atuais-linhas-de-frente/"
       },
       {
-       "n": "Observador (Lusa)",
-       "u": "https://observador.pt/liveblogs/ataques-russos-matam-10-civis-na-ucrania-e-moscovo-anuncia-destruicao-de-mais-de-1-000-drones/"
-      },
-      {
-       "n": "Censor.net",
-       "u": "https://censor.net/en/news/4036107/101-out-of-140-enemy-drones-shot-down-air-force"
-      }
-     ]
-    },
-    {
-     "kicker": "Suíça",
-     "quando": "Hoje",
-     "titulo": "Suíços rejeitam alta de imposto para pagar 13ª aposentadoria e aprovam restrição a fogos de artifício",
-     "resumo": "Nos referendos deste domingo, os eleitores também aprovaram a flexibilização das regras de exportação de material bélico e rejeitaram a iniciativa tributária do partido Die Mitte para casais. No Equador, a população foi às urnas para escolher prefeitos e autoridades locais.",
-     "fontes": [
-      {
-       "n": "Swissinfo",
-       "u": "https://www.swissinfo.ch/ger/abstimmungen/resultate-der-abstimmung-vom-29-november-2026-in-der-schweiz/92358185"
-      },
-      {
-       "n": "20 minutes",
-       "u": "https://www.20min.ch/fr/story/votations-du-29-novembre-les-resultats-en-un-clin-d-oeil-103675589"
-      },
-      {
-       "n": "Rio Times",
-       "u": "https://www.riotimesonline.com/ecuador-elections-electoral-system-explained-2026/"
-      }
-     ]
-    },
-    {
-     "kicker": "Honduras",
-     "quando": "Hoje",
-     "titulo": "Ônibus cai em barranco no centro de Honduras e deixa ao menos nove mortos e 28 feridos",
-     "resumo": "O veículo, que ia de Tegucigalpa a La Esperanza, bateu numa caminhonete na manhã de domingo e saiu da pista na região de Comayagua, segundo os bombeiros. As causas estão sob investigação, e o presidente Nasry Asfura prestou condolências às famílias.",
-     "fontes": [
-      {
-       "n": "Francês News",
-       "u": "https://francesnews.com.br/post/2026/11/29/47778-acidente-com-onibus-deixa-nove-mortos-e-28-feridos-apos-veiculo-cair-em-barranco-em-honduras"
-      }
-     ]
-    },
-    {
-     "kicker": "Vaticano",
-     "quando": "Hoje",
-     "titulo": "No primeiro domingo do Advento, Leão XIV pede passos concretos de paz onde há guerra",
-     "resumo": "Diante de cerca de 20 mil pessoas na Praça de São Pedro, o papa pediu que a ajuda humanitária chegue às populações atingidas por conflitos. Ele também lembrou os 11 mártires da Guerra Civil Espanhola beatificados em Madri no sábado.",
-     "fontes": [
-      {
-       "n": "Vatican News",
-       "u": "https://www.vaticannews.va/pt/papa/news/2026-11/papa-leao-xiv-apelos-angelus-inicio-advento-paz-ajuda-guerra-26.html"
-      },
-      {
-       "n": "Sol",
-       "u": "https://sol.iol.pt/internacional/noticias/leao-xiv-pede-silencio-interior-e-oracao-na-preparacao-para-o-natal/20261129/6b0c35960cf294b9345ec269"
+       "n": "Observador",
+       "u": "https://observador.pt/liveblogs/kim-jong-un-visita-china-em-plena-aproximacao-bilateral/"
       }
      ]
     }
@@ -640,38 +601,38 @@
    "id": "esporte",
    "nome": "Esporte",
    "cor": "--esp",
-   "nota": "Briga contra a queda, vitória de Antonelli no Catar e empate do campeão",
+   "nota": "Reta final do Brasileirão, F1 e Copa do Brasil",
    "itens": [
     {
      "kicker": "Brasileirão",
-     "quando": "Hoje",
-     "titulo": "Corinthians e Mirassol vencem no segundo tempo e se afastam da queda; Grêmio, com um a menos, fica ameaçado",
-     "resumo": "No acompanhamento ao vivo, o Corinthians vencia o Grêmio por 3 a 1 em Itaquera, com gols de Yuri Alberto, Kaio César e contra de Balbuena, e o Mirassol batia o Athletico-PR por 3 a 0. O Internacional, que fez 1 a 0 no Bragantino com Matheus Bahia, chegaria a 41 pontos e empurraria o Grêmio, que teve Wallace expulso, para a zona de rebaixamento antes da última rodada, na quarta (2), com Grêmio x Mirassol e Cruzeiro x Inter.",
+     "quando": "Ontem",
+     "titulo": "Corinthians e Mirassol vencem e saem da zona; Grêmio e Inter ficam com 41 pontos e dependem da última rodada",
+     "resumo": "O Corinthians bateu o Grêmio por 3 a 1, o Mirassol fez 3 a 0 no Athletico-PR, e o Internacional venceu o Bragantino por 1 a 0; Corinthians e Mirassol têm 44 pontos, o Botafogo, 43, e Inter e Grêmio, 41, dentro do Z4 com Remo e Chapecoense, já rebaixados. Na quarta (2), o Corinthians se salva com empate diante do Remo, o Botafogo precisa vencer o Santos, e Grêmio e Inter precisam ganhar de Mirassol e Cruzeiro.",
      "fontes": [
       {
+       "n": "Diário do Grande ABC",
+       "u": "https://www.dgabc.com.br/Noticia/4371441/como-fica-a-briga-contra-o-rebaixamento-na-ultima-rodada-do-brasileirao-2026-"
+      },
+      {
        "n": "Espaço do Povo",
-       "u": "https://espacodopovo.com.br/corinthians-x-gremio-37-rodada-z4/"
+       "u": "https://espacodopovo.com.br/brasileirao-2026-tabela-jogos-37-rodada/"
       },
       {
-       "n": "ESPN",
-       "u": "https://www.espn.com.br/futebol/estatisticas-equipes/_/jogoId/401841334/liga/bra.1"
-      },
-      {
-       "n": "Lance!",
-       "u": "https://www.lance.com.br/futebol-nacional/veja-gols-em-mirassol-x-athletico-pr-edson-carioca-faz-o-segundo.html"
-      },
-      {
-       "n": "VAVEL",
-       "u": "https://www.vavel.com/br/futebol/2026/11/29/1281380-internacional-x-bragantino-ao-vivo-onde-assistir-escalacoes-e-tempo-real-no-brasileirao-serie-a.html"
+       "n": "Metrópoles",
+       "u": "https://www.metropoles.com/esportes/confira-os-melhores-momentos-dos-jogos-deste-domingo-29-11-do-brasileirao"
       }
      ]
     },
     {
      "kicker": "Fórmula 1",
-     "quando": "Hoje",
-     "titulo": "Antonelli vence o GP do Catar depois de problema no pit stop de Russell; Bortoleto pontua em 10º",
-     "resumo": "Russell largou na pole, mas perdeu posições quando a Mercedes não conseguiu tirar detritos do carro na parada e terminou em 2º, à frente de Piastri. Verstappen, 4º, garantiu o vice-campeonato; Rafael Câmara chegou em 16º, e a temporada termina na próxima etapa.",
+     "quando": "Ontem",
+     "titulo": "Antonelli vence o GP do Catar, a 10ª vitória no ano, e Bortoleto pontua em 10º",
+     "resumo": "O italiano da Mercedes, já campeão, terminou 31 segundos à frente de George Russell, que largou na pole e perdeu tempo no pit stop; Oscar Piastri foi o terceiro, e Rafael Câmara chegou em 16º. A temporada termina no GP de Abu Dhabi, no domingo (6), às 10h.",
      "fontes": [
+      {
+       "n": "Mix Vale",
+       "u": "https://www.mixvale.com.br/2026/11/29/antonelli-vence-no-catar-e-chega-a-10a-vitoria-abu-dhabi-fecha-a-f1-2026/"
+      },
       {
        "n": "Terra",
        "u": "https://www.terra.com.br/esportes/automobilismo/formula1/f1-antonelli-vence-o-grande-premio-do-catar-2026-bortoleto-e-decimo-e-camara-16,b162ae7dce02e7456079426aacdd7ea6lc0p755d.html"
@@ -679,18 +640,14 @@
       {
        "n": "Grande Prêmio",
        "u": "https://grandepremio.com/br/f1/antonelli-passeia-no-azar-de-russell-e-vence-gp-do-catar-de-f1-bortoleto-pontua/"
-      },
-      {
-       "n": "O Liberal",
-       "u": "https://www.oliberal.com/esportes/f1-antonelli-vence-gp-catar-bortoleto-10-camara-16-1.1199527"
       }
      ]
     },
     {
      "kicker": "Brasileirão",
-     "quando": "Hoje",
+     "quando": "Ontem",
      "titulo": "Campeão, Flamengo cede empate ao Coritiba no fim, 2 a 2, e Pedro iguala Viveros na artilharia",
-     "resumo": "Pedro, de pênalti, e Samuel Lino viraram o jogo no Couto Pereira, mas Tinga empatou para o Coritiba, que tinha marcado com Josué. Pedro chega a 21 gols, como Kevin Viveros, do Athletico; o Coritiba, 12º com 46 pontos, segue na briga por vaga na Sul-Americana.",
+     "resumo": "Pedro, de pênalti, e Samuel Lino viraram o jogo no Couto Pereira, mas Tinga empatou para o Coritiba, que tinha marcado com Josué. Pedro chega a 21 gols, como Kevin Viveros, do Athletico; o Coritiba, 12º com 46 pontos, segue na briga por vaga na Sul-Americana. Na mesma rodada, o Vasco venceu o Atlético-MG por 2 a 0 no Mineirão, e o Santos bateu o Vitória por 3 a 2.",
      "fontes": [
       {
        "n": "CNN Brasil",
@@ -703,30 +660,18 @@
       {
        "n": "Metrópoles",
        "u": "https://www.metropoles.com/esportes/brasileirao-coritiba-e-flamengo-empatam-em-2-x-2-no-couto-pereira"
-      }
-     ]
-    },
-    {
-     "kicker": "Brasileirão",
-     "quando": "Ontem",
-     "titulo": "Botafogo perde para o Bahia por 2 a 1 no Nilton Santos e fica perto da zona de rebaixamento",
-     "resumo": "Com a vitória, o Bahia garantiu vaga na Libertadores. O Botafogo, 14º colocado, fecha o campeonato contra o Santos na quarta-feira (2), às 21h30.",
-     "fontes": [
-      {
-       "n": "ESPN",
-       "u": "https://www.espn.com.br/futebol/brasileirao/artigo/_/id/17571354/quem-pode-cair-hoje-contas-todos-times-brigam-contra-rebaixamento-brasileirao"
       },
       {
-       "n": "Alô Alô Bahia",
-       "u": "https://aloalobahia.com/esportes/2026/11/29/brasileirao-serie-a-jogos-de-hoje-29-11-podem-definir-rebaixamento-e-novas-vagas-na-libertadores/"
+       "n": "Metrópoles",
+       "u": "https://www.metropoles.com/esportes/confira-os-melhores-momentos-dos-jogos-deste-domingo-29-11-do-brasileirao"
       }
      ]
     },
     {
-     "kicker": "Libertadores",
-     "quando": "Ontem",
-     "titulo": "Palmeiras vence o Estudiantes por 1 a 0 em Montevidéu e conquista a Libertadores pela quarta vez",
-     "resumo": "Ramón Sosa marcou no início do segundo tempo, após desvio de Jhon Arias, e deu o tetra ao clube. Abel Ferreira chega à terceira Libertadores pelo Palmeiras, que garante vaga na Recopa e no Mundial de Clubes de 2029.",
+     "kicker": "Palmeiras",
+     "quando": "28/11",
+     "titulo": "Tetra da Libertadores, Palmeiras volta a decidir no domingo, contra o Grêmio, a Copa do Brasil em jogo único",
+     "resumo": "O time de Abel Ferreira venceu o Estudiantes por 1 a 0 no sábado, em Montevidéu, e conquistou a quarta Libertadores. A final da Copa do Brasil será no domingo (6), às 16h, no Mané Garrincha, em Brasília, a primeira em jogo único na história do torneio.",
      "fontes": [
       {
        "n": "Gazeta Esportiva",
@@ -734,11 +679,19 @@
       },
       {
        "n": "Lance!",
-       "u": "https://www.lance.com.br/palmeiras/ao-vivo-acompanhe-palmeiras-x-estudiantes-na-final-da-libertadores.html"
-      },
+       "u": "https://www.lance.com.br/futebol-nacional/palmeiras-e-gremio-decidem-copa-do-brasil-em-jogo-unico-veja-data-e-horario.html"
+      }
+     ]
+    },
+    {
+     "kicker": "Inglaterra",
+     "quando": "Ontem",
+     "titulo": "Manchester City e Arsenal empatam por 2 a 2 em Londres",
+     "resumo": "O gol de empate saiu aos 38 do segundo tempo, numa bola que desviou em Jurriën Timber, no Emirates Stadium.",
+     "fontes": [
       {
-       "n": "Perfil (442)",
-       "u": "https://442.perfil.com/noticias/futbol/palmeiras-vs-estudiantes-por-la-final-de-la-copa-libertadores-2026.phtml"
+       "n": "Anadolu",
+       "u": "https://www.aa.com.tr/en/world/morning-briefing-nov-30-2026/4142481"
       }
      ]
     }
@@ -748,69 +701,61 @@
    "id": "saude",
    "nome": "Saúde",
    "cor": "--sau",
-   "nota": "Dia D contra a dengue, covid e piso da enfermagem",
+   "nota": "Covid, saúde indígena e futuro de Padilha",
    "itens": [
     {
-     "kicker": "Dengue",
-     "quando": "Ontem",
-     "titulo": "Dia D contra a dengue mobiliza dez estados e o DF; casos caem 67% em 2026, mas governo prevê alta em 2027",
-     "resumo": "O ministro Alexandre Padilha acompanhou as ações em Taguatinga (DF), e o Ministério da Saúde vai enviar mensagens por WhatsApp e Gov.br a mais de 30 milhões de pessoas. De janeiro a outubro foram 489,1 mil casos prováveis de dengue, ante 1,5 milhão em 2025. A pasta atualizou o plano de contingência por causa da previsão de um forte El Niño.",
+     "kicker": "Covid",
+     "quando": "28/11",
+     "titulo": "Variante PJ.2.1 já domina no Rio e pode explicar a nova alta de covid no país, diz Fiocruz",
+     "resumo": "A covid responde por 11,5% dos casos positivos de síndrome respiratória grave nas últimas quatro semanas, com crescimento em cinco estados e no DF, mas as internações seguem em nível baixo. No Rio, a variante apareceu em 58% das amostras sequenciadas entre outubro e novembro; a OMS a classifica como variante sob monitoramento.",
+     "foto": {
+      "src": "fotos/vacina.jpg",
+      "credito": "Tomaz Silva/Agência Brasil (arquivo)"
+     },
      "fontes": [
+      {
+       "n": "TV Sim Brasil",
+       "u": "https://tvsimbrasil.com.br/brasil/saude/noticia/2026/11/28/por-que-casos-covid-sobem-variante-pj21"
+      },
       {
        "n": "Agência Brasil",
-       "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/estados-fazem-dia-d-contra-dengue-zika-e-chikungunya"
+       "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/aumento-de-casos-de-covid-19-pode-estar-relacionado-nova-variante"
       },
       {
-       "n": "O Povo",
-       "u": "https://opovo.com.br/noticias/ceara/2026/11/28/ministerio-da-saude-realiza-dia-d-contra-mosquito-da-dengue.html"
-      }
-     ],
-     "foto": {
-      "src": "https://imagens.ebc.com.br/pIXOsEWPv_MhV_sHAXyue7lQOaI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/28/pzzb1547.jpg?itok=2V-0uW8c",
-      "credito": "Fabio Rodrigues-Pozzebom/Agência Brasil"
-     }
-    },
-    {
-     "kicker": "Covid",
-     "quando": "27/11",
-     "titulo": "Casos graves de covid seguem em alta em nove unidades da federação, e Saúde reforça vacinação",
-     "resumo": "O boletim InfoGripe da Fiocruz aponta aumento de síndrome respiratória por covid em estados do Sul, do Sudeste, na Bahia e no DF, com Pará e Rio de Janeiro em nível de alerta. O ministério enviou 2,1 milhões de doses extras e monitora a variante PJ.2.1, ainda sem relação comprovada com a alta.",
-     "fontes": [
-      {
-       "n": "Fiocruz",
-       "u": "https://agencia.fiocruz.br/infogripe-casos-de-covid-19-seguem-aumentando-no-brasil"
-      },
-      {
-       "n": "Brasil de Fato",
-       "u": "https://www.brasildefato.com.br/2026/11/27/ministerio-da-saude-reforca-vacinacao-contra-covid-19-e-monitora-nova-variante/"
-      },
-      {
-       "n": "Ministério da Saúde",
-       "u": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/novembro/ministerio-da-saude-reforca-vacinacao-contra-covid-19-com-mensagens-a-populacao-e-envio-de-doses-aos-estados"
+       "n": "Paranaíba Mais",
+       "u": "https://paranaibamais.com.br/saude/nova-variante-pode-estar-por-tras-do-aumento-de-casos-graves-de-covid-19-no-brasil-diz-fiocruz/"
       }
      ]
     },
     {
-     "kicker": "Enfermagem",
+     "kicker": "Saúde indígena",
      "quando": "Ontem",
-     "titulo": "Ministério da Saúde revoga portaria que reduzia repasses federais para o piso da enfermagem",
-     "resumo": "A revogação saiu em edição extra do Diário Oficial de sexta e foi assinada pelo ministro Alexandre Padilha. A norma anulada previa corte de 30% na assistência da União já em novembro, fim dos repasses em 2033 e custeio do piso pelos empregadores em novos contratos.",
+     "titulo": "Política de saúde dos povos indígenas passa a incluir atendimento psicossocial no SUS",
+     "resumo": "A portaria assinada por Alexandre Padilha atualiza a política nacional, pactuada em 19 de novembro com estados e municípios, e valoriza medicinas e conhecimentos tradicionais. O ministério não informou prazo para a implantação nos territórios.",
      "fontes": [
       {
-       "n": "Cofen",
-       "u": "https://www.cofen.gov.br/ministerio-da-saude-revoga-portaria-que-reduzia-repasses-para-o-pagamento-do-piso-da-enfermagem/"
+       "n": "TV Sim Brasil",
+       "u": "https://tvsimbrasil.com.br/brasil/saude/noticia/2026/11/29/ministerio-saude-inclui-psicossocial-saude-indigena"
       }
      ]
     },
     {
-     "kicker": "Mpox",
+     "kicker": "Ministério",
      "quando": "Ontem",
-     "titulo": "Estado do Rio chega a 475 casos confirmados de mpox; Niterói concentra metade dos registros do Leste Fluminense",
-     "resumo": "Niterói passou de 26 para 31 casos em pouco mais de uma semana, e o estado tem ainda 673 notificações em investigação e uma morte confirmada no ano. A prefeitura orienta procurar atendimento em caso de lesões na pele com febre ou ínguas; a vacinação, limitada pelas doses disponíveis, começa por pessoas com HIV e imunidade baixa.",
+     "titulo": "Padilha diz que cabe a Lula decidir se ele segue na Saúde e afirma que ajuste fiscal já estava previsto no orçamento",
+     "resumo": "O ministro não quis comentar a escolha de Trabuco para a Fazenda nem possíveis cortes; segundo o Estadão, a tendência é que ele permaneça no quarto mandato. Padilha disse que a mudança no cálculo da receita que serve de base ao piso da saúde já estava considerada nas contas da pasta.",
      "fontes": [
       {
-       "n": "Cidade de Niterói",
-       "u": "https://cidadedeniteroi.com/saude/mpox-niteroi-31-casos-leste-fluminense-28-novembro/"
+       "n": "Correio do Estado (Estadão Conteúdo)",
+       "u": "https://correiodoestado.com.br/cidades/2026/11/30/padilha-sobre-seguir-no-ministerio-da-saude-quem-decide-e-o-presidente.html"
+      },
+      {
+       "n": "O Antagonista",
+       "u": "https://oantagonista.com.br/brasil/padilha-diz-que-lula-decidira-se-ele-continua-no-ministerio-da-saude/"
+      },
+      {
+       "n": "Diario de Pernambuco",
+       "u": "https://www.diariodepernambuco.com.br/politica/2026/11/11730234-padilha-sobre-seguir-no-ministerio-da-saude-quem-decide-e-o-presidente.html"
       }
      ]
     }
@@ -820,11 +765,35 @@
    "id": "educacao",
    "nome": "Educação",
    "cor": "--edu",
-   "nota": "Corrida do MEC, reaplicação do Enem e Pé-de-Meia",
+   "nota": "Enade, cursos de Medicina e Pé-de-Meia",
    "itens": [
     {
+     "kicker": "Enade",
+     "quando": "Ontem",
+     "titulo": "Concluintes de 18 áreas fazem o Enade; faltar sem justificativa impede a colação de grau",
+     "resumo": "A prova foi aplicada das 13h30 às 17h30 para formandos de bacharelados e cursos superiores de tecnologia, como Arquitetura, Computação, Biologia, Química e Engenharias. O exame é componente obrigatório do currículo e serve para avaliar a qualidade dos cursos.",
+     "foto": {
+      "src": "fotos/enamed.jpg",
+      "credito": "Marcelo Camargo/Agência Brasil (arquivo)"
+     },
+     "fontes": [
+      {
+       "n": "Metrópoles",
+       "u": "https://www.metropoles.com/brasil/provas-do-enade-ocorrem-neste-domingo-29-11-veja-horarios-e-o-que-levar"
+      },
+      {
+       "n": "Inep",
+       "u": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/noticias/enade/provas-do-enade-para-concluintes-de-bacharelado-e-de-tecnologia-ocorrem-neste-domingo-29"
+      },
+      {
+       "n": "O Tempo",
+       "u": "https://www.otempo.com.br/educacao/2026/11/27/enade-2026-provas-serao-aplicadas-neste-domingo-29-veja-horarios-cursos-avaliados-e-regras"
+      }
+     ]
+    },
+    {
      "kicker": "MEC",
-     "quando": "Hoje",
+     "quando": "Ontem",
      "titulo": "Lula participa da Corrida do MEC na Esplanada e diz que vai manter investimentos em educação no quarto mandato",
      "resumo": "O evento marcou os 96 anos do ministério e teve cerca de 7 mil inscritos; Lula fez o percurso de 3 km em cerca de 35 minutos ao lado de Janja e dos ministros Leonardo Barchini e Alexandre Padilha. Segundo o SBT News, o presidente pretende manter Barchini na Educação.",
      "foto": {
@@ -851,14 +820,48 @@
      ]
     },
     {
+     "kicker": "Medicina",
+     "quando": "28/11",
+     "titulo": "Mudança em lei pode livrar 99 cursos de Medicina de restrições do MEC após o Enamed",
+     "resumo": "Segundo a Gazeta do Povo, a alteração no artigo 14 da Lei 15.527, sancionada em 6 de novembro, foi pedida pela bancada do União Brasil e aceita pelo MEC durante a negociação, de acordo com o relator, Doutor Luizinho (PP-RJ). O ministério diz que sua consultoria jurídica ainda analisa o alcance da lei sobre os cursos punidos em março.",
+     "lados": [
+      {
+       "quem": "Relator",
+       "txt": "Doutor Luizinho afirma que a mudança foi pedida pelo União Brasil e aceita pelo MEC na negociação do texto."
+      },
+      {
+       "quem": "MEC",
+       "txt": "Diz que ainda não há conclusão sobre os efeitos da lei nos cursos que receberam medidas cautelares."
+      }
+     ],
+     "fontes": [
+      {
+       "n": "Gazeta do Povo",
+       "u": "https://www.gazetadopovo.com.br/vida-e-cidadania/governo-lula-aceitou-acordo-que-pode-anistiar-99-cursos-de-medicina-com-mau-desempenho/"
+      }
+     ]
+    },
+    {
+     "kicker": "Pé-de-Meia",
+     "quando": "Hoje",
+     "titulo": "Pé-de-Meia: último dia do calendário de pagamento da parcela de novembro",
+     "resumo": "O valor é de R$ 200 no ensino médio regular e de R$ 225 na EJA, para quem teve ao menos 80% de frequência em setembro. O calendário escalonado de pagamentos se encerra em 30 de novembro.",
+     "foto": {
+      "src": "fotos/pedemeia.jpg",
+      "credito": "Antônio Cruz/Agência Brasil (arquivo)"
+     },
+     "fontes": [
+      {
+       "n": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/pe-de-meia-nascidos-em-setembro-e-outubro-recebem-parcela-de-r-200"
+      }
+     ]
+    },
+    {
      "kicker": "Enem",
      "quando": "27/11",
      "titulo": "Inep divulga resultado dos pedidos de reaplicação do Enem; nova prova é em 15 e 16 de dezembro",
      "resumo": "A resposta está na Página do Participante. A reaplicação atende quem teve problemas logísticos, como falta de energia em 39 locais no primeiro dia e em 11 no segundo, ou doença; as notas saem em 18 de janeiro.",
-     "foto": {
-      "src": "fotos/enamed.jpg",
-      "credito": "Marcelo Camargo/Agência Brasil (arquivo)"
-     },
      "fontes": [
       {
        "n": "iBand CE (Agência Brasil)",
@@ -885,34 +888,6 @@
        "u": "https://www.correiobraziliense.com.br/cbradar/reaplicacao-do-enem-2026-sera-na-terca-e-na-quarta-15-e-16-de-dezembro-so-para-quem-teve-o-pedido-aceito-o-resultado-individual-sai-em-18-de-janeiro/"
       }
      ]
-    },
-    {
-     "kicker": "Pé-de-Meia",
-     "quando": "27/11",
-     "titulo": "Pé-de-Meia: calendário da parcela de novembro termina nesta segunda (30)",
-     "resumo": "O valor é de R$ 200 no ensino médio regular e de R$ 225 na EJA, para quem teve ao menos 80% de frequência em setembro. O calendário escalonado de pagamentos se encerra em 30 de novembro.",
-     "foto": {
-      "src": "fotos/pedemeia.jpg",
-      "credito": "Antônio Cruz/Agência Brasil (arquivo)"
-     },
-     "fontes": [
-      {
-       "n": "Agência Brasil",
-       "u": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/pe-de-meia-nascidos-em-setembro-e-outubro-recebem-parcela-de-r-200"
-      }
-     ]
-    },
-    {
-     "kicker": "Amazonas",
-     "quando": "Ontem",
-     "titulo": "Após dois dias de aulas suspensas por fumaça em Manaus, alerta de chuva traz previsão de melhora do ar",
-     "resumo": "As redes estadual e municipal e instituições de ensino superior suspenderam aulas presenciais na quinta e na sexta por causa da fumaça de queimadas, que levou a qualidade do ar a níveis de \"muito ruim\" a \"péssimo\". O Inmet emitiu alerta de chuvas intensas para a capital e boa parte do estado.",
-     "fontes": [
-      {
-       "n": "Amazonas Hoje",
-       "u": "https://amazonashoje.com.br/noticias/apos-dias-sob-nuvem-de-fumaca-e-suspensao-de-aulas-inmet-emite-alerta-de-chuvas-intensas-para-manaus/"
-      }
-     ]
     }
    ]
   },
@@ -920,49 +895,53 @@
    "id": "ciencia",
    "nome": "Ciência e tecnologia",
    "cor": "--cie",
-   "nota": "IA no crédito e na medicina e balanço da Semana de Ciência",
+   "nota": "Espaço, chips e temporada de furacões",
    "itens": [
     {
-     "kicker": "Startups",
+     "kicker": "Espaço",
      "quando": "Ontem",
-     "titulo": "NeoSpace, comprada pelo Itaú por R$ 2,9 bilhões, vence a categoria de IA do Startup Awards",
-     "resumo": "A empresa usa inteligência artificial em crédito, gestão financeira e prevenção a fraudes; a venda, anunciada em outubro, ainda depende do aval do Cade e do Banco Central. Os fundadores já tinham vendido a Zup ao mesmo banco em 2019.",
+     "titulo": "Primeiro astronauta estrangeiro a visitar a estação chinesa volta à Terra na Shenzhou-23",
+     "resumo": "O paquistanês Muhammad Zeeshan Ali pousou no deserto de Gobi com os chineses Zhang Zhiyuan e Li Jiaying, depois de cerca de cinco dias na Tiangong e quatro experimentos conjuntos. O comandante Zhu Yangzhu continua na estação e deve ser o primeiro chinês a completar um ano seguido em órbita.",
      "fontes": [
       {
-       "n": "TV Sim Brasil",
-       "u": "https://tvsimbrasil.com.br/brasil/negocios/noticia/2026/11/28/neospace-vence-premio-ia-venda-itau"
+       "n": "Space.com",
+       "u": "https://www.space.com/space-exploration/human-spaceflight/pakistan-astronaut-returns-earth-from-tiangong-space-station-china-shenzhou-23-mission"
+      },
+      {
+       "n": "Infobae (EFE)",
+       "u": "https://www.infobae.com/america/agencias/2026/11/30/lunes-30-de-noviembre-de-2026-0800-gmt/"
+      },
+      {
+       "n": "Express Tribune",
+       "u": "https://tribune.com.pk/story/2643010/chinas-shenzhou-23-spacecraft-carrying-pakistani-astronaut-begins-journey-back-to-earth"
       }
      ]
     },
     {
-     "kicker": "Ciência na escola",
+     "kicker": "Chips",
      "quando": "Ontem",
-     "titulo": "Semana Nacional de Ciência e Tecnologia, com o tema ‘Ciência Delas’, terminou no sábado na Esplanada",
-     "resumo": "A 23ª edição tem programação gratuita na Esplanada dos Ministérios, com foco na participação feminina na ciência. Foi no evento que os ministérios da Saúde e da Ciência lançaram o edital de R$ 120 milhões para pesquisa clínica.",
+     "titulo": "De volta ao comando da Nvidia, Jensen Huang depõe no Congresso dos EUA nesta semana sobre chips que chegaram à China",
+     "resumo": "Reconduzido ao cargo após 11 dias afastado, o executivo deve falar a comissões da Câmara na terça e ao Senado na quinta, enquanto a empresa realiza sua conferência GTC em Washington. Parlamentares investigam possíveis violações das regras de exportação e negociam projetos que endurecem a venda de chips à China.",
      "fontes": [
       {
-       "n": "Agência Brasil",
-       "u": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/semana-nacional-de-ciencia-e-tecnologia-segue-ate-sabado"
+       "n": "InvestNews (Bloomberg)",
+       "u": "https://investnews.com.br/negocios/nvidia-jensen-huang-congresso-hostil/"
       },
       {
-       "n": "MCTI",
-       "u": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/11/23a-semana-nacional-de-ciencia-e-tecnologia-comeca-nesta-terca-feira-24-com-programacao-gratuita-em-brasilia"
-      },
-      {
-       "n": "Vermelho",
-       "u": "https://vermelho.org.br/2026/11/23/semana-de-ciencia-e-tecnologia-comeca-nesta-terca-24-com-protagonismo-feminino-na-esplanada/"
+       "n": "Times Brasil",
+       "u": "https://timesbrasil.com.br/empresas-e-negocios/tecnologia-e-inovacao/jensen-huang-enfrentara-interrogatorio-em-washington-no-mesmo-dia-em-que-a-nvidia-lancara-novos-produtos-na-gtc/"
       }
      ]
     },
     {
-     "kicker": "Saúde digital",
-     "quando": "27/11",
-     "titulo": "FDA libera ferramenta de IA que estima risco de câncer de mama em mamografias 3D",
-     "resumo": "O software da DeepHealth calcula a probabilidade de a paciente desenvolver a doença a partir do exame, e um código de cobrança próprio passa a valer nos EUA em janeiro. No mesmo dia, o Google informou que exigirá interfaces seguras para agentes de IA a partir de fevereiro de 2027.",
+     "kicker": "Clima",
+     "quando": "Hoje",
+     "titulo": "Temporada de furacões no Atlântico termina como uma das menos ativas em cem anos",
+     "resumo": "Foram dez tempestades com nome e um único furacão, segundo balanço divulgado no último dia oficial da temporada. Meteorologistas associam o resultado ao El Niño, que tende a inibir a formação de furacões no Atlântico.",
      "fontes": [
       {
-       "n": "RIO Rundown",
-       "u": "https://riorundown.substack.com/p/ai-news-nov-27-2026-ai-infrastructure"
+       "n": "Infobae (EFE)",
+       "u": "https://www.infobae.com/america/agencias/2026/11/30/lunes-30-de-noviembre-de-2026-0200-gmt/"
       }
      ]
     }
@@ -972,11 +951,31 @@
    "id": "cultura",
    "nome": "Cultura e entretenimento",
    "cor": "--cul",
-   "nota": "Mortes de Sombra, Pádua Moreira e Mike Love",
+   "nota": "Mortes de Pádua Moreira, Sombra e Mike Love",
    "itens": [
     {
+     "kicker": "Dublagem",
+     "quando": "Ontem",
+     "titulo": "Morre aos 84 anos Pádua Moreira, voz brasileira de Zazu, Darth Vader e Palpatine",
+     "resumo": "A morte do dublador alagoano foi anunciada neste domingo pela Dublapédia Brasil, sem causa divulgada. Em cinco décadas de carreira, ele também dirigiu a dublagem dos três primeiros episódios de Star Wars lançados entre 1999 e 2005 e deu voz ao Lotso, de Toy Story 3.",
+     "fontes": [
+      {
+       "n": "Omelete",
+       "u": "https://www.omelete.com.br/filmes/morre-padua-moreira-dublador-zazu-darth-vader-palpatine-84-anos"
+      },
+      {
+       "n": "CinePOP",
+       "u": "https://cinepop.com.br/morre-padua-moreira-dublador-de-o-rei-leao-aladdin-e-ratatouille-777780/"
+      },
+      {
+       "n": "O Vício",
+       "u": "https://ovicio.com.br/padua-moreira-lenda-da-dublagem-brasileira-morre-aos-84-anos/"
+      }
+     ]
+    },
+    {
      "kicker": "Televisão",
-     "quando": "Hoje",
+     "quando": "Ontem",
      "titulo": "Morre aos 69 anos Alvino Batista Soares, o Sombra do Programa do Ratinho",
      "resumo": "O locutor, que aparecia só em silhueta atrás de uma tela iluminada, trabalhava com Ratinho desde 1993, no rádio, na Record e no SBT. A morte foi anunciada pelo apresentador neste domingo; a causa não foi confirmada pela família, e colegas como Celso Portiolli e Marquito publicaram homenagens.",
      "fontes": [
@@ -999,50 +998,10 @@
      ]
     },
     {
-     "kicker": "Dublagem",
-     "quando": "Hoje",
-     "titulo": "Morre aos 84 anos Pádua Moreira, voz brasileira de Zazu, Darth Vader e Palpatine",
-     "resumo": "A morte do dublador alagoano foi anunciada neste domingo pela Dublapédia Brasil, sem causa divulgada. Em cinco décadas de carreira, ele também dirigiu a dublagem dos três primeiros episódios de Star Wars lançados entre 1999 e 2005 e deu voz ao Lotso, de Toy Story 3.",
-     "fontes": [
-      {
-       "n": "Omelete",
-       "u": "https://www.omelete.com.br/filmes/morre-padua-moreira-dublador-zazu-darth-vader-palpatine-84-anos"
-      },
-      {
-       "n": "CinePOP",
-       "u": "https://cinepop.com.br/morre-padua-moreira-dublador-de-o-rei-leao-aladdin-e-ratatouille-777780/"
-      },
-      {
-       "n": "O Vício",
-       "u": "https://ovicio.com.br/padua-moreira-lenda-da-dublagem-brasileira-morre-aos-84-anos/"
-      }
-     ]
-    },
-    {
-     "kicker": "Famosos",
-     "quando": "Hoje",
-     "titulo": "Fábio Assunção homenageia o irmão Fernando, morto aos 52 anos, e recebe apoio de colegas",
-     "resumo": "O ator contou nas redes que o irmão morreu dormindo na quarta-feira (25) e que os dois tinham se reaproximado cinco meses antes, na morte do pai. Artistas como Cássio Gabus Mendes, Maisa e Adriane Galisteu deixaram mensagens de solidariedade.",
-     "fontes": [
-      {
-       "n": "Metrópoles",
-       "u": "https://www.metropoles.com/colunas/fabia-oliveira/famosos-se-solidarizam-com-fabio-assuncao-apos-morte-do-irmao"
-      },
-      {
-       "n": "Jovem Pan (Estadão Conteúdo)",
-       "u": "https://jovempan.com.br/entretenimento/famosos/fabio-assuncao-lamenta-morte-do-irmao-sinto-falta-do-que-nao-vivemos-juntos/"
-      },
-      {
-       "n": "Band",
-       "u": "https://www.band.com.br/entretenimento/celebridades/fabio-assuncao-lamenta-morte-do-irmao-aos-52-anos-e-faz-desabafo"
-      }
-     ]
-    },
-    {
      "kicker": "Morte",
-     "quando": "Ontem",
+     "quando": "28/11",
      "titulo": "Morre aos 85 anos Mike Love, cofundador e uma das vozes dos Beach Boys",
-     "resumo": "O músico morreu no sábado em casa, em Los Angeles, segundo sua assessora; a causa não foi divulgada. Coautor de sucessos como ‘Good Vibrations’ e ‘California Girls’, ele fundou a banda em 1961 com os primos Wilson e Al Jardine e havia cancelado shows ao longo de 2026.",
+     "resumo": "O músico morreu na noite de sábado em casa, em Malibu, na Califórnia, segundo sua assessora; a causa não foi divulgada. Coautor de sucessos como ‘Good Vibrations’ e ‘Kokomo’, ele fundou a banda em 1961, e com sua morte Al Jardine passa a ser o único integrante vivo da formação original.",
      "fontes": [
       {
        "n": "CNN Brasil",
@@ -1055,31 +1014,27 @@
       {
        "n": "Vagalume",
        "u": "https://www.vagalume.com.br/news/2026/11/29/mike-love-cofundador-e-uma-das-vozes-dos-beach-boys-morre-aos-85-anos.html"
+      },
+      {
+       "n": "DOL (Zero Hora)",
+       "u": "https://dol.com.br/entretenimento/fama/969688/cofundador-dos-beach-boys-mike-love-morre-aos-85-anos"
       }
      ]
     },
     {
-     "kicker": "Música",
+     "kicker": "Famosos",
      "quando": "Ontem",
-     "titulo": "Zeca Pagodinho, Alcione e Jorge Aragão recebem Gilberto Gil no Mineirão e abrem as comemorações do Dia do Samba",
-     "resumo": "O show ‘O Maior Encontro do Samba’ reuniu os três artistas em Belo Horizonte no sábado, com abertura de Arlindinho. O Dia Nacional do Samba é celebrado em 2 de dezembro.",
+     "titulo": "Guilherme Piva, de ‘Quem Ama Cuida’, anuncia a morte do pai, que tratava câncer de pulmão",
+     "resumo": "O ator publicou nas redes uma homenagem a Luiz Carlos Piva, diagnosticado em 2022, e contou que acompanhou o tratamento de quimioterapia. Os dois tinham se reaproximado em 2020, após a morte do irmão do ator.",
      "fontes": [
       {
-       "n": "O Tempo",
-       "u": "https://www.otempo.com.br/entretenimento/2026/11/28/video-publico-do-maior-encontro-do-samba-conta-quais-as-musicas-mais-aguardadas-do-show-no-mineirao"
-      },
-      {
-       "n": "Billboard Brasil",
-       "u": "https://billboard.com.br/alcione-jorge-aragao-zeca-gilberto-gil-bh/"
-      },
-      {
-       "n": "Estado de Minas",
-       "u": "https://www.em.com.br/cultura/2026/11/7545068-o-maior-encontro-do-samba-chega-a-bh-com-gil-como-convidado.html"
+       "n": "Terra (Contigo)",
+       "u": "https://www.terra.com.br/diversao/gente/ator-de-quem-ama-cuida-perde-o-pai-e-posta-texto-forte-nao-vou-romantizar,af0ff40acaaa4d57dd523a5679dd9fdbp32k8h1f.html"
       }
      ]
     }
    ]
   }
  ],
- "fontes": 84
+ "fontes": 66
 }
