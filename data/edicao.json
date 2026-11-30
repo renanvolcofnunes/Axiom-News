@@ -1,47 +1,42 @@
 {
  "data": "Segunda-feira, 30 de novembro de 2026",
- "edicao": "Edição do meio-dia",
- "atualizado": "30/11/2026 · 12h50 (Brasília)",
- "proxima": "Próxima atualização: 19h",
- "mercado_hora": "Cotações de 10h20–10h54; Caged sai às 14h30",
+ "edicao": "Edição da noite",
+ "atualizado": "30/11/2026 · 19h02 (Brasília)",
+ "proxima": "Próxima atualização: amanhã, 7h",
+ "mercado_hora": "Cotações de fechamento (17h–18h30)",
  "mercado": [
   {
-   "nome": "Ibovespa · abertura 10h",
-   "valor": "177.006 pts",
-   "var": "+0,24%",
+   "nome": "Ibovespa · fechamento 30/11",
+   "valor": "178.426 pts",
+   "var": "+1,05%",
    "dir": "up"
   },
   {
-   "nome": "Dólar · 10h20",
-   "valor": "R$ 5,56",
-   "var": "+0,86%",
+   "nome": "Dólar · fechamento 30/11",
+   "valor": "R$ 5,57",
+   "var": "+0,97%",
    "dir": "up"
   },
   {
-   "nome": "IPCA 2026 · Focus de hoje",
-   "valor": "5,17%",
-   "var": "ante 5,15%",
+   "nome": "S&P 500 · fechamento 30/11",
+   "valor": "7.344,73 pts",
+   "var": "+0,65%",
    "dir": "up"
   },
   {
-   "nome": "Selic · Focus para fim de 2026",
-   "valor": "13,75%",
-   "var": "estável; 13% em 2027",
-   "dir": ""
+   "nome": "Caged · outubro",
+   "valor": "3.271 vagas",
+   "var": "pior outubro desde 2020",
+   "dir": "down"
   },
   {
-   "nome": "Petróleo Brent · seg 30/11, manhã",
-   "valor": "US$ 95",
-   "var": "Opep+ congela cotas",
-   "dir": ""
+   "nome": "Dívida pública federal · outubro",
+   "valor": "R$ 9,5 tri",
+   "var": "+1,25% no mês",
+   "dir": "up"
   }
  ],
  "agenda": [
-  {
-   "hora": "Seg 30/11 · 14h30",
-   "txt": "Ministério do Trabalho divulga o Caged de outubro; às 15h30, Tesouro apresenta a dívida pública",
-   "cat": "economia"
-  },
   {
    "hora": "Ter 01/12 · 10h",
    "txt": "Velório de Eunício Oliveira no Salão Negro do Congresso, até 13h",
@@ -49,12 +44,22 @@
   },
   {
    "hora": "Ter 01/12 · 14h30",
-   "txt": "Relator apresenta parecer da PEC da Maioridade Penal; às 16h, Lula recebe Valdemar Costa Neto (PL)",
+   "txt": "Relator apresenta parecer da PEC da Maioridade Penal na Câmara",
    "cat": "politica"
   },
   {
    "hora": "Qua 02/12",
-   "txt": "IBGE divulga o PIB do 3º trimestre; às 21h30, última rodada do Brasileirão define os dois últimos rebaixados",
+   "txt": "IBGE divulga o PIB do 3º trimestre",
+   "cat": "economia"
+  },
+  {
+   "hora": "Qua 02/12 · 21h30",
+   "txt": "Última rodada do Brasileirão: Cruzeiro x Inter e Mirassol x Grêmio definem os rebaixados; Flamengo recebe a Chapecoense",
+   "cat": "esporte"
+  },
+  {
+   "hora": "Sex 04/12",
+   "txt": "EUA divulgam o relatório de emprego de novembro",
    "cat": "economia"
   },
   {
@@ -156,44 +161,44 @@
   }
  ],
  "manchete": {
-  "kicker": "Mercado",
-  "titulo": "Ibovespa abre a semana acima de 177 mil pontos, dólar sobe para R$ 5,56 e Focus volta a elevar a inflação esperada",
-  "resumo": "A bolsa abriu em alta de 0,24% nesta segunda-feira, enquanto o dólar recuperava parte da queda de quase 4% da sexta, num dia de formação da Ptax de fim de mês. O boletim Focus elevou a projeção do IPCA de 2026 para 5,17% e a de 2027 para 5,19%, acima do teto da meta, e manteve a Selic em 13,75%.",
+  "kicker": "Emprego e mercado",
+  "titulo": "Caged tem o pior outubro desde 2020, com 3,3 mil vagas; bolsa sobe 1% e fecha acima de 178 mil pontos",
+  "resumo": "O país abriu só 3.271 empregos com carteira assinada em outubro, ante 121,3 mil em setembro e uma expectativa de mercado perto de 100 mil. Mesmo assim, o Ibovespa fechou o último pregão de novembro em alta de 1,05%, aos 178.426 pontos, e o dólar subiu 0,97%, para R$ 5,57.",
   "foto": {
-   "src": "https://imagens.ebc.com.br/3VXrOhYg0p-Bt2kaFhwd1s2UePI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/banco_central_economia_0413202009.jpg?itok=FonBpLQc",
-   "credito": "Marcello Casal jr/Agência Brasil (arquivo)"
+   "src": "https://imagens.ebc.com.br/rGt-OcCaDoZ3hgxPHLWCdwLZyJQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/30/img_9890.jpg?itok=PEOLn6wk",
+   "credito": "Fabio Rodrigues-Pozzebom/Agência Brasil"
   },
-  "entenda": "O mercado vem de uma semana de forte alta da bolsa e queda do dólar depois que o Planalto confirmou, na quinta (26), Luiz Carlos Trabuco, presidente do conselho do Bradesco, como ministro da Fazenda a partir de janeiro de 2027. A pesquisa Focus desta semana foi fechada na sexta (27), um dia após o anúncio, e ainda mostra inflação acima do teto de 4,5% neste ano e no próximo. Em artigo publicado no Estadão nesta segunda, Trabuco tratou o custo do capital como ponto central do chamado Custo Brasil. À tarde saem os dados de emprego formal de outubro e da dívida pública.",
+  "entenda": "O resultado é o mais fraco para um mês de outubro na série atual do Caged, iniciada em 2020, e o pior saldo mensal de 2026. O ministro do Trabalho, Luiz Marinho, atribuiu a desaceleração sobretudo aos juros altos, negou que o fim da escala 6x1 tenha provocado demissões e disse que empresas podem ter antecipado cortes que costumam se concentrar em dezembro. No ano, o saldo acumulado é de 1,26 milhão de vagas. Na bolsa, a semana começou sob efeito da escolha de Luiz Carlos Trabuco para a Fazenda a partir de 2027; o Tesouro informou à noite que a dívida pública federal chegou a R$ 9,5 trilhões em outubro.",
   "fatos": [
-   "Focus: PIB de 2026 estável em 1,7% e de 2027 reduzido de 1% para 0,9%; dólar de fim de ano passou de R$ 5,55 para R$ 5,60",
-   "O Banco Central fez dois leilões de venda de dólares com recompra, de até US$ 2 bilhões cada, a partir das 10h30",
-   "O Caged de outubro sai às 14h30, com expectativa de cerca de 100 mil vagas formais, e o Tesouro apresenta a dívida pública às 15h30"
+   "Por setor, serviços (+28,3 mil) e comércio (+12,6 mil) abriram vagas; construção (-15,5 mil), indústria (-11,8 mil) e agropecuária (-10,4 mil) fecharam",
+   "Na bolsa, Magazine Luiza subiu mais de 11%; Petrobras caiu cerca de 2% após rebaixamento do JP Morgan",
+   "O dólar acumulou alta de 2,27% em novembro; o PIB do 3º trimestre sai na quarta (2)"
   ],
   "fontes": [
    {
-    "n": "Metrópoles",
-    "u": "https://www.metropoles.com/brasil/ibovespa-hoje-30-11",
-    "d": "abertura do Ibovespa"
-   },
-   {
-    "n": "IstoÉ Dinheiro",
-    "u": "https://istoedinheiro.com.br/dolar-hoje-30-11-2026-cotacao-ptax-trabuco",
-    "d": "dólar e Ptax"
-   },
-   {
     "n": "Agência Brasil",
-    "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/mercado-eleva-projecoes-de-inflacao-e-dolar-para-2026",
-    "d": "boletim Focus"
+    "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/caged-brasil-cria-32-mil-empregos-de-carteira-assinada-em-outubro",
+    "d": "Caged de outubro"
    },
    {
-    "n": "InfoMoney",
-    "u": "https://www.infomoney.com.br/mercados/caged-focus-divida-publica-agenda-30112026/",
-    "d": "agenda do dia"
+    "n": "Correio Braziliense",
+    "u": "https://www.correiobraziliense.com.br/economia/2026/11/7546809-brasil-cria-32-mil-empregos-formais-em-outubro-aponta-caged.html",
+    "d": "vagas por setor"
    },
    {
-    "n": "O Antagonista (Crusoé)",
-    "u": "https://oantagonista.com.br/economia/crusoe-o-ultimo-artigo-de-trabuco-antes-da-fazenda/",
-    "d": "artigo de Trabuco"
+    "n": "Misto Brasil",
+    "u": "https://mistobrasil.com/2026/11/30/bolsa-supera-178-mil-pontos-e-dolar-fecha-novembro-a-r-556/",
+    "d": "fechamento da bolsa"
+   },
+   {
+    "n": "Gazeta Brasil",
+    "u": "https://gazetabrasil.com.br/economia/2026/11/30/dolar-avanca-e-ibovespa-sobe-nesta-segunda-veja-quais-acoes-lideraram-altas-e-baixas/",
+    "d": "ações do dia"
+   },
+   {
+    "n": "Ministério da Fazenda",
+    "u": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/divida-publica-federal-totaliza-r-9-5-trilhoes-em-outubro-de-2026-mostra-relatorio-do-tesouro-nacional",
+    "d": "dívida pública"
    }
   ]
  },
@@ -202,8 +207,58 @@
    "id": "politica",
    "nome": "Política",
    "cor": "--pol",
-   "nota": "Velório de Eunício, montagem do ministério e PEC da Maioridade",
+   "nota": "Ministério, anistia e velório de Eunício",
    "itens": [
+    {
+     "kicker": "Novo governo",
+     "quando": "Hoje",
+     "titulo": "Governo pede ao Centrão nomes para ministérios; Fazenda, Casa Civil e Segurança já têm titulares definidos",
+     "resumo": "Com Luiz Carlos Trabuco na Fazenda, Camilo Santana na Casa Civil e Geraldo Alckmin na Segurança Pública, o Planalto pediu a PP, PSD, União Brasil, MDB e Republicanos indicações para as pastas de 2027; as conversas são conduzidas por Edinho Silva. Os cinco partidos somam 207 deputados, e nomes citados nos bastidores ainda não têm confirmação oficial; Lula disse que não aceitará indicações pela imprensa.",
+     "fontes": [
+      {
+       "n": "O Povo",
+       "u": "https://www.opovo.com.br/noticias/politica/2026/11/30/quem-foi-confirmado-e-quem-e-cotado-para-ministerio-de-lula.html"
+      },
+      {
+       "n": "Mix Vale",
+       "u": "https://www.mixvale.com.br/2026/11/30/governo-lula-pede-nomes-para-ministerios-a-partidos-do-centrao/"
+      },
+      {
+       "n": "Jovem Pan",
+       "u": "https://jovempan.com.br/politica/com-3-ministerios-definidos-lula-mira-vaga-stf-e-negociacao-de-pastas-com-o-centrao/"
+      }
+     ]
+    },
+    {
+     "kicker": "Anistia",
+     "quando": "Hoje",
+     "titulo": "Valdemar cancela reunião com Lula sobre anistia, mas diz que ainda quer o encontro",
+     "resumo": "O presidente do PL desmarcou o encontro que estava previsto para terça (1º) no Planalto e reafirmou que o partido seguirá na oposição. À noite, em entrevista à GloboNews, disse manter interesse em conversar com Lula sobre a libertação de Bolsonaro e dos condenados pelo 8 de janeiro, sem nova data definida.",
+     "lados": [
+      {
+       "quem": "Valdemar Costa Neto (PL)",
+       "txt": "Diz que o PT distorceu o objetivo da reunião, que seria só tratar da anistia, com aval de Bolsonaro; afirma que o PL não fará parte da base, mas pode votar projetos de interesse público."
+      },
+      {
+       "quem": "Edinho Silva (PT)",
+       "txt": "Disse ao jornal O Globo que cerca de 30 parlamentares do PL poderiam apoiar o governo; o PT se manifestou contra conceder anistia a Bolsonaro."
+      }
+     ],
+     "fontes": [
+      {
+       "n": "Rondônia Dinâmica (SBT News)",
+       "u": "https://www.rondoniadinamica.com/noticias/2026/11/valdemar-cancela-reuniao-com-lula-sobre-anistia-e-reafirma-oposicao-do-pl-ao-governo,259918.shtml"
+      },
+      {
+       "n": "Poder News",
+       "u": "https://podernews.com.br/2026/11/30/valdemar-mantem-interesse-em-reuniao-com-lula-para-discutir-anistia/"
+      },
+      {
+       "n": "Correio Regional (O Tempo)",
+       "u": "https://correioregional.net/2026/11/30/valdemar-cancela-reuniao-com-lula-sobre-anistia-e-acusa-presidente-do-pt-de-distorcer-o-encontro/"
+      }
+     ]
+    },
     {
      "kicker": "Luto no Congresso",
      "quando": "Hoje",
@@ -229,26 +284,6 @@
      ]
     },
     {
-     "kicker": "Novo governo",
-     "quando": "Hoje",
-     "titulo": "Lula define primeiro os ministérios-chave, e Centrão espera anúncios para negociar o resto da Esplanada",
-     "resumo": "Depois de Luiz Carlos Trabuco na Fazenda, os próximos nomes esperados são Camilo Santana (PT) na Casa Civil e Geraldo Alckmin (PSB) na futura pasta da Segurança Pública, antes da viagem de Lula à Cúpula do Mercosul, em 3 e 4 de dezembro. Segundo a CNN e o Metrópoles, o presidente quer ligar o tamanho de cada partido no governo aos votos que ele entrega no Congresso; MDB, PSD, União Brasil, PP e Republicanos somam 207 dos 513 deputados eleitos.",
-     "fontes": [
-      {
-       "n": "Metrópoles",
-       "u": "https://www.metropoles.com/brasil/centrao-espera-definicao-de-ministros-chave-para-negociar-cargos-no-lula-4"
-      },
-      {
-       "n": "Juruá 24 Horas (CNN Brasil)",
-       "u": "https://jurua24horas.com/noticia/lula-blinda-ministerios-chave-enquanto-define-tamanho-do-centrao-no-governo"
-      },
-      {
-       "n": "Jornal de Brasília (Folhapress)",
-       "u": "https://jornaldebrasilia.com.br/noticias/politica-e-poder/centrao-escolhe-nomes-coringa-para-ministerios-enquanto-espera-lula-distribuir-pastas/"
-      }
-     ]
-    },
-    {
      "kicker": "Câmara",
      "quando": "Hoje",
      "titulo": "Relator deve apresentar na terça o parecer da PEC que reduz a maioridade penal para 16 anos",
@@ -267,40 +302,6 @@
       {
        "n": "Juruá 24 Horas (CNN Brasil)",
        "u": "https://jurua24horas.com/noticia/relator-deve-apresentar-parecer-da-pec-da-maioridade-na-terca-feira-1o"
-      }
-     ]
-    },
-    {
-     "kicker": "8 de Janeiro",
-     "quando": "Ontem",
-     "titulo": "Parlamentares bolsonaristas rejeitam acordo com Lula por anistia; Valdemar diz que só pedirá anistia e não quer cargos",
-     "resumo": "Às vésperas do encontro de terça-feira (1º), às 16h, no Planalto, deputados e senadores eleitos da direita criticaram a reunião do presidente do PL com Lula. Valdemar Costa Neto afirmou à Folha que o partido não quer ministérios e que a única pauta é a anistia; o presidente do PT, Edinho Silva, repetiu que a anistia não está em negociação.",
-     "lados": [
-      {
-       "quem": "Críticos no campo da direita",
-       "txt": "Jeffrey Chiquini (Novo-PR) chamou a reunião de inadmissível e pediu a expulsão de Valdemar; Rony Gabriel (Podemos-RS) e Bruno Scheid (PL-RO) também criticaram, e Flávio Bolsonaro rebateu as falas de Edinho."
-      },
-      {
-       "quem": "PT e governo",
-       "txt": "Edinho Silva diz que o partido não aceita anistia para quem planejou golpe, mas que o governo está aberto a novas alianças e que Valdemar poderia levar mais de 30 parlamentares a apoiar propostas do governo."
-      }
-     ],
-     "fontes": [
-      {
-       "n": "CNN Brasil",
-       "u": "https://www.cnnbrasil.com.br/politica/bolsonaristas-rejeitam-possibilidade-de-acordo-com-lula-em-troca-de-anistia/"
-      },
-      {
-       "n": "O Antagonista",
-       "u": "https://oantagonista.com.br/brasil/oposicao-critica-possivel-acordo-entre-valdemar-e-lula/"
-      },
-      {
-       "n": "O Tempo",
-       "u": "https://www.otempo.com.br/politica/governo/2026/11/29/pt-veta-anistia-a-bolsonaro-as-vesperas-de-encontro-de-lula-com-valdemar"
-      },
-      {
-       "n": "Correio Braziliense",
-       "u": "https://www.correiobraziliense.com.br/politica/2026/11/7546320-encontro-entre-lula-e-valdemar-reacende-embate-entre-pt-e-pl.html"
       }
      ]
     },
@@ -335,8 +336,56 @@
    "id": "economia",
    "nome": "Economia",
    "cor": "--eco",
-   "nota": "Futuro ministro da Fazenda, Caged, 13º e petróleo",
+   "nota": "Fechamento do mercado, dívida pública e Wall Street",
    "itens": [
+    {
+     "kicker": "Mercado",
+     "quando": "Hoje",
+     "titulo": "Ibovespa sobe 1,05% e fecha em 178.426 pontos; dólar avança para R$ 5,57 no último pregão de novembro",
+     "resumo": "A bolsa acumulou alta de mais de 5% no mês, puxada pela reação à escolha de Trabuco para a Fazenda; Magazine Luiza, Embraer e RD Saúde lideraram os ganhos do dia. O dólar subiu 0,97% e fechou novembro com valorização de 2,27%, enquanto Petrobras e Natura caíram após revisões de bancos.",
+     "fontes": [
+      {
+       "n": "Misto Brasil",
+       "u": "https://mistobrasil.com/2026/11/30/bolsa-supera-178-mil-pontos-e-dolar-fecha-novembro-a-r-556/"
+      },
+      {
+       "n": "Gazeta Brasil",
+       "u": "https://gazetabrasil.com.br/economia/2026/11/30/dolar-avanca-e-ibovespa-sobe-nesta-segunda-veja-quais-acoes-lideraram-altas-e-baixas/"
+      }
+     ]
+    },
+    {
+     "kicker": "Contas públicas",
+     "quando": "Hoje",
+     "titulo": "Dívida pública federal sobe 1,25% em outubro e chega a R$ 9,5 trilhões, pressionada pelos juros",
+     "resumo": "Segundo o Tesouro, os juros apropriados somaram R$ 113,2 bilhões no mês, e o custo médio da dívida em 12 meses subiu para 12,72% ao ano. O prazo médio de vencimento caiu de 4,10 para 4,04 anos.",
+     "fontes": [
+      {
+       "n": "Ministério da Fazenda",
+       "u": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/divida-publica-federal-totaliza-r-9-5-trilhoes-em-outubro-de-2026-mostra-relatorio-do-tesouro-nacional"
+      },
+      {
+       "n": "Diario de Pernambuco",
+       "u": "https://www.diariodepernambuco.com.br/brasil/2026/11/11730332-divida-publica-sobe-125-e-chega-a-rs-95-trilhoes-em-outubro-pressionada-pelos-juros.html"
+      }
+     ]
+    },
+    {
+     "kicker": "Wall Street",
+     "quando": "Hoje",
+     "titulo": "Bolsas dos EUA sobem no último dia do mês, mas S&P 500 e Nasdaq têm o pior novembro desde 2008",
+     "resumo": "O Nasdaq avançou 1,45% e o S&P 500, 0,65%, com recuperação de ações ligadas à inteligência artificial, como a Alphabet. O juro do título de 10 anos ficou em 4,94%; o relatório de emprego americano sai na sexta (4).",
+     "fontes": [
+      {
+       "n": "The Motley Fool",
+       "u": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/"
+      },
+      {
+       "n": "Fox Business",
+       "u": "https://www.foxbusiness.com/markets/stocks-11-30-2026"
+      }
+     ]
+    },
     {
      "kicker": "Fazenda",
      "quando": "Hoje",
@@ -354,30 +403,6 @@
       {
        "n": "Agência Brasil",
        "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/trabuco-aceita-convite-de-lula-para-comandar-fazenda-diz-planalto"
-      }
-     ]
-    },
-    {
-     "kicker": "Calendário",
-     "quando": "Hoje",
-     "titulo": "Caged de outubro sai às 14h30, com previsão de 100 mil vagas; prazo da 1ª parcela do 13º termina hoje",
-     "resumo": "O ministro Luiz Marinho apresenta os dados de emprego formal à tarde, e o Tesouro divulga às 15h30 a dívida pública de outubro. Empresas têm até esta segunda para pagar a primeira metade do 13º salário; a segunda vence em 20 de dezembro, e o Dieese estima injeção de quase R$ 400 bilhões na economia.",
-     "fontes": [
-      {
-       "n": "InfoMoney",
-       "u": "https://www.infomoney.com.br/mercados/caged-focus-divida-publica-agenda-30112026/"
-      },
-      {
-       "n": "Agência Brasil",
-       "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/empresas-tem-ate-30-de-novembro-para-pagar-primeira-parcela-do-13o"
-      },
-      {
-       "n": "Ministério do Trabalho",
-       "u": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro/dados-do-novo-caged-de-outubro-serao-apresentados-na-segunda-feira-30"
-      },
-      {
-       "n": "Rádio Nacional (EBC)",
-       "u": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/economia/audio/2026-11/dieese-13o-pode-injetar-quase-r400-bilhoes-na-economia-brasileira"
       }
      ]
     },
@@ -400,22 +425,6 @@
        "u": "https://www.diarioeconomico.co.mz/2026/11/30/mercados/commodities/brent-perto-de-92-dolares-com-a-opep-a-adiar-decisoes/"
       }
      ]
-    },
-    {
-     "kicker": "Investimento",
-     "quando": "Ontem",
-     "titulo": "Lula diz que investimento precisa passar de 20% do PIB e cobra crescimento mais rápido no quarto mandato",
-     "resumo": "Depois de caminhar 3 km na Corrida do MEC, em Brasília, o presidente afirmou que a taxa de investimento, hoje em 16,7% do PIB, é baixa ante os 21% de 2010. Ele defendeu ampliar a indústria e exportar mais conhecimento, e não só matérias-primas.",
-     "fontes": [
-      {
-       "n": "Gazeta do Povo",
-       "u": "https://www.gazetadopovo.com.br/republica/lula-cobra-mais-investimentos-brasil-precisa-acelerar-crescimento/"
-      },
-      {
-       "n": "Estado do Pará Online",
-       "u": "https://estadodoparaonline.com/lula-afirma-que-investimentos-no-brasil-devem-superar-20-do-pib"
-      }
-     ]
     }
    ]
   },
@@ -423,33 +432,41 @@
    "id": "brasil",
    "nome": "Brasil",
    "cor": "--bra",
-   "nota": "Chuva no Sudeste, feriado local e violência em SP",
+   "nota": "Temporais em SP e MG e feriado local",
    "itens": [
     {
      "kicker": "Clima",
      "quando": "Hoje",
-     "titulo": "Defesa Civil mantém alerta de chuva forte em São Paulo até terça, com risco de alagamentos e deslizamentos",
-     "resumo": "Campinas, Vale do Paraíba, Litoral Norte e Serra da Mantiqueira são as áreas de maior atenção, segundo a Defesa Civil paulista; o Inmet prevê até 100 mm no estado ao longo da semana. Na capital, novembro já é o 3º mais chuvoso da série do CGE, e as chuvas desde o dia 25 deixaram três mortos no estado.",
+     "titulo": "Inmet põe todo o estado de São Paulo sob aviso de tempestade, e Defesa Civil mantém alerta até terça",
+     "resumo": "O aviso do Inmet para esta segunda prevê chuva de 20 a 30 mm por hora, ventos de até 60 km/h e granizo, com risco de alagamentos e falta de energia. A Defesa Civil paulista diz que o solo já está encharcado em Campinas, Bauru, Marília, Vale do Paraíba, Litoral Norte e Serra da Mantiqueira, o que eleva o risco de deslizamentos; alertas por SMS podem ser recebidos enviando o CEP para 40199.",
      "foto": {
       "src": "https://imagens.ebc.com.br/mkkkb_6IiPWVr4nQg-p5WTqirag=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/tnrgo_abr_130220193111.jpg?itok=zxp2ihDE",
       "credito": "Tânia Rêgo/Agência Brasil (arquivo)"
      },
      "fontes": [
       {
-       "n": "Jovem Pan",
-       "u": "https://jovempan.com.br/brasil/semana-tem-previsao-de-chuva-em-sp-e-em-outras-regioes-do-pais-veja/"
+       "n": "Metrópoles",
+       "u": "https://www.metropoles.com/sao-paulo/todo-o-estado-de-sp-esta-sob-aviso-para-perigo-potencial-de-tempestades"
+      },
+      {
+       "n": "Agência SP",
+       "u": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-alerta-chuvas/"
       },
       {
        "n": "NC News",
        "u": "https://ncnews.com.br/2026/11/30/sao-paulo-alerta-tempestades-segunda-30-novembro/"
-      },
+      }
+     ]
+    },
+    {
+     "kicker": "Feriado",
+     "quando": "Hoje",
+     "titulo": "Dia do Evangélico é feriado em Brasília e em 98 cidades; não há feriado nacional",
+     "resumo": "Segundo a lista da Febraban, a folga vale no DF, em 24 municípios paulistas e em cidades como Barreira e Pindoretama, no Ceará, e pode alterar o funcionamento de bancos e órgãos públicos locais. O próximo feriado nacional é o Natal, numa sexta-feira.",
+     "fontes": [
       {
-       "n": "TV Sim Brasil",
-       "u": "https://tvsimbrasil.com.br/sp/sao-paulo/infra/noticia/2026/11/29/chuva-mata-duas-sp-defesa-civil-renova-alerta"
-      },
-      {
-       "n": "CGE",
-       "u": "https://www.cgesp.org/v3/noticias.jsp"
+       "n": "O Povo",
+       "u": "https://www.opovo.com.br/noticias/curiosidades/2026/11/30/hoje-30-de-novembro-e-feriado-veja-onde-e-quem-folga-nesta-segunda-feira.html"
       }
      ]
     },
@@ -472,30 +489,6 @@
        "u": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-11/matias-barbosa-mg-decreta-situacao-de-emergencia-e-suspende-aulas"
       }
      ]
-    },
-    {
-     "kicker": "Feriado",
-     "quando": "Hoje",
-     "titulo": "Dia do Evangélico é feriado em Brasília e em 98 cidades; não há feriado nacional",
-     "resumo": "Segundo a lista da Febraban, a folga vale no DF, em 24 municípios paulistas e em cidades como Barreira e Pindoretama, no Ceará, e pode alterar o funcionamento de bancos e órgãos públicos locais. O próximo feriado nacional é o Natal, numa sexta-feira.",
-     "fontes": [
-      {
-       "n": "O Povo",
-       "u": "https://www.opovo.com.br/noticias/curiosidades/2026/11/30/hoje-30-de-novembro-e-feriado-veja-onde-e-quem-folga-nesta-segunda-feira.html"
-      }
-     ]
-    },
-    {
-     "kicker": "Segurança",
-     "quando": "27/11",
-     "titulo": "Cantor de pagode Pedro Guimarães, de 39 anos, é morto a tiros em tentativa de assalto na zona sul de São Paulo",
-     "resumo": "Segundo reportagem do SPTV citada pela TV Foco, ele descarregava instrumentos do carro para um show quando foi abordado por dois homens de moto. Imagens de câmeras de segurança mostram que ele foi baleado após reagir; o caso veio a público no fim de semana.",
-     "fontes": [
-      {
-       "n": "TV Foco",
-       "u": "https://tvfoco.uai.com.br/luto-jornal-da-globo-confirma-morte-de-cantor-aos-39-anos/"
-      }
-     ]
     }
    ]
   },
@@ -503,8 +496,60 @@
    "id": "mundo",
    "nome": "Mundo",
    "cor": "--int",
-   "nota": "Sarkozy, julgamento de Duterte, Ormuz, Espanha e Ucrânia",
+   "nota": "Venezuela, Ormuz, Ucrânia, Sarkozy e Duterte",
    "itens": [
+    {
+     "kicker": "Venezuela",
+     "quando": "Hoje",
+     "titulo": "Chanceler venezuelano faz em Brasília a primeira visita oficial desde a captura de Maduro",
+     "resumo": "Mauro Vieira recebeu Oliver Blanco no Itamaraty para tratar de comércio, integração energética, segurança e questões consulares. O comércio entre os dois países somou US$ 1,3 bilhão de janeiro a outubro, mais de 30% acima do mesmo período de 2025.",
+     "fontes": [
+      {
+       "n": "Correio Braziliense",
+       "u": "https://www.correiobraziliense.com.br/politica/2026/11/7546715-mauro-vieira-recebe-chanceler-da-venezuela-para-discutir-relacoes-comerciais.html"
+      },
+      {
+       "n": "Paiquerê FM (Estadão)",
+       "u": "https://paiquerefm.com.br/estadao/chanceler-da-venezuela-faz-primeira-visita-ao-brasil-apos-captura-de-maduro/"
+      }
+     ]
+    },
+    {
+     "kicker": "Oriente Médio",
+     "quando": "Hoje",
+     "titulo": "EUA destroem drone naval iraniano em Ormuz; Irã relata três petroleiros atingidos por minas",
+     "resumo": "O Comando Central americano disse que um avião dos EUA destruiu uma embarcação não tripulada da Guarda Revolucionária antes que ela instalasse minas no estreito. Pela agência IRNA, a Guarda Revolucionária informou que três petroleiros explodiram após atingir minas no domingo e culpou rotas não autorizadas; o chanceler Abbas Araghchi diz que a proposta de reabrir a passagem em dois dias segue de pé se Washington atender às exigências de Teerã.",
+     "fontes": [
+      {
+       "n": "O Povo (AFP)",
+       "u": "https://www.opovo.com.br/noticias/mundo/2026/11/30/exercito-americano-anuncia-ataque-contra-navio-iraniano-que-instalava-minas-no-estreito-de-ormuz.html"
+      },
+      {
+       "n": "O Tempo",
+       "u": "https://www.otempo.com.br/mundo/2026/11/30/eua-dizem-ter-destruido-embarcacao-do-ira-que-tentava-instalar-minas-no-estreito-de-ormuz"
+      },
+      {
+       "n": "Jornal Impresso Brasil (Al Jazeera)",
+       "u": "https://jornalimpressobrasil.com.br/2026/11/30/a-proposta-de-dois-dias-do-ira-para-abrir-o-estreito-de-ormuz-esta-em-discussao-araghchi-diz-que-guerra-eua-israel-no-ira-noticias/"
+      }
+     ]
+    },
+    {
+     "kicker": "Ucrânia",
+     "quando": "Hoje",
+     "titulo": "Lavrov diz que Moscou aceita receber europeus para negociar, mas promete resposta militar a agressão direta",
+     "resumo": "Em artigo no jornal Vedomosti, o chanceler russo afirmou que os governos europeus precisam antes esclarecer suas posições e que as operações militares continuam durante as conversas. A declaração vem um dia depois de Zelensky dizer que aceitaria um cessar-fogo na atual linha de frente, sem reconhecer as anexações russas.",
+     "fontes": [
+      {
+       "n": "Executive Digest",
+       "u": "https://executivedigest.sapo.pt/lavrov-lanca-aviso-a-europa-moscovo-aceita-negociar-mas-promete-resposta-militar-em-caso-de-agressao-direta/"
+      },
+      {
+       "n": "Diário Carioca",
+       "u": "https://www.diariocarioca.com/2026/11/29/mundo/zelensky-cessar-fogo-posicoes-atuais-ucrania/"
+      }
+     ]
+    },
     {
      "kicker": "França",
      "quando": "Hoje",
@@ -548,74 +593,6 @@
        "u": "https://www.icc-cpi.int/news/opening-duterte-trial-30-november-2026-practical-information"
       }
      ]
-    },
-    {
-     "kicker": "Oriente Médio",
-     "quando": "Hoje",
-     "titulo": "EUA dizem ter destruído drone naval iraniano que tentava minar Ormuz; Irã mantém proposta para reabrir o estreito",
-     "resumo": "Segundo o Comando Central americano, um avião dos EUA atingiu na madrugada desta segunda um drone da Guarda Revolucionária antes que qualquer mina fosse ativada, e as rotas principais seguem livres. No domingo, o chanceler Abbas Araghchi disse que a proposta iraniana de reabrir a passagem em dois dias continua de pé se Washington atender às exigências de Teerã; até a publicação, o Irã não havia comentado o novo incidente.",
-     "fontes": [
-      {
-       "n": "TV Sim Brasil",
-       "u": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/11/30/eua-destroem-drone-iraniano-ormuz"
-      },
-      {
-       "n": "Jornal Impresso Brasil (Al Jazeera)",
-       "u": "https://jornalimpressobrasil.com.br/2026/11/30/a-proposta-de-dois-dias-do-ira-para-abrir-o-estreito-de-ormuz-esta-em-discussao-araghchi-diz-que-guerra-eua-israel-no-ira-noticias/"
-      },
-      {
-       "n": "Infobae (EFE)",
-       "u": "https://www.infobae.com/america/agencias/2026/11/30/lunes-30-de-noviembre-de-2026-0800-gmt/"
-      },
-      {
-       "n": "Anadolu",
-       "u": "https://www.aa.com.tr/en/world/morning-briefing-nov-30-2026/4142481"
-      }
-     ]
-    },
-    {
-     "kicker": "Espanha",
-     "quando": "Ontem",
-     "titulo": "Com 99,97% apurado, PP e Vox somam 184 cadeiras e terão maioria absoluta no Congresso espanhol",
-     "resumo": "O Partido Popular, de Alberto Núñez Feijóo, ficou com 132 deputados e 32,5% dos votos; o PSOE de Pedro Sánchez, com 116 e 28,9%; o Vox, de Santiago Abascal, subiu de 33 para 52. Sánchez telefonou a Feijóo para reconhecer a derrota, e o formato do novo governo depende de acordo entre PP e Vox; nos EUA, Trump disse que o resultado é uma boa notícia.",
-     "fontes": [
-      {
-       "n": "Euronews",
-       "u": "https://pt.euronews.com/2026/11/30/trump-reage-a-derrota-eleitoral-de-sanchez-e-diz-que-merece-perder"
-      },
-      {
-       "n": "Metrópoles",
-       "u": "https://www.metropoles.com/mundo/direita-vence-eleicoes-na-espanha-e-vox-amplia-bancada-no-parlamento"
-      },
-      {
-       "n": "Anadolu",
-       "u": "https://www.aa.com.tr/en/world/morning-briefing-nov-30-2026/4142481"
-      },
-      {
-       "n": "Agência Brasil",
-       "u": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/partido-popular-conservador-e-de-direita-vence-eleicoes-na-espanha"
-      }
-     ]
-    },
-    {
-     "kicker": "Ucrânia",
-     "quando": "Ontem",
-     "titulo": "Zelensky diz aceitar cessar-fogo na atual linha de frente; Kremlin espera nova rodada com EUA e Ucrânia",
-     "resumo": "Em entrevista à Al Jazeera, o presidente ucraniano disse estar pronto para parar os combates onde estão e passar à diplomacia, sem reconhecer as anexações russas. Moscou exige a retirada ucraniana de quatro regiões e a renúncia à Otan, e diz esperar uma reunião trilateral antes do fim do ano, ainda sem data.",
-     "fontes": [
-      {
-       "n": "Terra (Ansa)",
-       "u": "https://www.terra.com.br/noticias/mundo/zelensky-diz-estar-pronto-para-cessar-fogo-com-russia-na-linha-de-frente,03b0348864d85d8e2f971dbea0421154kbucgzbo.html"
-      },
-      {
-       "n": "Revista Oeste",
-       "u": "https://revistaoeste.com/mundo/zelensky-diz-que-aceita-cessar-fogo-nas-atuais-linhas-de-frente/"
-      },
-      {
-       "n": "Observador",
-       "u": "https://observador.pt/liveblogs/kim-jong-un-visita-china-em-plena-aproximacao-bilateral/"
-      }
-     ]
     }
    ]
   },
@@ -623,7 +600,7 @@
    "id": "esporte",
    "nome": "Esporte",
    "cor": "--esp",
-   "nota": "Briga contra a queda, festa do Flamengo e fim da F1",
+   "nota": "Briga contra a queda, futuro de Jardim e fim da F1",
    "itens": [
     {
      "kicker": "Brasileirão",
@@ -652,24 +629,20 @@
     {
      "kicker": "Brasileirão",
      "quando": "Hoje",
-     "titulo": "Flamengo prepara festa do título no Maracanã na quarta, e futuro de Leonardo Jardim segue indefinido",
-     "resumo": "O troféu do Brasileirão será entregue no jogo contra a Chapecoense, na última rodada; no domingo, o time cedeu empate de 2 a 2 ao Coritiba, e Pedro chegou a 21 gols, igualando Kevin Viveros na artilharia. O técnico não confirmou se fica em 2027; o contrato permite saída sem multa ao fim da temporada.",
+     "titulo": "Leonardo Jardim deve deixar o Flamengo em dezembro, apesar do título brasileiro, diz ESPN",
+     "resumo": "Segundo a ESPN, a saída seria amigável, mesmo com contrato até o fim de 2027; a eliminação na semifinal da Libertadores pesou na decisão, e Sérgio Conceição aparece como principal cotado. O clube não confirmou; o troféu do Brasileirão será entregue na quarta (2), contra a Chapecoense, no Maracanã.",
      "fontes": [
       {
-       "n": "NETFLA",
-       "u": "https://netfla.com.br/noticias/noticias-do-flamengo-hoje-30-11-2026"
+       "n": "TV Sim Brasil (ESPN)",
+       "u": "https://tvsimbrasil.com.br/rj/rio-de-janeiro/esportes/noticia/2026/11/30/leonardo-jardim-deve-deixar-flamengo-dezembro"
       },
       {
-       "n": "CNN Brasil",
-       "u": "https://www.cnnbrasil.com.br/esportes/brasileirao/campeao-flamengo-empata-com-coritiba-e-ve-pedro-colando-na-artilharia/"
+       "n": "Mix Vale",
+       "u": "https://www.mixvale.com.br/2026/11/30/leonardo-jardim-deve-deixar-o-flamengo-em-dezembro-apos-a-chapecoense/"
       },
       {
-       "n": "ESPN",
-       "u": "https://www.espn.com.br/futebol/brasileirao/artigo/_/id/17579689/flamengo-campeao-do-brasileirao-cede-empate-ao-coritiba-apos-virada-couto-pereira-pedro-alcanca-kevin-viveros-artilharia"
-      },
-      {
-       "n": "Metrópoles",
-       "u": "https://www.metropoles.com/esportes/brasileirao-coritiba-e-flamengo-empatam-em-2-x-2-no-couto-pereira"
+       "n": "The Football",
+       "u": "https://thefootball.com.br/leonardo-jardim-evita-garantir-permanencia-no-flamengo-mas-cobra-seriedade-na-reta-final-do-brasileirao/"
       }
      ]
     },
@@ -739,14 +712,18 @@
    "itens": [
     {
      "kicker": "Covid",
-     "quando": "28/11",
-     "titulo": "Variante PJ.2.1 já domina no Rio e pode explicar a nova alta de covid no país, diz Fiocruz",
-     "resumo": "A covid responde por 11,5% dos casos positivos de síndrome respiratória grave nas últimas quatro semanas, com crescimento em cinco estados e no DF, mas as internações seguem em nível baixo. No Rio, a variante apareceu em 58% das amostras sequenciadas entre outubro e novembro; a OMS a classifica como variante sob monitoramento.",
+     "quando": "Ontem",
+     "titulo": "Rio passa de 20 mil casos de covid em 2026, e Fiocruz liga nova alta à variante PJ.2.1",
+     "resumo": "A Secretaria de Saúde do Rio contabilizou 20.196 casos, 656 internações e 81 mortes no ano, com 2.424 casos só na semana de 15 a 21 de novembro, mas a procura por leitos segue estável. A Fiocruz aponta a variante PJ.2.1, sob monitoramento da OMS, como possível explicação para o aumento observado em vários estados.",
      "foto": {
       "src": "fotos/vacina.jpg",
       "credito": "Tomaz Silva/Agência Brasil (arquivo)"
      },
      "fontes": [
+      {
+       "n": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/rio-de-janeiro-registra-mais-de-20-mil-casos-de-covid-19-em-2026"
+      },
       {
        "n": "TV Sim Brasil",
        "u": "https://tvsimbrasil.com.br/brasil/saude/noticia/2026/11/28/por-que-casos-covid-sobem-variante-pj21"
@@ -754,10 +731,6 @@
       {
        "n": "Agência Brasil",
        "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/aumento-de-casos-de-covid-19-pode-estar-relacionado-nova-variante"
-      },
-      {
-       "n": "Paranaíba Mais",
-       "u": "https://paranaibamais.com.br/saude/nova-variante-pode-estar-por-tras-do-aumento-de-casos-graves-de-covid-19-no-brasil-diz-fiocruz/"
       }
      ]
     },
@@ -799,7 +772,7 @@
    "id": "educacao",
    "nome": "Educação",
    "cor": "--edu",
-   "nota": "Enade, cursos de Medicina e Pé-de-Meia",
+   "nota": "Pé-de-Meia, Enade e reaplicação do Enem",
    "itens": [
     {
      "kicker": "Pé-de-Meia",
@@ -866,28 +839,6 @@
       {
        "n": "Metrópoles",
        "u": "https://www.metropoles.com/brasil/ao-lado-de-janja-lula-participa-de-corrida-na-esplanada-dos-ministerios"
-      }
-     ]
-    },
-    {
-     "kicker": "Medicina",
-     "quando": "28/11",
-     "titulo": "Mudança em lei pode livrar 99 cursos de Medicina de restrições do MEC após o Enamed",
-     "resumo": "Segundo a Gazeta do Povo, a alteração no artigo 14 da Lei 15.527, sancionada em 6 de novembro, foi pedida pela bancada do União Brasil e aceita pelo MEC durante a negociação, de acordo com o relator, Doutor Luizinho (PP-RJ). O ministério diz que sua consultoria jurídica ainda analisa o alcance da lei sobre os cursos punidos em março.",
-     "lados": [
-      {
-       "quem": "Relator",
-       "txt": "Doutor Luizinho afirma que a mudança foi pedida pelo União Brasil e aceita pelo MEC na negociação do texto."
-      },
-      {
-       "quem": "MEC",
-       "txt": "Diz que ainda não há conclusão sobre os efeitos da lei nos cursos que receberam medidas cautelares."
-      }
-     ],
-     "fontes": [
-      {
-       "n": "Gazeta do Povo",
-       "u": "https://www.gazetadopovo.com.br/vida-e-cidadania/governo-lula-aceitou-acordo-que-pode-anistiar-99-cursos-de-medicina-com-mau-desempenho/"
       }
      ]
     },
@@ -1086,5 +1037,5 @@
    ]
   }
  ],
- "fontes": 72
+ "fontes": 71
 }
