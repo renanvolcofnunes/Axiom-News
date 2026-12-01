@@ -1,57 +1,62 @@
 {
  "data": "Terça-feira, 1º de dezembro de 2026",
- "edicao": "Edição do meio-dia",
- "atualizado": "01/12/2026 · 12h45 (Brasília)",
- "proxima": "Próxima atualização: 19h",
- "mercado_hora": "Cotações de 11h19",
- "fontes": 56,
+ "edicao": "Edição da noite",
+ "atualizado": "01/12/2026 · 19h04 (Brasília)",
+ "proxima": "Próxima atualização: amanhã, 7h",
+ "mercado_hora": "Cotações de 18h00",
+ "fontes": 65,
  "mercado": [
   {
-   "nome": "Ibovespa · 11h19",
-   "valor": "176.724 pts",
-   "var": "-0,91%",
+   "nome": "Ibovespa · fechamento 01/12",
+   "valor": "174.974 pts",
+   "var": "-1,89%",
    "dir": "down"
   },
   {
-   "nome": "Dólar · abertura 9h04",
-   "valor": "R$ 5,54",
-   "var": "-0,45%",
-   "dir": "down"
-  },
-  {
-   "nome": "Brent · madrugada de 01/12",
-   "valor": "US$ 91,96",
-   "var": "+1,7%",
+   "nome": "Dólar · fechamento 01/12",
+   "valor": "R$ 5,586",
+   "var": "+0,33%",
    "dir": "up"
   },
   {
-   "nome": "PMI industrial · novembro",
-   "valor": "43,4",
-   "var": "menor desde maio de 2020",
-   "dir": "down"
+   "nome": "Brent · fechamento 01/12",
+   "valor": "US$ 94,79",
+   "var": "+4,81%",
+   "dir": "up"
   },
   {
-   "nome": "Caged · outubro",
-   "valor": "3.271 vagas",
-   "var": "previsão era 77,5 mil",
+   "nome": "Selic · em vigor",
+   "valor": "13,75% a.a.",
+   "var": "Copom decide em 9/12",
+   "dir": ""
+  },
+  {
+   "nome": "PIB 3º tri · projeção",
+   "valor": "-0,2%",
+   "var": "mediana de 63 analistas",
    "dir": "down"
   }
  ],
  "agenda": [
   {
-   "hora": "Ter 01/12 · 14h30",
-   "txt": "Mendonça Filho apresenta o parecer da PEC da Maioridade Penal na comissão especial da Câmara",
-   "cat": "politica"
-  },
-  {
-   "hora": "Qua 02/12",
-   "txt": "IBGE divulga o PIB do 3º trimestre",
+   "hora": "Qua 02/12 · 9h",
+   "txt": "IBGE divulga o PIB do 3º trimestre; mercado espera a primeira queda desde 2021",
    "cat": "economia"
   },
   {
+   "hora": "Qua 02/12 · 14h30",
+   "txt": "Comissão especial da Câmara vota o parecer da PEC da maioridade penal",
+   "cat": "politica"
+  },
+  {
    "hora": "Qua 02/12 · 21h30",
-   "txt": "Última rodada do Brasileirão: Cruzeiro x Inter, Grêmio x Mirassol e Santos x Botafogo definem os dois últimos rebaixados",
+   "txt": "Última rodada do Brasileirão define os dois últimos rebaixados entre Inter, Grêmio, Botafogo e Mirassol",
    "cat": "esporte"
+  },
+  {
+   "hora": "Qui 03/12",
+   "txt": "Sonda Europa Clipper, da Nasa, passa a cerca de 3.200 km da Terra rumo a Júpiter",
+   "cat": "ciencia"
   },
   {
    "hora": "Sex 04/12",
@@ -60,13 +65,8 @@
   },
   {
    "hora": "Dom 06/12",
-   "txt": "GP de Abu Dhabi fecha a F1; Palmeiras e Grêmio decidem a Copa do Brasil no Mané Garrincha, em Brasília",
+   "txt": "GP de Abu Dhabi fecha a F1; Palmeiras e Grêmio decidem a Copa do Brasil no Mané Garrincha",
    "cat": "esporte"
-  },
-  {
-   "hora": "Ter 08/12 e Qua 09/12",
-   "txt": "Copom faz a última reunião do ano sobre a Selic",
-   "cat": "economia"
   }
  ],
  "acervo": [
@@ -163,48 +163,48 @@
  ],
  "manchete": {
   "kicker": "Mercado",
-  "titulo": "Bolsa recua quase 1% com indústria no pior nível desde 2020, à espera da primeira fala de Trabuco",
-  "resumo": "O Ibovespa abriu em leve alta, mas virou e caía 0,91% às 11h19, a 176,7 mil pontos, depois de o PMI industrial de novembro chegar a 43,4 e de o Caged de outubro mostrar apenas 3,2 mil vagas formais. O mercado aguarda o discurso do futuro ministro da Fazenda, Luiz Carlos Trabuco, no almoço anual da Febraban, em São Paulo.",
+  "titulo": "Bolsa cai 1,89% e perde os 175 mil pontos no dia da primeira fala de Trabuco como futuro ministro",
+  "resumo": "Na estreia pública depois da indicação, Luiz Carlos Trabuco prometeu cumprir as metas fiscais, conter o crescimento das despesas e estabilizar a dívida, mas não apresentou nomes da equipe nem medidas de corte. O Ibovespa fechou a 174.974 pontos e o dólar subiu 0,33%, a R$ 5,586, na véspera do PIB do terceiro trimestre.",
   "foto": {
    "src": "fotos/real.jpg",
    "credito": "José Cruz/Agência Brasil (arquivo)"
   },
-  "entenda": "Em novembro, o Ibovespa subiu 6,21%, o melhor mês do ano, impulsionado pela indicação de Trabuco para a Fazenda e pelo pacote de ajuste fiscal aprovado no Congresso. Dezembro começa com sinais de desaceleração: o índice de gerentes de compras da indústria, medido pela S&P Global, caiu de 46,1 para 43,4 pontos, com a maior queda de novos pedidos em seis anos e meio, e a criação de empregos com carteira ficou muito abaixo dos 77,5 mil esperados. O ministro do Trabalho, Luiz Marinho, atribuiu a perda de ritmo aos juros altos. No almoço da Febraban, com cerca de 400 convidados, Trabuco divide a mesa com o atual ministro, Dario Durigan, e com o presidente do Banco Central, Gabriel Galípolo; depois os dois ministros têm uma reunião reservada de transição.",
+  "entenda": "Trabuco, presidente do conselho do Bradesco, foi escolhido por Lula para comandar a Fazenda a partir de 2027 e discursou por cerca de dez minutos no almoço anual da Febraban, em São Paulo, ao lado do atual ministro, Dario Durigan, e do presidente do Banco Central, Gabriel Galípolo. Ele disse que o governo não vai começar do zero, que pretende dar sequência ao trabalho de Fernando Haddad e Durigan e que a harmonia entre as políticas fiscal e monetária deve abrir espaço para juros mais baixos, sem abrir mão dos programas sociais. A Bolsa, que havia subido mais de 6% em novembro em parte pela expectativa com a indicação, passou o dia em queda: só cinco ações do índice subiram, com perdas puxadas por bancos, Localiza e Totvs, enquanto as petroleiras avançaram com a disparada do petróleo. Indicadores recentes reforçam o quadro de desaceleração: o PMI industrial caiu a 43,4 pontos em novembro e o Caged de outubro registrou só 3,2 mil vagas formais.",
   "fatos": [
-   "O dólar abriu em queda de 0,45%, a R$ 5,54, depois de fechar novembro com alta de 2,3%",
-   "O Brent subia perto de 2% na madrugada após relato iraniano de petroleiros atingidos por minas perto de Ormuz, e a Petrobras chegou a subir 1%",
-   "O Copom faz a última reunião do ano em 8 e 9 de dezembro; o Focus projeta Selic de 13% no fim de 2027"
+   "Durigan disse que a passagem de cargo será tranquila e que a confiança precisa ser reforçada todos os dias",
+   "Galípolo afirmou que a inflação atual vem de choques de oferta, e não de excesso de demanda",
+   "A mediana de 63 projeções aponta queda de 0,2% do PIB no 3º trimestre, que o IBGE divulga nesta quarta"
   ],
   "fontes": [
    {
-    "n": "Canal Rural",
-    "u": "https://www.canalrural.com.br/economia/ibovespa-recua-e-mercado-aguarda-fala-de-trabuco-em-evento-da-febraban/",
-    "d": "Ibovespa às 11h19"
-   },
-   {
-    "n": "BPMoney",
-    "u": "https://bpmoney.com.br/economia/ibovespa-vira-para-alta-com-vale-e-petrobras-dolar-cai-a-r-554/",
-    "d": "PMI industrial"
-   },
-   {
-    "n": "Investing.com",
-    "u": "https://br.investing.com/news/stock-market-news/ibovespa-e-dolar-hoje-estreia-de-trabuco-caged-fraco-e-nvidia-no-radar-2141278",
-    "d": "Caged e Focus"
-   },
-   {
     "n": "InfoMoney",
-    "u": "https://www.infomoney.com.br/politica/o-que-trabuco-dira-ao-mercado-futuro-ministro-estreia-em-evento-com-banqueiros/",
-    "d": "Trabuco na Febraban"
+    "u": "https://www.infomoney.com.br/mercados/ibovespa-primeiro-pregao-dezembro-2026-fala-trabuco/",
+    "d": "reação da Bolsa"
    },
    {
-    "n": "Metrópoles",
-    "u": "https://www.metropoles.com/brasil/durigan-e-trabuco-vao-a-almoco-da-febraban-em-sp-nesta-terca",
-    "d": "Almoço com banqueiros"
+    "n": "CNN Brasil",
+    "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/trabuco-promete-cumprir-metas-fiscais-conter-despesas-e-estabilizar-divida/",
+    "d": "pontos do discurso"
    },
    {
-    "n": "Exame",
-    "u": "https://exame.com/invest/mercados/ibovespa-hoje-01-12-2026/",
-    "d": "Agenda do dia"
+    "n": "O Tempo",
+    "u": "https://www.otempo.com.br/economia/2026/12/1/trabuco-faz-1-discurso-apos-indicacao-para-a-fazenda-em-evento-da-febraban-veja-o-que-ele-disse",
+    "d": "íntegra das promessas"
+   },
+   {
+    "n": "Misto Brasil",
+    "u": "https://mistobrasil.com/2026/12/01/ibovespa-recua-quase-2-e-dolar-sobe-a-r-5586-nesta-terca/",
+    "d": "fechamento do mercado"
+   },
+   {
+    "n": "Diário do Comércio",
+    "u": "https://diariodocomercio.com.br/economia/galipolo-a-trabuco-economia/",
+    "d": "fala de Galípolo"
+   },
+   {
+    "n": "Tribuna do Sertão (Estadão Conteúdo)",
+    "u": "https://www.tribunadosertao.com.br/geral/2026/12/01/1034334-durigan-da-boas-vindas-a-trabuco-e-diz-que-passagem-de-bastao-sera-tranquila",
+    "d": "fala de Durigan"
    }
   ]
  },
@@ -213,53 +213,33 @@
    "id": "politica",
    "nome": "Política",
    "cor": "--pol",
-   "nota": "Velório de Eunício, Centrão, maioridade penal e PL",
+   "nota": "Ministérios do Centrão, maioridade penal e adeus a Eunício",
    "itens": [
-    {
-     "kicker": "Congresso",
-     "quando": "Hoje",
-     "titulo": "Lula, Motta e Alcolumbre vão ao velório de Eunício Oliveira no Salão Negro; enterro é à tarde em Brasília",
-     "resumo": "O presidente chegou ao Congresso por volta das 10h40 e conversou com a viúva e o filho do ex-presidente do Senado, que morreu no domingo, aos 74 anos, após tratamento contra leucemia. O sepultamento está marcado para a tarde, no cemitério Campo da Esperança.",
-     "foto": {
-      "src": "https://imagens.ebc.com.br/LHIbwdiFGZK5VKa304gd-bVhg7Q=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/01/0d9a7015.jpg?itok=sCz2aTN2",
-      "credito": "Lula Marques/Agência Brasil"
-     },
-     "fontes": [
-      {
-       "n": "Agência Brasil",
-       "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-vai-velorio-do-ex-presidente-do-senado-eunicio-oliveira"
-      },
-      {
-       "n": "Correio Braziliense",
-       "u": "https://www.correiobraziliense.com.br/politica/2026/12/7547187-lula-chega-ao-congresso-para-velorio-de-eunicio-oliveira.html"
-      },
-      {
-       "n": "O Povo",
-       "u": "https://www.opovo.com.br/noticias/politica/2026/12/01/lula-elmano-e-camilo-participam-do-velorio-de-eunicio.html"
-      }
-     ]
-    },
     {
      "kicker": "Governo Lula 4",
      "quando": "Hoje",
-     "titulo": "Lula recebe líderes do Centrão para fechar a divisão de ministérios; MDB é cotado para a articulação política",
-     "resumo": "O presidente assume pessoalmente a negociação, antes conduzida por Edinho Silva. Segundo a Folha, o deputado Isnaldo Bulhões (MDB-AL) é cotado para a Secretaria de Relações Institucionais, e PSD, Republicanos e União Brasil disputam pastas como Cidades, Portos e Aeroportos e Turismo.",
+     "titulo": "MDB é cotado para três ministérios, incluindo a articulação política, na negociação de Lula com o Centrão",
+     "resumo": "Emissários do governo sinalizaram ao MDB, que terá 36 deputados e oito senadores a partir de 2027, os ministérios dos Transportes, das Comunicações e a Secretaria de Relações Institucionais. O deputado Isnaldo Bulhões (MDB-AL), apoiado por Hugo Motta e Davi Alcolumbre, é o nome mais citado para a SRI, mas parte do PT prefere manter um petista no posto.",
      "fontes": [
+      {
+       "n": "CNN Brasil",
+       "u": "https://www.cnnbrasil.com.br/politica/lula-avalia-mdb-em-articulacao-politica-transportes-e-comunicacoes/"
+      },
+      {
+       "n": "Bem Paraná",
+       "u": "https://www.bemparana.com.br/noticias/politica/lula-se-reunira-com-centrao-para-tratar-de-ministerios-e-lider-do-mdb-ganha-forca-para-articulacao-politica/"
+      },
       {
        "n": "Brasil 247",
        "u": "https://www.brasil247.com/poder/lula-recebe-lideres-do-centrao-e-mdb-ganha-forca-para-assumir-articulacao-politica-do-governo/"
-      },
-      {
-       "n": "Brasil em Folhas",
-       "u": "https://brasilemfolhas.com.br/2026/12/lula-se-reune-com-centrao-para-definir-composicao-de-ministerios/"
       }
      ]
     },
     {
      "kicker": "Câmara",
      "quando": "Hoje",
-     "titulo": "Relator apresenta às 14h30 o parecer da PEC que reduz a maioridade penal para 16 anos",
-     "resumo": "Mendonça Filho (PL-PE) leva à comissão especial um texto que prevê cumprimento de pena em unidades separadas dos adultos; a votação do parecer está prevista para quarta. No plenário, a proposta precisa de 308 votos em dois turnos antes de ir ao Senado.",
+     "titulo": "Comissão adia para quarta a votação do parecer da PEC que reduz a maioridade penal",
+     "resumo": "O relator Mendonça Filho (PL-PE) analisa em conjunto três propostas, que vão da redução geral para 16 anos à responsabilização em crimes hediondos e contra a vida. A votação ficou para as 14h30 desta quarta; se aprovado, o texto precisa passar em dois turnos no plenário antes de seguir ao Senado.",
      "lados": [
       {
        "quem": "A favor",
@@ -272,16 +252,40 @@
      ],
      "fontes": [
       {
-       "n": "TV Sim Brasil",
-       "u": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/11/30/parecer-pec-maioridade-penal-16-anos-terca"
+       "n": "Câmara dos Deputados",
+       "u": "https://www.camara.leg.br/noticias/1323243-comissao-especial-adia-votacao-de-parecer-sobre-reducao-da-maioridade-penal-para-quarta-feira"
       },
       {
        "n": "PL",
        "u": "https://partidoliberal.org.br/mendonca-filho-votacao-pec-maioridade-penal-adiada/"
       },
       {
-       "n": "O Antagonista",
-       "u": "https://oantagonista.com.br/brasil/relator-deve-propor-maioridade-penal-de-16-anos-para-todos-os-crimes/"
+       "n": "CNN Brasil",
+       "u": "https://www.cnnbrasil.com.br/blogs/adriana-de-luca/nacional/brasil/maioridade-penal-o-que-dizem-as-tres-pecs-em-analise-na-camara/"
+      }
+     ]
+    },
+    {
+     "kicker": "Congresso",
+     "quando": "Hoje",
+     "titulo": "Eunício Oliveira é velado no Congresso com presença de Lula, Motta e Alcolumbre e enterrado em Brasília",
+     "resumo": "O ex-presidente do Senado, morto no domingo aos 74 anos após tratamento contra leucemia, foi velado no Salão Negro, onde Lula conversou com a viúva e o filho. O sepultamento ocorreu à tarde no cemitério Campo da Esperança.",
+     "foto": {
+      "src": "https://imagens.ebc.com.br/LHIbwdiFGZK5VKa304gd-bVhg7Q=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/01/0d9a7015.jpg?itok=sCz2aTN2",
+      "credito": "Lula Marques/Agência Brasil"
+     },
+     "fontes": [
+      {
+       "n": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-vai-velorio-do-ex-presidente-do-senado-eunicio-oliveira"
+      },
+      {
+       "n": "Agência Senado",
+       "u": "https://www12.senado.leg.br/noticias/materias/2026/12/01/velorio-de-eunicio-oliveira-reune-davi-motta-e-lula-no-salao-negro-do-congresso"
+      },
+      {
+       "n": "CartaCapital",
+       "u": "https://www.cartacapital.com.br/politica/lula-se-despede-de-eunicio-oliveira-em-velorio-no-congresso/"
       }
      ]
     },
@@ -341,8 +345,64 @@
    "id": "economia",
    "nome": "Economia",
    "cor": "--eco",
-   "nota": "Indústria, emprego, transição na Fazenda e escala 6x1",
+   "nota": "Bolsa reage a Trabuco, PIB amanhã e petróleo em alta",
    "itens": [
+    {
+     "kicker": "PIB",
+     "quando": "Hoje",
+     "titulo": "Mercado espera a primeira queda trimestral do PIB desde 2021 na divulgação desta quarta",
+     "resumo": "A mediana de 63 projeções aponta recuo de 0,2% no terceiro trimestre em relação ao segundo, com estimativas entre -0,07% e -0,3%. Economistas citam os juros de 13,75% ao ano, o endividamento das famílias e a perda de fôlego da indústria e da agropecuária; o IBC-Br, prévia do Banco Central, caiu 0,9% no período.",
+     "fontes": [
+      {
+       "n": "TV Sim Brasil",
+       "u": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/01/por-que-pib-deve-cair-pela-primeira-vez"
+      },
+      {
+       "n": "InfoMoney",
+       "u": "https://infomoney.com.br/mercados/ibovespa-futuro-sobe-ainda-sob-efeito-trabuco-e-expectativa-pelo-pib-do-brasil"
+      },
+      {
+       "n": "Revista Oeste",
+       "u": "https://revistaoeste.com/politica/ibge-vai-divulgar-pib-do-3o-trimestre-sob-expectativa-de-retracao-da-economia/"
+      }
+     ]
+    },
+    {
+     "kicker": "Petróleo",
+     "quando": "Hoje",
+     "titulo": "Petróleo sobe quase 5% e Brent fecha a US$ 94,79 com ataques no Golfo e minas em Ormuz",
+     "resumo": "O WTI subiu 4,87%, a US$ 86,41, depois de relatos de ataques a instalações da Saudi Aramco e de petroleiros atingidos perto do Estreito de Ormuz. No Brasil, a alta ajudou Petrobras, Prio e Brava, entre as poucas ações do Ibovespa que subiram.",
+     "fontes": [
+      {
+       "n": "Diário do Grande ABC (Estadão Conteúdo)",
+       "u": "https://dgabc.com.br/Noticia/4371837/petroleo-fecha-em-alta-de-4-com-tensoes-elevadas-no-oriente-medio"
+      },
+      {
+       "n": "Times Brasil",
+       "u": "https://timesbrasil.com.br/mundo/petroleo/petroleo-dispara-5-com-escalada-das-tensoes-no-oriente-medio/"
+      },
+      {
+       "n": "Gazeta Brasil",
+       "u": "https://gazetabrasil.com.br/economia/2026/12/01/ibovespa-cai-e-dolar-sobe-veja-quais-acoes-subiram-e-cairam-no-1o-pregao-de-dezembro/"
+      }
+     ]
+    },
+    {
+     "kicker": "Banco Central",
+     "quando": "Hoje",
+     "titulo": "Galípolo diz a Trabuco que comandar a Fazenda é difícil e atribui a inflação a choques de oferta",
+     "resumo": "No evento da Febraban, o presidente do BC afirmou que a desigualdade histórica do país, refletida na Constituição, torna o gasto público rígido. Ele disse que governo e mercado esperam desaceleração da economia; o Copom faz a última reunião do ano em 8 e 9 de dezembro.",
+     "fontes": [
+      {
+       "n": "Diário do Comércio",
+       "u": "https://diariodocomercio.com.br/economia/galipolo-a-trabuco-economia/"
+      },
+      {
+       "n": "Brasil 247",
+       "u": "https://www.brasil247.com/economia/trabuco-defende-harmonia-entre-politicas-fiscal-e-monetaria-em-busca-de-juros-mais-adequados/"
+      }
+     ]
+    },
     {
      "kicker": "Indústria",
      "quando": "Hoje",
@@ -360,46 +420,6 @@
       {
        "n": "Tribuna do Sertão",
        "u": "https://www.tribunadosertao.com.br/geral/2026/12/01/1034152-pmi-industrial-do-brasil-cai-a-434-pontos-em-novembro-pior-deterioracao-em-6-anos"
-      }
-     ]
-    },
-    {
-     "kicker": "Emprego",
-     "quando": "Ontem",
-     "titulo": "Caged registra só 3,2 mil vagas com carteira em outubro, bem abaixo da previsão do mercado",
-     "resumo": "Serviços e comércio abriram postos, mas construção, indústria e agropecuária fecharam mais vagas do que criaram. Analistas esperavam cerca de 77,5 mil empregos; o ministro Luiz Marinho atribuiu a desaceleração aos juros altos.",
-     "fontes": [
-      {
-       "n": "Agência Brasil",
-       "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/caged-brasil-cria-32-mil-empregos-de-carteira-assinada-em-outubro"
-      },
-      {
-       "n": "Correio Braziliense",
-       "u": "https://www.correiobraziliense.com.br/economia/2026/11/7546809-brasil-cria-32-mil-empregos-formais-em-outubro-aponta-caged.html"
-      },
-      {
-       "n": "Investing.com",
-       "u": "https://br.investing.com/news/stock-market-news/ibovespa-e-dolar-hoje-estreia-de-trabuco-caged-fraco-e-nvidia-no-radar-2141278"
-      }
-     ]
-    },
-    {
-     "kicker": "Fazenda",
-     "quando": "Hoje",
-     "titulo": "Trabuco e Durigan começam a transição com almoço da Febraban e reunião reservada em São Paulo",
-     "resumo": "Depois do evento com banqueiros, os dois se reúnem no escritório da Fazenda na Avenida Paulista para tratar da PEC de contenção de despesas obrigatórias, peça da segunda etapa do ajuste fiscal. A transição é coordenada pelo secretário-executivo Rogério Ceron.",
-     "fontes": [
-      {
-       "n": "BM&C News",
-       "u": "https://bmcnews.com.br/politica/trabuco-inicia-hoje-transicao-na-fazenda-com-durigan-e-discute-contencao-de-gastos/"
-      },
-      {
-       "n": "SBT News",
-       "u": "https://sbtnews.sbt.com.br/noticia/politica/durigan-e-trabuco-se-reunem-nesta-terca-antes-da-transicao"
-      },
-      {
-       "n": "Metrópoles",
-       "u": "https://www.metropoles.com/brasil/durigan-e-trabuco-vao-a-almoco-da-febraban-em-sp-nesta-terca"
       }
      ]
     },
@@ -429,21 +449,21 @@
    "id": "brasil",
    "nome": "Brasil",
    "cor": "--bra",
-   "nota": "Chacina em Natal, alertas de tempestade e incêndio em Maceió",
+   "nota": "Chacina em Natal, tempestades no Sul e chuva no Rio",
    "itens": [
     {
      "kicker": "Segurança",
      "quando": "Hoje",
-     "titulo": "Chacina em conveniência da zona oeste de Natal deixa oito mortos e dois feridos",
-     "resumo": "Quatro homens entraram no estabelecimento no bairro Felipe Camarão durante a madrugada, mandaram os clientes deitar no chão e atiraram, segundo a polícia. Ninguém foi preso, a motivação não foi esclarecida e o caso está com a Delegacia de Homicídios; a governadora Fátima Bezerra determinou rigor na investigação.",
+     "titulo": "Polícia identifica articulador da chacina que matou oito em Natal e investiga briga entre facções",
+     "resumo": "As vítimas foram rendidas em uma conveniência no bairro Felipe Camarão e, segundo a Polícia Científica, a maioria não tinha passagem pela polícia. O suspeito de organizar o ataque já tinha mandado de prisão por outros crimes; ninguém foi preso, e a principal linha é de retaliação ordenada por criminosos de uma comunidade do Rio.",
      "fontes": [
       {
-       "n": "Metrópoles",
-       "u": "https://www.metropoles.com/brasil/ataque-a-tiros-em-natal"
+       "n": "CNN Brasil",
+       "u": "https://www.cnnbrasil.com.br/nacional/nordeste/rn/chacina-deixa-oito-mortos-em-natal-articulador-de-faccao-e-identificado/"
       },
       {
-       "n": "SBT News",
-       "u": "https://sbtnews.sbt.com.br/noticia/brasil/chacina-deixa-8-mortos-e-2-feridos-na-zona-oeste-de-natal"
+       "n": "Estado de Minas",
+       "u": "https://www.em.com.br/nacional/2026/12/7547240-chacina-em-loja-de-conveniencia-deixa-oito-mortos-em-natal.html"
       },
       {
        "n": "Agora RN",
@@ -476,6 +496,22 @@
      ]
     },
     {
+     "kicker": "Rio de Janeiro",
+     "quando": "Hoje",
+     "titulo": "Chuvas atingem 20 municípios do Rio e deixam 57 pessoas fora de casa",
+     "resumo": "Os desalojados estão em Comendador Levy Gasparian, Barra do Piraí, Vassouras e Teresópolis, segundo a Defesa Civil estadual. O risco de transbordamento de rios segue muito alto em Levy Gasparian e Barra do Piraí, e outras 22 cidades da bacia do Paraíba do Sul estão em alerta.",
+     "fontes": [
+      {
+       "n": "Agência Brasil (Radioagência Nacional)",
+       "u": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/meio-ambiente/audio/2026-12/chuvas-atingem-20-municipios-e-deixam-57-desalojados-no-rj"
+      },
+      {
+       "n": "Juruá 24 Horas",
+       "u": "https://jurua24horas.com/noticia/governo-do-rio-ativa-gabinete-de-crise-para-monitorar-chuvas-fortes"
+      }
+     ]
+    },
+    {
      "kicker": "Alagoas",
      "quando": "Hoje",
      "titulo": "Irmãos de 7 e 9 anos morrem em incêndio numa casa em Maceió",
@@ -493,21 +529,21 @@
    "id": "mundo",
    "nome": "Mundo",
    "cor": "--int",
-   "nota": "Ataque a Kiev, Ormuz, Espanha e Venezuela",
+   "nota": "Kiev, Ormuz, Israel, Espanha e ONU",
    "itens": [
     {
      "kicker": "Guerra na Ucrânia",
      "quando": "Hoje",
-     "titulo": "Ataque russo deixa ao menos cinco mortos e mais de 20 feridos na Ucrânia; Kiev fecha pontes sobre o Dnipro",
-     "resumo": "Moradores da capital se abrigaram no metrô e houve cortes de energia em nove regiões, segundo autoridades ucranianas. Zelensky voltou a cobrar garantias de segurança, enquanto a Estônia fechou por seis meses a fronteira rodoviária com a Rússia, medida criticada pelo Kremlin.",
+     "titulo": "Ataque russo a Kiev deixa cinco mortos e 50 feridos; Otan diz que exigências de Moscou são inaceitáveis",
+     "resumo": "As pontes sobre o Dnipro foram fechadas por precaução e reabertas após o alerta aéreo, e Zelensky cobrou mais defesa antiaérea. O secretário-geral da Otan, Mark Rutte, disse que a Rússia não colabora com as negociações de paz; os aliados discutem nesta quarta o envio de sistemas de defesa aérea a Kiev.",
      "fontes": [
       {
-       "n": "24 Notícias",
-       "u": "https://24noticias.sapo.pt/atualidade/artigos/kiev-sob-ataque-estonia-fecha-fronteira-com-a-russia-e-zelensky-insiste-nas-garantias-de-seguranca"
+       "n": "IstoÉ",
+       "u": "https://istoe.com.br/ataque-russo-kiev-cinco-mortos-50-feridos-dezembro-2026"
       },
       {
-       "n": "TSF",
-       "u": "https://www.tsf.pt/mundo/artigo/ataque-russo-faz-pelo-menos-cinco-mortos-na-ucrania/18154186"
+       "n": "Diário do Grande ABC",
+       "u": "https://www.dgabc.com.br/Noticia/4371713/otan-rutte-diz-que-exigencias-da-russia-sao-inaceitaveis"
       },
       {
        "n": "O Liberal",
@@ -518,60 +554,68 @@
     {
      "kicker": "Oriente Médio",
      "quando": "Hoje",
-     "titulo": "Irã diz que mais dois petroleiros bateram em minas perto de Ormuz, e petróleo volta a subir",
-     "resumo": "Segundo a Marinha da Guarda Revolucionária, os navios usaram uma rota não autorizada perto de Omã; a versão iraniana não foi confirmada de forma independente. O Brent subia 1,7% na madrugada, perto de US$ 92.",
+     "titulo": "Irã diz que três petroleiros pegaram fogo após bater em minas perto de Ormuz",
+     "resumo": "Segundo a Guarda Revolucionária, os navios tentavam cruzar o estreito por uma rota não autorizada perto da costa de Omã; a versão iraniana não foi confirmada de forma independente. Houve também relatos de ataques de rebeldes houthis a instalações de petróleo da Arábia Saudita.",
      "fontes": [
+      {
+       "n": "El Demócrata",
+       "u": "https://www.democrata.es/pt/internacional/ampliacao-ira-eleva-para-tres-os-petroleiros-em-chamas-apos-colidirem-com-minas-perto-de-oma-ao-tentar-cruzar-ormuz/"
+      },
       {
        "n": "Brasil 247",
        "u": "https://www.brasil247.com/mundo/marinha-iraniana-afirma-que-dois-petroleiros-atingiram-minas-no-estreito-de-ormuz/"
       },
       {
-       "n": "24 Notícias",
-       "u": "https://24noticias.sapo.pt/atualidade/artigos/irao-diz-que-dois-petroleiros-foram-atingidos-por-minas-no-estreito-de-ormuz-e-ameaca-manter-restricoes-a-navegacao"
-      },
+       "n": "Diário do Grande ABC (Estadão Conteúdo)",
+       "u": "https://dgabc.com.br/Noticia/4371837/petroleo-fecha-em-alta-de-4-com-tensoes-elevadas-no-oriente-medio"
+      }
+     ]
+    },
+    {
+     "kicker": "Israel",
+     "quando": "Hoje",
+     "titulo": "Eisenkot diz que em breve formará governo para substituir Netanyahu",
+     "resumo": "O ex-chefe militar afirma ter fechado acordos com todos os partidos do seu bloco e conversou pela primeira vez com Donald Trump. Netanyahu diz que não sai sem disputa e defende um governo de união nacional; nenhum dos dois tem ainda os 61 votos necessários, e o prazo de Eisenkot vai até 6 de dezembro, prorrogável por 14 dias.",
+     "fontes": [
       {
-       "n": "Money Times",
-       "u": "https://www.moneytimes.com.br/petroleo-sobe-mais-de-2-com-interrupcoes-no-oriente-medio-compensando-preocupacoes-com-excesso-de-oferta-fets/"
+       "n": "O Povo (AFP)",
+       "u": "https://opovo.com.br/noticias/mundo/2026/12/01/eisenkot-diz-que-em-breve-sera-premie-de-israel-apos-acordos-e-conversa-com-trump.html"
       }
      ]
     },
     {
      "kicker": "Espanha",
      "quando": "Hoje",
-     "titulo": "Feijóo diz querer governo estável e não fala em acordo com o Vox",
-     "resumo": "Em reunião da direção do PP em Madri, o vencedor das eleições de domingo disse buscar um governo que consiga governar, e não apenas se manter. PP e Vox somam 186 cadeiras, maioria absoluta, mas ainda não há data para a votação de investidura.",
+     "titulo": "Parlamento espanhol será instalado em 23 de dezembro, mas votação do novo governo ainda não tem data",
+     "resumo": "Feijóo, do PP, venceu as eleições de domingo sem maioria absoluta e disse querer um governo estável. Analistas esperam que o Vox peça ministérios e que a imigração seja o tema central da negociação entre os dois partidos.",
      "fontes": [
       {
        "n": "Observador",
-       "u": "https://observador.pt/2026/12/01/feijoo-quer-governo-estavel-para-governar-e-nao-para-aguentar-a-qualquer-custo/"
+       "u": "https://observador.pt/2026/12/01/legislatura-em-espanha-arranca-em-23-de-dezembro-mas-novo-governo-nao-tem-data/"
       },
       {
-       "n": "Euronews",
-       "u": "https://pt.euronews.com/2026/11/30/alberto-nunez-feijoo-vence-eleicoes-e-precisa-do-vox-para-governar"
+       "n": "Renascença",
+       "u": "https://rr.pt/noticia/mundo/2026/12/01/feijoo-quer-estabilidade-para-governar-e-nao-para-aguentar-a-qualquer-custo/495801/"
       },
       {
-       "n": "Gazeta do Povo",
-       "u": "https://www.gazetadopovo.com.br/mundo/resultado-eleicoes-legislativas-espanha-2026/"
+       "n": "IstoÉ Dinheiro",
+       "u": "https://istoedinheiro.com.br/feijoo-vox-governo-espanha-apoio-ministerios"
       }
      ]
     },
     {
-     "kicker": "Venezuela",
-     "quando": "Ontem",
-     "titulo": "Venezuela aceita negociar dívida com o Brasil após reunião de chanceleres no Itamaraty",
-     "resumo": "Mauro Vieira e Oliver Blanco tiveram duas reuniões em Brasília, na primeira visita oficial de um chanceler venezuelano desde a captura de Maduro, e decidiram retomar a mesa técnica sobre a dívida. O comunicado de Caracas fala em US$ 1,13 bilhão; o Metrópoles cita valor acima de US$ 1,8 bilhão.",
+     "kicker": "ONU",
+     "quando": "Hoje",
+     "titulo": "Após dez votações sem acordo, Conselho de Segurança tenta escolher sucessor de Guterres até o fim do ano",
+     "resumo": "A Libéria assumiu a presidência rotativa do conselho prometendo destravar a escolha antes de 31 de dezembro, quando acaba o mandato de Guterres. A costa-riquenha Rebeca Grynspan lidera, mas tem votos contrários de dois membros permanentes; o argentino Rafael Grossi está entre os concorrentes.",
      "fontes": [
       {
-       "n": "Terra (Estadão/AFP)",
-       "u": "https://www.terra.com.br/noticias/brasil/politica/venezuela-se-compromete-a-renegociar-divida-de-us-12-bilhao-com-o-brasil,2a53574fa6944ca126c6a61aff88f707sggx5h3c.html"
+       "n": "Observador",
+       "u": "https://observador.pt/2026/12/01/dez-votacoes-e-ainda-sem-sucessor-liberia-assume-lideranca-do-conselho-de-seguranca-para-desbloquear-impasse-na-sucessao-de-guterres"
       },
       {
-       "n": "Metrópoles",
-       "u": "https://www.metropoles.com/brasil/visita-de-chanceler-venezuelano-a-brasilia-marca-reaproximacao-com-o-brasil"
-      },
-      {
-       "n": "Brasil de Fato",
-       "u": "https://www.brasildefato.com.br/2026/11/30/divida-com-o-brasil-e-autonomia-frente-aos-eua-mauro-vieira-se-reune-com-o-chanceler-venezuelano-em-brasilia/"
+       "n": "SOL",
+       "u": "https://sol.iol.pt/internacional/noticias/sucessao-de-guterres-bloqueada-onu-arrisca-entrar-em-2027-sem-novo-secretario-geral/20261127/6b096c520cf294b9345ebf66"
       }
      ]
     }
@@ -581,28 +625,8 @@
    "id": "esporte",
    "nome": "Esporte",
    "cor": "--esp",
-   "nota": "Jardim, rodada final, F1 e Copa feminina",
+   "nota": "Rodada final, Flamengo, Copa feminina e F1",
    "itens": [
-    {
-     "kicker": "Flamengo",
-     "quando": "Hoje",
-     "titulo": "Leonardo Jardim acerta saída do Flamengo depois do Brasileirão",
-     "resumo": "O técnico usará uma cláusula que permite o fim do contrato após o campeonato sem multa para nenhum dos lados; o anúncio deve vir depois do jogo de quarta, no Maracanã. Jardim alegou desgaste com o calendário e volta a Portugal.",
-     "fontes": [
-      {
-       "n": "CNN Brasil",
-       "u": "https://www.cnnbrasil.com.br/esportes/futebol/flamengo/tecnico-leo-jardim-acerta-saida-do-flamengo-apos-brasileirao/"
-      },
-      {
-       "n": "Itatiaia",
-       "u": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-carioca/flamengo/flamengo-e-leonardo-jardim-se-acertam-e-treinador-deixara-o-cargo-apos-o-brasileiro/"
-      },
-      {
-       "n": "ESPN",
-       "u": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17585592/bap-reune-jogadores-flamengo-falar-futuro-jardim-boto-mudancas-futebol"
-      }
-     ]
-    },
     {
      "kicker": "Brasileirão",
      "quando": "Hoje",
@@ -628,6 +652,50 @@
      ]
     },
     {
+     "kicker": "Flamengo",
+     "quando": "Hoje",
+     "titulo": "Leonardo Jardim acerta saída do Flamengo depois do Brasileirão",
+     "resumo": "O técnico pode deixar o clube sem multa ao fim do campeonato, por uma cláusula do contrato, e o presidente Luiz Eduardo Baptista quer conversar com ele e com o diretor José Boto depois do jogo de quarta. Segundo a ESPN, a diretoria prefere um estrangeiro; Sérgio Conceição, Carlos Carvalhal e Fernando Diniz estão entre os nomes citados.",
+     "fontes": [
+      {
+       "n": "Terra",
+       "u": "https://www.terra.com.br/esportes/flamengo/flamengo-tem-preferencia-por-estrangeiro-para-substituir-leonardo-jardim,2e4efb228798f61a91f1c8bc82072dedvm522gi4.html"
+      },
+      {
+       "n": "CNN Brasil",
+       "u": "https://www.cnnbrasil.com.br/esportes/futebol/flamengo/tecnico-leo-jardim-acerta-saida-do-flamengo-apos-brasileirao/"
+      },
+      {
+       "n": "Itatiaia",
+       "u": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-carioca/flamengo/flamengo-e-leonardo-jardim-se-acertam-e-treinador-deixara-o-cargo-apos-o-brasileiro/"
+      },
+      {
+       "n": "ESPN",
+       "u": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17585592/bap-reune-jogadores-flamengo-falar-futuro-jardim-boto-mudancas-futebol"
+      }
+     ]
+    },
+    {
+     "kicker": "Copa feminina",
+     "quando": "Hoje",
+     "titulo": "Inglaterra goleia Ucrânia por 4 a 0 na ida da repescagem europeia para a Copa de 2027",
+     "resumo": "Georgia Stanway marcou duas vezes, e Alessia Russo também fez gol na partida disputada na Espanha. Oito confrontos europeus valem vagas no Mundial do Brasil, e os jogos de volta são no sábado; o sorteio dos grupos é em 11 de dezembro, no Rio.",
+     "fontes": [
+      {
+       "n": "Goal",
+       "u": "https://www.goal.com/br/not%C3%ADcias/um-pe-no-brasil-stanway-marca-duas-vezes-no-fim-russo-tambem-faz-gol-e-inglaterra-de-sarina-wiegman-goleia-ucrania-na-ida-da-repescagem-para-a-copa-do-mundo-feminina/blt9f7332aacfd2f560"
+      },
+      {
+       "n": "Jornal Grande Bahia",
+       "u": "https://jornalgrandebahia.com.br/2026/12/copa-do-mundo-feminina-de-2027-oito-confrontos-europeus-disputam-sete-vagas-diretas-para-o-mundial-no-brasil/"
+      },
+      {
+       "n": "Fato Paulista",
+       "u": "https://fatopaulista.com.br/futebol-italia-supera-finlandia-repescagem-copa-feminina/"
+      }
+     ]
+    },
+    {
      "kicker": "Fórmula 1",
      "quando": "Hoje",
      "titulo": "Bortoleto chega a Abu Dhabi um ponto à frente de Hülkenberg na disputa interna da Audi",
@@ -644,22 +712,18 @@
      ]
     },
     {
-     "kicker": "Copa feminina",
+     "kicker": "Copa do Brasil",
      "quando": "Hoje",
-     "titulo": "Repescagem para a Copa do Mundo feminina de 2027 tem jogos nesta semana; sorteio dos grupos é dia 11, no Rio",
-     "resumo": "Portugal recebe a Islândia em Guimarães na ida de um dos confrontos. O Brasil, país-sede, já está no Grupo A e estreia no Maracanã em 24 de junho de 2027.",
+     "titulo": "Palmeiras e Grêmio decidem a Copa do Brasil no domingo, no Mané Garrincha",
+     "resumo": "A final em jogo único será em Brasília, três dias depois de o Grêmio jogar a última rodada do Brasileirão ameaçado de rebaixamento. A CBF ainda não divulgou o horário da partida.",
      "fontes": [
       {
-       "n": "DNoticias",
-       "u": "https://www.dnoticias.pt/2026/12/1/514844-saiba-o-que-hoje-e-noticia/"
+       "n": "CNN Brasil",
+       "u": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-brasil/palmeiras-x-gremio-veja-a-data-e-local-da-final-da-copa-do-brasil/"
       },
       {
-       "n": "A Crítica (Agência Estado)",
-       "u": "https://acritica.net/esportes/fifa-detalha-sorteio-copa-do-mundo-feminina-2027-11-dezembro-rio/"
-      },
-      {
-       "n": "Olympics.com",
-       "u": "https://www.olympics.com/pt/noticias/sorteio-copa-do-mundo-feminina-2027-regras-potes-possiveis-adversarios-brasil"
+       "n": "Terra",
+       "u": "https://www.terra.com.br/esportes/futebol/copa-do-brasil/cbf-confirma-data-da-final-da-copa-do-brasil-entre-palmeiras-e-gremio-saiba-dia-e-horario,87111a115055ce8067c026873397d4c7dg54ocn6.html"
       }
      ]
     }
@@ -669,15 +733,15 @@
    "id": "saude",
    "nome": "Saúde",
    "cor": "--sau",
-   "nota": "Aids, dengue e covid",
+   "nota": "Aids, canetas sintéticas e covid",
    "itens": [
     {
      "kicker": "HIV/aids",
      "quando": "Hoje",
      "titulo": "Brasil registra pela primeira vez queda simultânea de infecções por HIV, casos e mortes por aids",
-     "resumo": "O boletim de 2026, lançado no Dia Mundial de Luta contra a Aids, mostra 39.051 novas infecções em 2025 e mortalidade de 3,4 por 100 mil habitantes. O número de usuários regulares de PrEP passou de 50,8 mil em 2022 para 166,2 mil em outubro.",
+     "resumo": "O boletim de 2026, lançado no Dia Mundial de Luta contra a Aids, mostra 39.051 novas infecções em 2025 e mortalidade de 3,4 por 100 mil habitantes, 35% menor que em 2015. A taxa de aids caiu em 16 estados e subiu em 11, com as maiores altas no Amapá, no Espírito Santo e no Pará.",
      "foto": {
-      "src": "https://imagens.ebc.com.br/ODmdVzisMvpqaDQfYoHQeMmCFE4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/01/boletim-hiv-mc_abr_26112026-5.jpg?itok=0MRTH4bY",
+      "src": "https://imagens.ebc.com.br/mLQZGGH_yysq2kM66x9Z0uBz1Zc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/01/boletim-hiv-mc_abr_26112026-3.jpg?itok=mXoayz8q",
       "credito": "Marcelo Camargo/Agência Brasil"
      },
      "fontes": [
@@ -686,8 +750,36 @@
        "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/aids-em-40-anos-brasil-registra-queda-em-infeccoes-casos-e-mortes"
       },
       {
+       "n": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/taxa-de-aids-cai-na-maioria-dos-estados-brasileiros"
+      },
+      {
        "n": "Metrópoles",
        "u": "https://www.metropoles.com/saude/brasil-registra-queda-de-35-nos-casos-de-hiv-e-aids-desde-2015"
+      },
+      {
+       "n": "IstoÉ",
+       "u": "https://istoe.com.br/brasil-queda-hiv-aids-mortes-40-anos-2026"
+      }
+     ]
+    },
+    {
+     "kicker": "Medicamentos",
+     "quando": "Ontem",
+     "titulo": "Anvisa aprova a primeira caneta de semaglutida sintética para perda de peso",
+     "resumo": "A agência também liberou outra versão sintética para tratamento do diabetes tipo 2. Os novos produtos usam a mesma substância do Ozempic e do Wegovy, mas fabricada por síntese química; a fabricante diz que o preço deve ser menor.",
+     "fontes": [
+      {
+       "n": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/anvisa-aprova-primeira-caneta-de-semaglutida-sintetica-para-emagrecer"
+      },
+      {
+       "n": "CNN Brasil",
+       "u": "https://www.cnnbrasil.com.br/saude/anvisa-aprova-primeira-caneta-de-semaglutida-sintetica-para-perda-de-peso/"
+      },
+      {
+       "n": "O Tempo",
+       "u": "https://www.otempo.com.br/saude-e-bem-estar/2026/11/30/anvisa-aprova-primeira-caneta-de-semaglutida-sintetica-para-emagrecer-e-outra-para-diabetes"
       }
      ]
     },
@@ -714,22 +806,6 @@
        "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/rio-de-janeiro-registra-mais-de-20-mil-casos-de-covid-19-em-2026"
       }
      ]
-    },
-    {
-     "kicker": "Dengue",
-     "quando": "28/11",
-     "titulo": "Dengue cai 67% em 2026, mas governo projeta alta em 2027 com o El Niño",
-     "resumo": "De janeiro a outubro foram 489 mil casos prováveis, contra 1,5 milhão no mesmo período de 2025. No Dia D de mobilização, o ministro Alexandre Padilha alertou para o risco de aumento no próximo verão.",
-     "fontes": [
-      {
-       "n": "Fátima News",
-       "u": "https://www.fatimanews.com.br/saude/estados-fazem-dia-d-contra-dengue-zika-e-chikungunya/1005516/"
-      },
-      {
-       "n": "Estado de Minas",
-       "u": "https://www.em.com.br/bem-viver/2026/11/7533219-ministerio-da-saude-projeta-alta-da-dengue-em-2027.html"
-      }
-     ]
     }
    ]
   },
@@ -737,25 +813,29 @@
    "id": "educacao",
    "nome": "Educação",
    "cor": "--edu",
-   "nota": "Pé-de-Meia, alfabetização e reaplicação do Enem",
+   "nota": "Pé-de-Meia, alfabetização e Enem",
    "itens": [
     {
      "kicker": "Pé-de-Meia",
-     "quando": "Ontem",
-     "titulo": "Pé-de-Meia: estudantes nascidos em novembro e dezembro passaram a receber a 8ª parcela",
-     "resumo": "Os pagamentos da oitava parcela do incentivo seguem um calendário escalonado pelo mês de nascimento, e este é o último grupo da rodada. O dinheiro é depositado em conta da Caixa aberta em nome do estudante do ensino médio.",
+     "quando": "Hoje",
+     "titulo": "MEC divulga calendário de dezembro do Pé-de-Meia, com pagamentos de 21 a 28",
+     "resumo": "Os depósitos seguem o mês de nascimento: nascidos em janeiro e fevereiro recebem em 21 de dezembro, e os de novembro e dezembro, no dia 28. Têm direito estudantes do ensino médio público de 14 a 24 anos, de famílias no CadÚnico e com frequência mínima de 80%.",
      "foto": {
       "src": "https://imagens.ebc.com.br/-wzDRqKS5ARLF558l4gUMxah_q4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/06/25/img_7267.jpg_0.jpg?itok=DKDGRpwi",
       "credito": "Rafa Neddermeyer/Agência Brasil (arquivo)"
      },
      "fontes": [
       {
-       "n": "Agência Brasil",
-       "u": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/pe-de-meia-nascidos-em-novembro-e-dezembro-recebem-8a-parcela"
+       "n": "Dourados News",
+       "u": "https://www.douradosnews.com.br/noticias/brasil/2026/12/01/calendario-de-dezembro-do-pe-de-meia-e-divulgado-veja-datas.html"
       },
       {
-       "n": "Rádio Nacional",
-       "u": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/economia/audio/2026-11/parcela-do-pe-de-meia-comeca-ser-paga-nesta-segunda"
+       "n": "Mix Vale",
+       "u": "https://www.mixvale.com.br/2026/12/01/pagamento-do-pe-de-meia-de-dezembro-pelo-mec-libera-r-20000-e-r-22500-entre-21-e-28-no-brasil/"
+      },
+      {
+       "n": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/pe-de-meia-nascidos-em-novembro-e-dezembro-recebem-8a-parcela"
       }
      ]
     },
@@ -797,8 +877,32 @@
    "id": "ciencia",
    "nome": "Ciência e tecnologia",
    "cor": "--cie",
-   "nota": "Nvidia no Congresso, IA na Europa e minilua",
+   "nota": "IA em São Paulo, Europa Clipper e Nvidia",
    "itens": [
+    {
+     "kicker": "Inteligência artificial",
+     "quando": "Hoje",
+     "titulo": "São Paulo sedia conferência de ministros da América Latina sobre transformação digital e IA",
+     "resumo": "Organizado pela Cepal e pelo Ministério da Ciência, Tecnologia e Inovação, o encontro vai até quarta e deve aprovar a nova Agenda Digital regional, a eLAC2028, e a Declaração de São Paulo. O Brasil assume a presidência do grupo até 2028; nesta quarta há uma sessão sobre IA e democracia.",
+     "fontes": [
+      {
+       "n": "BS9",
+       "u": "https://www.bs9.com.br/brasil/2026/12/01/sao-paulo-recebe-conferencia-ministerial-internacional-sobre-transformacao-digital-e-inteligencia-artificial.html"
+      }
+     ]
+    },
+    {
+     "kicker": "Espaço",
+     "quando": "Hoje",
+     "titulo": "Sonda Europa Clipper passa perto da Terra na quinta para ganhar impulso rumo a Júpiter",
+     "resumo": "A nave da Nasa deve chegar a cerca de 3.200 km da superfície, a oeste da África, e usar a gravidade do planeta para acelerar sem gastar combustível. A chegada a Júpiter está prevista para abril de 2030, para investigar se a lua Europa tem condições de abrigar vida.",
+     "fontes": [
+      {
+       "n": "NeoTeo",
+       "u": "https://www.neoteo.com/pt/europa-clipper-tem-sobrevoo-da-terra-previsto-para-3-de-dezembro-de-2026"
+      }
+     ]
+    },
     {
      "kicker": "Nvidia",
      "quando": "Hoje",
@@ -838,30 +942,6 @@
        "u": "https://pt.euronews.com/video/2026/12/01/noticias-do-dia-1-de-dezembro-2026-manha"
       }
      ]
-    },
-    {
-     "kicker": "Clima",
-     "quando": "Ontem",
-     "titulo": "Temporada de furacões no Atlântico termina como uma das menos ativas em cem anos",
-     "resumo": "O período oficial terminou em 30 de novembro com atividade bem abaixo da média histórica, segundo balanço divulgado pela agência EFE.",
-     "fontes": [
-      {
-       "n": "Infobae (EFE)",
-       "u": "https://www.infobae.com/america/agencias/2026/11/30/lunes-30-de-noviembre-de-2026-0200-gmt/"
-      }
-     ]
-    },
-    {
-     "kicker": "Espaço",
-     "quando": "27/11",
-     "titulo": "Asteroide de 2 metros capturado pela gravidade da Terra deve deixar a órbita por volta de 7 de dezembro",
-     "resumo": "O objeto 2026 QQ8 acompanha o planeta desde abril, como uma minilua temporária, e não oferece risco de impacto. A maior aproximação prevista é de cerca de 568 mil km.",
-     "fontes": [
-      {
-       "n": "Gizmodo Brasil",
-       "u": "https://www.gizmodo.com.br/a-terra-capturou-uma-rocha-do-tamanho-de-uma-pessoa-a-minilua-ja-tem-data-estimada-para-partir-76882"
-      }
-     ]
     }
    ]
   },
@@ -869,11 +949,47 @@
    "id": "cultura",
    "nome": "Cultura e entretenimento",
    "cor": "--cul",
-   "nota": "Mike Love, BBB 27, Globo e Anitta",
+   "nota": "Michael Caine, bilheteria recorde e TV",
    "itens": [
     {
+     "kicker": "Cinema",
+     "quando": "Hoje",
+     "titulo": "Morre Michael Caine, ator britânico vencedor de dois Oscars, aos 93 anos",
+     "resumo": "Segundo a família, ele morreu em casa, em Londres, ao lado dos parentes. Em mais de seis décadas fez cerca de 160 filmes, de Alfie e O Homem que Queria Ser Rei ao mordomo Alfred da trilogia Batman, e ganhou o Oscar de ator coadjuvante por Hannah e Suas Irmãs e Regras da Vida; a morte ocorreu dois dias depois da de Pádua Moreira, que o dublou no Brasil desde 1972.",
+     "fontes": [
+      {
+       "n": "Gazeta do Povo",
+       "u": "https://www.gazetadopovo.com.br/mundo/morre-ator-britanico-michael-caine/"
+      },
+      {
+       "n": "Terra",
+       "u": "https://www.terra.com.br/diversao/arte-e-cultura/morre-aos-93-anos-o-ator-michael-caine-vencedor-de-dois-oscars,1b2e5127333e5f429ca033e49e4c5b9fuq1fuh1y.html"
+      },
+      {
+       "n": "NPR",
+       "u": "https://www.npr.org/2026/12/01/1112030692/michael-caine-dead"
+      },
+      {
+       "n": "TV Sim Brasil",
+       "u": "https://tvsimbrasil.com.br/brasil/pop/noticia/2026/12/01/michael-caine-morre-93-anos-dublador-brasileiro"
+      }
+     ]
+    },
+    {
+     "kicker": "Cinema",
+     "quando": "Hoje",
+     "titulo": "Cinemas brasileiros somam 122 milhões de ingressos até novembro, melhor marca desde a pandemia",
+     "resumo": "Dados da Ancine mostram alta de 18% no público e renda de R$ 2,61 bilhões no ano. Os filmes nacionais ficaram com cerca de 9% dos ingressos, e a comédia Minha Melhor Amiga passou de 3 milhões de espectadores.",
+     "fontes": [
+      {
+       "n": "Agora RN",
+       "u": "https://agorarn.com.br/cultura/cinemas-brasileiros-122-milhoes-filmes-nacionais"
+      }
+     ]
+    },
+    {
      "kicker": "Música",
-     "quando": "Ontem",
+     "quando": "30/11",
      "titulo": "Mike Love, cofundador dos Beach Boys, morreu de parada cardíaca, segundo a revista People",
      "resumo": "O cantor, de 85 anos, foi atendido por paramédicos em casa, em Malibu, no sábado. Fundou a banda em 1961 com os primos Wilson e Al Jardine e vendeu mais de 100 milhões de discos com o grupo; em outubro, fez o último show sentado.",
      "fontes": [
@@ -904,18 +1020,6 @@
       {
        "n": "Pipoca Moderna",
        "u": "https://pipocamoderna.com.br/2026/11/bbb-27-inscricao-extra/"
-      }
-     ]
-    },
-    {
-     "kicker": "TV",
-     "quando": "Ontem",
-     "titulo": "Estúdios Globo homenageiam Lilia Cabral, Stênio Garcia e Francisco Cuoco na última Calçada da Fama de 2026",
-     "resumo": "Também receberam estrelas Tonico Pereira, Paulo Betti, Reginaldo Faria, o autor Walther Negrão e a diretora Denise Saraceni. Entre os homenageados in memoriam estão Mussum, Grande Otelo, Ruth de Souza, Eva Wilma, Janete Clair e Dias Gomes.",
-     "fontes": [
-      {
-       "n": "Área VIP",
-       "u": "https://www.areavip.com.br/televisao/estudios-globo-realizaram-ultima-homenagem-de-2026-na-calcada-da-fama/"
       }
      ]
     },
