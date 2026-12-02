@@ -1,27 +1,27 @@
 {
- "data": "Terça-feira, 1º de dezembro de 2026",
- "edicao": "Edição da noite",
- "atualizado": "01/12/2026 · 19h04 (Brasília)",
- "proxima": "Próxima atualização: amanhã, 7h",
- "mercado_hora": "Cotações de 18h00",
- "fontes": 65,
+ "data": "Quarta-feira, 2 de dezembro de 2026",
+ "edicao": "Edição da manhã",
+ "atualizado": "02/12/2026 · 07h06 (Brasília)",
+ "proxima": "Próxima atualização: 12h30",
+ "mercado_hora": "Cotações de 18h00 de 01/12",
+ "fontes": 81,
  "mercado": [
   {
    "nome": "Ibovespa · fechamento 01/12",
-   "valor": "174.974 pts",
-   "var": "-1,89%",
+   "valor": "174.631 pts",
+   "var": "-2,08%",
    "dir": "down"
   },
   {
    "nome": "Dólar · fechamento 01/12",
-   "valor": "R$ 5,586",
+   "valor": "R$ 5,587",
    "var": "+0,33%",
    "dir": "up"
   },
   {
-   "nome": "Brent · fechamento 01/12",
-   "valor": "US$ 94,79",
-   "var": "+4,81%",
+   "nome": "Brent · 02/12, manhã",
+   "valor": "US$ 95,40",
+   "var": "+0,6%",
    "dir": "up"
   },
   {
@@ -31,37 +31,37 @@
    "dir": ""
   },
   {
-   "nome": "PIB 3º tri · projeção",
-   "valor": "-0,2%",
-   "var": "mediana de 63 analistas",
+   "nome": "PIB 3º tri · consenso",
+   "valor": "-0,3% no trimestre",
+   "var": "IBGE divulga às 9h",
    "dir": "down"
   }
  ],
  "agenda": [
   {
    "hora": "Qua 02/12 · 9h",
-   "txt": "IBGE divulga o PIB do 3º trimestre; mercado espera a primeira queda desde 2021",
+   "txt": "IBGE divulga o PIB do 3º trimestre; consenso aponta recuo de 0,3% sobre o trimestre anterior",
    "cat": "economia"
   },
   {
-   "hora": "Qua 02/12 · 14h30",
-   "txt": "Comissão especial da Câmara vota o parecer da PEC da maioridade penal",
+   "hora": "Qua 02/12",
+   "txt": "Relator Mendonça Filho apresenta na comissão especial o parecer que reduz a maioridade penal para 16 anos",
    "cat": "politica"
   },
   {
    "hora": "Qua 02/12 · 21h30",
-   "txt": "Última rodada do Brasileirão define os dois últimos rebaixados entre Inter, Grêmio, Botafogo e Mirassol",
+   "txt": "Última rodada do Brasileirão: dois entre Inter, Grêmio, Botafogo, Mirassol e Corinthians serão rebaixados",
    "cat": "esporte"
   },
   {
    "hora": "Qui 03/12",
-   "txt": "Sonda Europa Clipper, da Nasa, passa a cerca de 3.200 km da Terra rumo a Júpiter",
+   "txt": "Sonda Europa Clipper, da Nasa, passa perto da Terra; reunião ministerial do Mercosul em Montevidéu",
    "cat": "ciencia"
   },
   {
    "hora": "Sex 04/12",
-   "txt": "STF começa a julgar a Lei da Dosimetria no plenário virtual, até 15/12",
-   "cat": "politica"
+   "txt": "Cúpula do Mercosul com Lula; STF começa a julgar a Lei da Dosimetria no plenário virtual",
+   "cat": "mundo"
   },
   {
    "hora": "Dom 06/12",
@@ -162,49 +162,45 @@
   }
  ],
  "manchete": {
-  "kicker": "Mercado",
-  "titulo": "Bolsa cai 1,89% e perde os 175 mil pontos no dia da primeira fala de Trabuco como futuro ministro",
-  "resumo": "Na estreia pública depois da indicação, Luiz Carlos Trabuco prometeu cumprir as metas fiscais, conter o crescimento das despesas e estabilizar a dívida, mas não apresentou nomes da equipe nem medidas de corte. O Ibovespa fechou a 174.974 pontos e o dólar subiu 0,33%, a R$ 5,586, na véspera do PIB do terceiro trimestre.",
-  "foto": {
-   "src": "fotos/real.jpg",
-   "credito": "José Cruz/Agência Brasil (arquivo)"
-  },
-  "entenda": "Trabuco, presidente do conselho do Bradesco, foi escolhido por Lula para comandar a Fazenda a partir de 2027 e discursou por cerca de dez minutos no almoço anual da Febraban, em São Paulo, ao lado do atual ministro, Dario Durigan, e do presidente do Banco Central, Gabriel Galípolo. Ele disse que o governo não vai começar do zero, que pretende dar sequência ao trabalho de Fernando Haddad e Durigan e que a harmonia entre as políticas fiscal e monetária deve abrir espaço para juros mais baixos, sem abrir mão dos programas sociais. A Bolsa, que havia subido mais de 6% em novembro em parte pela expectativa com a indicação, passou o dia em queda: só cinco ações do índice subiram, com perdas puxadas por bancos, Localiza e Totvs, enquanto as petroleiras avançaram com a disparada do petróleo. Indicadores recentes reforçam o quadro de desaceleração: o PMI industrial caiu a 43,4 pontos em novembro e o Caged de outubro registrou só 3,2 mil vagas formais.",
+  "kicker": "Morte",
+  "titulo": "Morre Warren Buffett, investidor que transformou a Berkshire Hathaway num conglomerado de US$ 1,1 trilhão, aos 96 anos",
+  "resumo": "A Berkshire Hathaway informou na noite de terça-feira (1º) que seu presidente emérito morreu de forma tranquila, sem divulgar causa nem local. Buffett havia deixado o comando executivo no fim de 2025 e a presidência do conselho em setembro.",
+  "entenda": "Conhecido como Oráculo de Omaha, Buffett assumiu nos anos 1960 uma tecelagem em dificuldades da Nova Inglaterra e a converteu num dos maiores grupos empresariais do mundo, com seguradoras, ferrovia, energia e participações em empresas como Coca-Cola, Apple e bancos. Defensor do investimento em valor, preferia negócios simples de entender e mantidos por longos períodos, e suas cartas anuais aos acionistas viraram leitura obrigatória no mercado. Ele anunciou em maio de 2025 que passaria a presidência executiva a Greg Abel, o que ocorreu em 31 de dezembro daquele ano, e entregou a presidência do conselho ao filho Howard em setembro. Em 2006 prometeu doar 99% da fortuna; em junho deste ano disse que as doações em ações da Berkshire já passavam de US$ 60 bilhões, e segundo a CNN ele transferiu suas ações do grupo duas semanas antes de morrer.",
   "fatos": [
-   "Durigan disse que a passagem de cargo será tranquila e que a confiança precisa ser reforçada todos os dias",
-   "Galípolo afirmou que a inflação atual vem de choques de oferta, e não de excesso de demanda",
-   "A mediana de 63 projeções aponta queda de 0,2% do PIB no 3º trimestre, que o IBGE divulga nesta quarta"
+   "Três ações compradas em 1980 por US$ 870 valiam cerca de US$ 2,3 milhões ao fim de sua gestão, segundo a CNN",
+   "Greg Abel comanda a Berkshire como CEO desde janeiro de 2026",
+   "As ações da Berkshire oscilaram pouco no pregão seguinte ao anúncio, segundo agências de mercado"
   ],
   "fontes": [
    {
-    "n": "InfoMoney",
-    "u": "https://www.infomoney.com.br/mercados/ibovespa-primeiro-pregao-dezembro-2026-fala-trabuco/",
-    "d": "reação da Bolsa"
-   },
-   {
     "n": "CNN Brasil",
-    "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/trabuco-promete-cumprir-metas-fiscais-conter-despesas-e-estabilizar-divida/",
-    "d": "pontos do discurso"
+    "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/morre-warren-buffett-investidor-lendario-aos-96-anos/",
+    "d": "anúncio e trajetória"
    },
    {
-    "n": "O Tempo",
-    "u": "https://www.otempo.com.br/economia/2026/12/1/trabuco-faz-1-discurso-apos-indicacao-para-a-fazenda-em-evento-da-febraban-veja-o-que-ele-disse",
-    "d": "íntegra das promessas"
+    "n": "Al Jazeera",
+    "u": "https://www.aljazeera.com/news/2026/12/1/warren-buffett-legendary-us-businessman-passes-away-at-age-96",
+    "d": "sucessão e doações"
    },
    {
-    "n": "Misto Brasil",
-    "u": "https://mistobrasil.com/2026/12/01/ibovespa-recua-quase-2-e-dolar-sobe-a-r-5586-nesta-terca/",
-    "d": "fechamento do mercado"
+    "n": "Forbes Brasil",
+    "u": "https://forbes.com.br/forbes-money/2026/12/warren-buffett-morre-aos-96-anos-a-trajetoria-do-oraculo-de-omaha/",
+    "d": "carreira do investidor"
    },
    {
-    "n": "Diário do Comércio",
-    "u": "https://diariodocomercio.com.br/economia/galipolo-a-trabuco-economia/",
-    "d": "fala de Galípolo"
+    "n": "Exame",
+    "u": "https://exame.com/invest/mercados/oraculo-de-omaha-warren-buffett-morre-aos-96-anos/",
+    "d": "repercussão no mercado"
    },
    {
-    "n": "Tribuna do Sertão (Estadão Conteúdo)",
-    "u": "https://www.tribunadosertao.com.br/geral/2026/12/01/1034334-durigan-da-boas-vindas-a-trabuco-e-diz-que-passagem-de-bastao-sera-tranquila",
-    "d": "fala de Durigan"
+    "n": "Fox Business",
+    "u": "https://www.foxbusiness.com/business-leaders/warren-buffett-billionaire-investor-who-built-berkshire-hathaway-dies-96",
+    "d": "comunicado da Berkshire"
+   },
+   {
+    "n": "InfoMoney",
+    "u": "https://www.infomoney.com.br/onde-investir/quanto-voce-teria-hoje-se-tivesse-investido-us-100-com-warren-buffett-em-1965/",
+    "d": "retorno histórico"
    }
   ]
  },
@@ -213,129 +209,129 @@
    "id": "politica",
    "nome": "Política",
    "cor": "--pol",
-   "nota": "Ministérios do Centrão, maioridade penal e adeus a Eunício",
+   "nota": "Maioridade penal, ministérios, Boulos no PT e vaga no STF",
    "itens": [
-    {
-     "kicker": "Governo Lula 4",
-     "quando": "Hoje",
-     "titulo": "MDB é cotado para três ministérios, incluindo a articulação política, na negociação de Lula com o Centrão",
-     "resumo": "Emissários do governo sinalizaram ao MDB, que terá 36 deputados e oito senadores a partir de 2027, os ministérios dos Transportes, das Comunicações e a Secretaria de Relações Institucionais. O deputado Isnaldo Bulhões (MDB-AL), apoiado por Hugo Motta e Davi Alcolumbre, é o nome mais citado para a SRI, mas parte do PT prefere manter um petista no posto.",
-     "fontes": [
-      {
-       "n": "CNN Brasil",
-       "u": "https://www.cnnbrasil.com.br/politica/lula-avalia-mdb-em-articulacao-politica-transportes-e-comunicacoes/"
-      },
-      {
-       "n": "Bem Paraná",
-       "u": "https://www.bemparana.com.br/noticias/politica/lula-se-reunira-com-centrao-para-tratar-de-ministerios-e-lider-do-mdb-ganha-forca-para-articulacao-politica/"
-      },
-      {
-       "n": "Brasil 247",
-       "u": "https://www.brasil247.com/poder/lula-recebe-lideres-do-centrao-e-mdb-ganha-forca-para-assumir-articulacao-politica-do-governo/"
-      }
-     ]
-    },
     {
      "kicker": "Câmara",
      "quando": "Hoje",
-     "titulo": "Comissão adia para quarta a votação do parecer da PEC que reduz a maioridade penal",
-     "resumo": "O relator Mendonça Filho (PL-PE) analisa em conjunto três propostas, que vão da redução geral para 16 anos à responsabilização em crimes hediondos e contra a vida. A votação ficou para as 14h30 desta quarta; se aprovado, o texto precisa passar em dois turnos no plenário antes de seguir ao Senado.",
+     "titulo": "Relator apresenta nesta quarta parecer que reduz a maioridade penal para 16 anos em todos os crimes",
+     "resumo": "Mendonça Filho (PL-PE) leva à comissão especial um texto que estende a responsabilização penal aos 16 anos sem limitar a mudança a crimes hediondos; condenados de 16 e 17 anos cumpririam pena separados dos adultos. A apresentação, prevista para terça, foi adiada pela morte de Eunício Oliveira, e a proposta precisa de 308 votos em dois turnos no plenário antes de ir ao Senado.",
      "lados": [
       {
        "quem": "A favor",
-       "txt": "Defensores, como promotores ouvidos na comissão, dizem que a mudança é necessária para responsabilizar autores de crimes violentos graves."
+       "txt": "Apoiadores do parecer consideram insuficiente o limite de três anos de internação do ECA para autores de crimes graves; a oposição chegou a pedir 14 anos para hediondos."
       },
       {
        "quem": "Contra",
-       "txt": "A Sociedade Brasileira de Pediatria e o Unicef afirmam que não há evidência de redução da criminalidade e que nenhum país do G20 adota, como regra, idade penal abaixo de 18 anos."
+       "txt": "O governo defende restringir a mudança aos crimes hediondos, e o Ministério da Justiça alerta que a redução ampla pode aumentar o encarceramento e o aliciamento de jovens por facções."
       }
      ],
      "fontes": [
+      {
+       "n": "TV Sim Brasil",
+       "u": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/02/relator-parecer-maioridade-penal-16-anos-quarta"
+      },
+      {
+       "n": "Portal VV8",
+       "u": "https://portalvv8.com.br/noticia/88698/relator-deve-apresentar-parecer-sobre-reducao-da-maioridade-penal-para-16-anos"
+      },
       {
        "n": "Câmara dos Deputados",
        "u": "https://www.camara.leg.br/noticias/1323243-comissao-especial-adia-votacao-de-parecer-sobre-reducao-da-maioridade-penal-para-quarta-feira"
+      }
+     ]
+    },
+    {
+     "kicker": "Governo Lula 4",
+     "quando": "Hoje",
+     "titulo": "Centrão recebe mapa com dois ministérios por partido e prepara indicações para levar a Lula",
+     "resumo": "Pelo desenho em negociação, coordenado pelo presidente do PT, Edinho Silva, PSD ficaria com Cidades e Agricultura, MDB com Transportes e Comunicações, Republicanos com Portos e Aeroportos e Pesca, PP com Esportes e MDIC e União Brasil com Desenvolvimento Regional e Turismo. O líder do MDB, Isnaldo Bulhões, segue como o nome mais citado para a articulação política; não há data para os anúncios.",
+     "fontes": [
+      {
+       "n": "A Notícia do Vale",
+       "u": "https://anoticiadovale.com/2026/12/02/centrao-recebe-mapa-de-ministerios-e-prepara-indicados-para-levar-a-lula/"
       },
       {
-       "n": "PL",
-       "u": "https://partidoliberal.org.br/mendonca-filho-votacao-pec-maioridade-penal-adiada/"
+       "n": "Brasil de Fato",
+       "u": "https://www.brasildefato.com.br/2026/12/01/lula-avanca-na-montagem-do-quarto-governo-veja-os-cotados-para-a-proxima-leva/"
       },
       {
        "n": "CNN Brasil",
-       "u": "https://www.cnnbrasil.com.br/blogs/adriana-de-luca/nacional/brasil/maioridade-penal-o-que-dizem-as-tres-pecs-em-analise-na-camara/"
+       "u": "https://www.cnnbrasil.com.br/politica/lula-avalia-mdb-em-articulacao-politica-transportes-e-comunicacoes/"
       }
      ]
     },
     {
-     "kicker": "Congresso",
-     "quando": "Hoje",
-     "titulo": "Eunício Oliveira é velado no Congresso com presença de Lula, Motta e Alcolumbre e enterrado em Brasília",
-     "resumo": "O ex-presidente do Senado, morto no domingo aos 74 anos após tratamento contra leucemia, foi velado no Salão Negro, onde Lula conversou com a viúva e o filho. O sepultamento ocorreu à tarde no cemitério Campo da Esperança.",
-     "foto": {
-      "src": "https://imagens.ebc.com.br/LHIbwdiFGZK5VKa304gd-bVhg7Q=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/01/0d9a7015.jpg?itok=sCz2aTN2",
-      "credito": "Lula Marques/Agência Brasil"
-     },
+     "kicker": "Partidos",
+     "quando": "Ontem",
+     "titulo": "Boulos deixa o PSOL e vai se filiar ao PT a convite de Lula; deputada Natália Boulos acompanha",
+     "resumo": "O PSOL confirmou na terça a saída do ministro da Secretaria-Geral da Presidência, que deve oficializar a filiação ao PT em encontro com a bancada petista na Câmara. Boulos defendia uma federação entre os dois partidos, ideia que não avançou dentro do PSOL; outros parlamentares da legenda avaliam seguir o mesmo caminho.",
      "fontes": [
       {
-       "n": "Agência Brasil",
-       "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-vai-velorio-do-ex-presidente-do-senado-eunicio-oliveira"
+       "n": "Frances News",
+       "u": "https://francesnews.com.br/post/2026/12/01/48034-boulos-deixa-o-psol-e-vai-se-filiar-ao-pt-deputada-natalia-boulos-tambem-sai-da-sigla"
       },
       {
-       "n": "Agência Senado",
-       "u": "https://www12.senado.leg.br/noticias/materias/2026/12/01/velorio-de-eunicio-oliveira-reune-davi-motta-e-lula-no-salao-negro-do-congresso"
+       "n": "Perfil Brasil",
+       "u": "https://brasil.perfil.com/politica/guilherme-boulos-deixa-o-psol-e-oficializa-filiacao-ao-pt-em-brasilia.phtml"
       },
       {
-       "n": "CartaCapital",
-       "u": "https://www.cartacapital.com.br/politica/lula-se-despede-de-eunicio-oliveira-em-velorio-no-congresso/"
+       "n": "Revista Oeste",
+       "u": "https://revistaoeste.com/politica/boulos-aceita-convite-de-lula-e-deixa-o-psol-rumo-ao-pt/"
+      },
+      {
+       "n": "SpaceMoney",
+       "u": "https://www.spacemoney.com.br/politica/boulos-natalia-psol-pt"
       }
      ]
     },
     {
-     "kicker": "Oposição",
+     "kicker": "Segurança",
      "quando": "Ontem",
-     "titulo": "Valdemar quer remarcar conversa com Lula e fala em obstruir o Congresso se a anistia não avançar",
-     "resumo": "O presidente do PL disse que o partido segue na oposição, mas pode voltar a se reunir com Lula para discutir anistia ou indulto aos condenados do 8 de Janeiro. Não há nova data para o encontro, e o PT se opõe à anistia.",
+     "titulo": "Alckmin é confirmado no novo Ministério da Segurança Pública, área que o TCU pôs na lista de alto risco",
+     "resumo": "O vice-presidente assume a pasta criada pela PEC da Segurança quando a estrutura começar a funcionar, em 2027. O TCU apontou falhas de coordenação entre União e estados e na integração de dados criminais, apesar de gastos de R$ 163,1 bilhões com segurança em 2025.",
      "lados": [
       {
-       "quem": "PL",
-       "txt": "Valdemar Costa Neto diz que não deseja obstruir as votações, mas que o partido ficaria sem alternativa se não houver negociação; ele nega negociar a adesão de deputados do PL ao governo."
+       "quem": "Críticos",
+       "txt": "O deputado Alberto Fraga (PL-DF), da Frente Parlamentar da Segurança Pública, disse que Alckmin não tem experiência prática na área."
       },
       {
-       "quem": "Governo",
-       "txt": "Edinho Silva afirma que a anistia nunca esteve na pauta e que as conversas buscavam ampliar o apoio parlamentar ao novo governo."
+       "quem": "Apoiadores",
+       "txt": "O relator da PEC, Mendonça Filho (PL-PE), e o ministro José Guimarães citaram a passagem de Alckmin pelo governo de São Paulo como credencial."
       }
      ],
      "fontes": [
       {
-       "n": "Gazeta do Povo",
-       "u": "https://www.gazetadopovo.com.br/republica/valdemar-volta-atras-pode-remarcar-encontro-lula/"
+       "n": "TV Sim Brasil",
+       "u": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/01/alckmin-assume-ministerio-seguranca-alerta-tcu"
       },
       {
-       "n": "NC News",
-       "u": "https://ncnews.com.br/2026/12/01/valdemar-ameaca-travar-congresso-anistia/"
+       "n": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/alckmin-vai-comandar-o-ministerio-da-seguranca-publica"
       },
       {
-       "n": "CNN Brasil",
-       "u": "https://www.cnnbrasil.com.br/politica/o-grande-debate-pl-ganha-ou-perde-se-dialogar-com-lula/"
+       "n": "TVT News",
+       "u": "https://tvtnews.com.br/alckmin-novo-ministro-seguranca-publica/"
       }
      ]
     },
     {
-     "kicker": "Saúde de Bolsonaro",
+     "kicker": "STF",
      "quando": "Ontem",
-     "titulo": "Boletim aponta melhora significativa do quadro abdominal de Bolsonaro, que segue na UTI sem previsão de alta",
-     "resumo": "Internado desde 20 de novembro no Hospital DF Star com suboclusão intestinal e broncopneumonia, o ex-presidente continua com antibióticos e fisioterapia respiratória. No domingo, passou a receber alimentação pastosa pela boca.",
-     "foto": {
-      "src": "https://imagens.ebc.com.br/WAi2FCaz7XgY5wC4pGFFxYy78go=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/09/17/hospital-df-star-mc_abr_17092025-1.jpg?itok=cWVAvarJ",
-      "credito": "Marcelo Camargo/Agência Brasil (arquivo)"
-     },
+     "titulo": "Lula adia escolha para a vaga de Barroso no STF em meio a impasse com o Senado",
+     "resumo": "Depois da rejeição de Jorge Messias em abril, senadores cobram um nome de consenso, e a base do governo pressiona pela indicação de uma mulher. Alcolumbre quer votar a indicação ainda em 2026, mas a CCJ tem poucas sessões até o recesso.",
      "fontes": [
       {
-       "n": "CNN Brasil",
-       "u": "https://www.cnnbrasil.com.br/politica/apresenta-melhora-clinica-e-nao-tem-previsao-de-alta/"
+       "n": "Gazeta do Povo",
+       "u": "https://www.gazetadopovo.com.br/republica/lula-negocia-com-o-senado-nova-indicacao-para-o-stf-apos-derrotas-politicas/"
       },
       {
-       "n": "Gazeta do Povo",
-       "u": "https://www.gazetadopovo.com.br/republica/bolsonaro-apresenta-melhora-significativa-diz-boletim-medico/"
+       "n": "Imirante",
+       "u": "https://m.imirante.com/noticias/brasil/2026/12/01/ipolitica-lula-trava-indicacao-stf-sob-pressao-politica-senado"
+      },
+      {
+       "n": "Diário Carioca",
+       "u": "https://www.diariocarioca.com/2026/12/01/politica/lula-adia-escolha-vaga-stf-racha/"
       }
      ]
     }
@@ -345,21 +341,21 @@
    "id": "economia",
    "nome": "Economia",
    "cor": "--eco",
-   "nota": "Bolsa reage a Trabuco, PIB amanhã e petróleo em alta",
+   "nota": "PIB às 9h e a Bolsa depois de Trabuco",
    "itens": [
     {
-     "kicker": "PIB",
+     "kicker": "Atividade",
      "quando": "Hoje",
-     "titulo": "Mercado espera a primeira queda trimestral do PIB desde 2021 na divulgação desta quarta",
-     "resumo": "A mediana de 63 projeções aponta recuo de 0,2% no terceiro trimestre em relação ao segundo, com estimativas entre -0,07% e -0,3%. Economistas citam os juros de 13,75% ao ano, o endividamento das famílias e a perda de fôlego da indústria e da agropecuária; o IBC-Br, prévia do Banco Central, caiu 0,9% no período.",
+     "titulo": "IBGE divulga às 9h o PIB do 3º trimestre, com expectativa de primeira queda desde 2021",
+     "resumo": "O consenso de mercado aponta recuo de 0,3% sobre o segundo trimestre e alta de 1,2% na comparação anual, depois de crescimento de 0,5% no período anterior. O IBC-Br, prévia do Banco Central, já havia indicado retração de 0,9% no trimestre.",
      "fontes": [
       {
-       "n": "TV Sim Brasil",
-       "u": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/01/por-que-pib-deve-cair-pela-primeira-vez"
+       "n": "Rio Times",
+       "u": "https://www.riotimesonline.com/brazils-financial-morning-call-for-wednesday-december-2-2026/"
       },
       {
-       "n": "InfoMoney",
-       "u": "https://infomoney.com.br/mercados/ibovespa-futuro-sobe-ainda-sob-efeito-trabuco-e-expectativa-pelo-pib-do-brasil"
+       "n": "IstoÉ",
+       "u": "https://istoe.com.br/pib-do-brasil-pode-registrar-primeira-queda-trimestral-desde-2021"
       },
       {
        "n": "Revista Oeste",
@@ -368,28 +364,36 @@
      ]
     },
     {
-     "kicker": "Petróleo",
-     "quando": "Hoje",
-     "titulo": "Petróleo sobe quase 5% e Brent fecha a US$ 94,79 com ataques no Golfo e minas em Ormuz",
-     "resumo": "O WTI subiu 4,87%, a US$ 86,41, depois de relatos de ataques a instalações da Saudi Aramco e de petroleiros atingidos perto do Estreito de Ormuz. No Brasil, a alta ajudou Petrobras, Prio e Brava, entre as poucas ações do Ibovespa que subiram.",
+     "kicker": "Mercado",
+     "quando": "Ontem",
+     "titulo": "Ibovespa cai 2,08% e fecha a 174.631 pontos após primeira fala de Trabuco; dólar sobe a R$ 5,58",
+     "resumo": "O futuro ministro da Fazenda reafirmou o compromisso fiscal no almoço da Febraban, mas não detalhou medidas, prazos nem equipe, e o índice perdeu cerca de 3,7 mil pontos depois de subir 6,2% em novembro. Pesaram também relatos de um pacote fiscal próprio da bancada do PT e dados de emprego nos EUA acima do esperado.",
      "fontes": [
       {
-       "n": "Diário do Grande ABC (Estadão Conteúdo)",
-       "u": "https://dgabc.com.br/Noticia/4371837/petroleo-fecha-em-alta-de-4-com-tensoes-elevadas-no-oriente-medio"
-      },
-      {
        "n": "Times Brasil",
-       "u": "https://timesbrasil.com.br/mundo/petroleo/petroleo-dispara-5-com-escalada-das-tensoes-no-oriente-medio/"
+       "u": "https://timesbrasil.com.br/investimentos/bolsa/ibovespa-despenca-208-apos-fala-de-trabuco-frustrar-mercado-dolar-sobe-a-r-558-com-pressao-dos-eua/"
       },
       {
-       "n": "Gazeta Brasil",
-       "u": "https://gazetabrasil.com.br/economia/2026/12/01/ibovespa-cai-e-dolar-sobe-veja-quais-acoes-subiram-e-cairam-no-1o-pregao-de-dezembro/"
+       "n": "SBT News",
+       "u": "https://sbtnews.sbt.com.br/noticia/economia/ibovespa-fecha-em-baixa-de-2-e-dolar-vai-a-r-5-58"
+      },
+      {
+       "n": "Suno",
+       "u": "https://www.suno.com.br/noticias/ibovespa-trabuco-movida-movi3/"
+      },
+      {
+       "n": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-aproxima-se-de-r-560-e-interrompe-sequencia-de-quedas"
       }
-     ]
+     ],
+     "foto": {
+      "src": "fotos/real.jpg",
+      "credito": "José Cruz/Agência Brasil (arquivo)"
+     }
     },
     {
      "kicker": "Banco Central",
-     "quando": "Hoje",
+     "quando": "Ontem",
      "titulo": "Galípolo diz a Trabuco que comandar a Fazenda é difícil e atribui a inflação a choques de oferta",
      "resumo": "No evento da Febraban, o presidente do BC afirmou que a desigualdade histórica do país, refletida na Constituição, torna o gasto público rígido. Ele disse que governo e mercado esperam desaceleração da economia; o Copom faz a última reunião do ano em 8 e 9 de dezembro.",
      "fontes": [
@@ -405,7 +409,7 @@
     },
     {
      "kicker": "Indústria",
-     "quando": "Hoje",
+     "quando": "Ontem",
      "titulo": "PMI da indústria cai a 43,4 pontos em novembro, o nível mais baixo desde maio de 2020",
      "resumo": "O índice da S&P Global recuou de 46,1 em outubro e ficou ainda mais abaixo da linha de 50, que separa expansão de contração. Os novos pedidos tiveram a queda mais forte em seis anos e meio, e a economista da S&P Pollyana de Lima prevê freio no crescimento do setor no curto prazo.",
      "fontes": [
@@ -425,7 +429,7 @@
     },
     {
      "kicker": "Trabalho",
-     "quando": "Hoje",
+     "quando": "Ontem",
      "titulo": "Empregadores têm até 15 de janeiro para registrar no eSocial as jornadas sem a escala 6x1",
      "resumo": "As novas regras valem a partir de 16 de dezembro: dois dias de descanso remunerado por semana e jornada máxima de 42 horas, sem redução de salário. O prazo de janeiro vale só para atualizar o sistema; horas acima do limite contam como extras, com adicional mínimo de 50%.",
      "foto": {
@@ -449,55 +453,126 @@
    "id": "brasil",
    "nome": "Brasil",
    "cor": "--bra",
-   "nota": "Chacina em Natal, tempestades no Sul e chuva no Rio",
+   "nota": "Fumaça no Pará, chacina em Natal, temporais e operação da PF",
    "itens": [
     {
-     "kicker": "Segurança",
-     "quando": "Hoje",
-     "titulo": "Polícia identifica articulador da chacina que matou oito em Natal e investiga briga entre facções",
-     "resumo": "As vítimas foram rendidas em uma conveniência no bairro Felipe Camarão e, segundo a Polícia Científica, a maioria não tinha passagem pela polícia. O suspeito de organizar o ataque já tinha mandado de prisão por outros crimes; ninguém foi preso, e a principal linha é de retaliação ordenada por criminosos de uma comunidade do Rio.",
+     "kicker": "Queimadas",
+     "quando": "Ontem",
+     "titulo": "Fumaça de incêndios cobre cidades do oeste do Pará, e governo vai embargar áreas queimadas na Amazônia",
+     "resumo": "O Pará teve mais de 14,5 mil focos de calor em novembro, o segundo maior número para o mês desde 1998, e o índice de qualidade do ar ficou perto de 200, nível insalubre, em Santarém e cidades vizinhas. Ministros sobrevoaram a região, e o ministro do Meio Ambiente, João Paulo Capobianco, anunciou o embargo das áreas queimadas e R$ 94 milhões do Fundo Amazônia para o ICMBio; uma força-tarefa investiga ação criminosa.",
+     "foto": {
+      "src": "fotos/amazonia.jpg",
+      "credito": "Rafa Neddermeyer/Agência Brasil (arquivo)"
+     },
      "fontes": [
       {
-       "n": "CNN Brasil",
-       "u": "https://www.cnnbrasil.com.br/nacional/nordeste/rn/chacina-deixa-oito-mortos-em-natal-articulador-de-faccao-e-identificado/"
+       "n": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/focos-de-incendio-voltam-deixar-cidades-cobertas-de-fumaca-no-para"
       },
       {
-       "n": "Estado de Minas",
-       "u": "https://www.em.com.br/nacional/2026/12/7547240-chacina-em-loja-de-conveniencia-deixa-oito-mortos-em-natal.html"
+       "n": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/areas-queimadas-na-amazonia-serao-embargadas-para-evitar-uso-economico"
       },
       {
-       "n": "Agora RN",
-       "u": "https://agorarn.com.br/policia/chacina-conveniencia-felipe-camarao/"
+       "n": "Agenda do Poder",
+       "u": "https://agendadopoder.com.br/fumaca-em-santarem-eleva-atendimentos-e-leva-cinco-ministros-ao-oeste-do-para/"
+      },
+      {
+       "n": "Ver-o-Fato",
+       "u": "https://ver-o-fato.com.br/santarem-ministros-de-lula-sobrevoam-areas-afetadas-por-queimadas"
       }
      ]
     },
     {
-     "kicker": "Clima",
+     "kicker": "Segurança",
      "quando": "Hoje",
-     "titulo": "Inmet mantém alerta vermelho de tempestade no Sul e prevê ventos de até 100 km/h na Grande São Paulo nesta quarta",
-     "resumo": "O aviso de grande perigo cobre o noroeste gaúcho e áreas de Santa Catarina e do Paraná, com risco de granizo e rajadas fortes. Para a capital paulista e oito cidades vizinhas, o alerta laranja vale para quarta-feira, com chuva de até 60 mm por hora e risco de queda de árvores e falta de energia.",
+     "titulo": "Polícia aponta comunidade do Rio como origem da ordem para a chacina que matou oito em Natal",
+     "resumo": "A principal linha de investigação é que o ataque em Felipe Camarão foi planejado no Rio de Janeiro, possivelmente como retaliação a operações policiais no Rio Grande do Norte. O suspeito de organizar o crime já foi identificado e tem mandados em aberto; sete das oito vítimas, de 22 a 31 anos, foram identificadas.",
+     "fontes": [
+      {
+       "n": "Agenda do Poder",
+       "u": "https://agendadopoder.com.br/policia-aponta-comunidade-do-rio-como-origem-da-ordem-para-chacina-em-natal/"
+      },
+      {
+       "n": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/chacina-em-natal-pode-estar-ligada-guerra-entre-faccoes-criminosas"
+      },
+      {
+       "n": "Agora RN",
+       "u": "https://agorarn.com.br/policia/principal-suspeito-chacina-felipe-camarao/"
+      },
+      {
+       "n": "SBT News",
+       "u": "https://sbtnews.sbt.com.br/noticia/brasil/chacina-em-natal-o-que-se-sabe-sobre-o-ataque-que-matou-8"
+      }
+     ]
+    },
+    {
+     "kicker": "Tempo",
+     "quando": "Hoje",
+     "titulo": "Defesa Civil mantém alerta de temporais em São Paulo até domingo; ventos passam de 90 km/h no RS",
+     "resumo": "Em São Paulo, a previsão é de pancadas fortes com raios e granizo de quarta a domingo, com risco maior de deslizamentos no leste do estado por causa do solo encharcado; sábado deve ser o dia mais crítico. No Rio Grande do Sul, radares registraram rajadas de 93 km/h em Maçambará e 90 km/h em Rio Grande na terça, e Santa Catarina tem risco de temporais nesta quarta.",
      "foto": {
       "src": "https://imagens.ebc.com.br/PIvJwUGOqnO277LQ44VwuUFlO9s=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/20/v0030538.jpg?itok=oC1QD1mn",
       "credito": "Rafa Neddermeyer/Agência Brasil (arquivo)"
      },
      "fontes": [
       {
+       "n": "Agência SP",
+       "u": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-mantem-alerta-ate-domingo-6-no-estado-de-sao-paulo-com-previsao-de-chuvas-ventos-e-granizo/"
+      },
+      {
+       "n": "Agora Litoral",
+       "u": "https://agoralitoral.com.br/2026/12/01/temporais-avancam-pelo-rio-grande-do-sul-e-atingem-mais-cidades-nesta-noite/"
+      },
+      {
+       "n": "Defesa Civil SC",
+       "u": "https://www.defesacivil.sc.gov.br/2026/12/01/alerta-01-12-1643-temporal-com-raios-rajadas-de-vento-granizo-e-alagamentos-na-proxima-hora/"
+      },
+      {
+       "n": "ND+",
+       "u": "https://ndmais.com.br/tempo/primeiro-ciclone-de-dezembro-avanca-sobre-3-estados-nas-proximas-24-horas-com-chuva-de-ate-90-mm-rajadas-acima-de-60-km-h-e-risco-de-granizo/"
+      }
+     ],
+     "destaque": false
+    },
+    {
+     "kicker": "Polícia Federal",
+     "quando": "Ontem",
+     "titulo": "PF faz operação contra suposta pirâmide com criptoativos da OnilX; Paulo Guedes é investigado",
+     "resumo": "Foram cumpridos 65 mandados de busca em 19 cidades de quatro estados e do DF contra o grupo, suspeito de captar dinheiro com produtos não autorizados pela CVM. O ex-ministro da Economia, que teve contrato de consultoria com a empresa, é investigado, mas a Justiça Federal em Curitiba negou buscas contra ele.",
+     "lados": [
+      {
+       "quem": "Polícia Federal",
+       "txt": "A PF diz ver indícios de possível participação de Guedes no esquema investigado."
+      },
+      {
+       "quem": "Defesa",
+       "txt": "Os advogados do ex-ministro negam envolvimento em práticas criminosas e afirmam que sua empresa seguiu critérios rigorosos de compliance."
+      }
+     ],
+     "fontes": [
+      {
        "n": "Agência Brasil",
-       "u": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-mantem-aviso-de-grande-perigo-para-tempestades-na-regiao-sul"
+       "u": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/operacao-da-pf-investiga-organizacao-por-fraudes-com-criptomoedas"
       },
       {
-       "n": "O Tempo",
-       "u": "https://www.otempo.com.br/tempo/2026/12/1/tempestade-com-ventos-de-100-km-h-pode-derrubar-arvores-em-sao-paulo-inmet-emite-alerta-laranja"
+       "n": "Brasil 247",
+       "u": "https://www.brasil247.com/brasilia/defesa-diz-que-empresa-de-paulo-guedes-atuou-com-rigorosos-criterios-de-compliance/"
       },
       {
-       "n": "Canal Rural",
-       "u": "https://www.canalrural.com.br/diversos/inmet-mantem-alerta-vermelho-para-tempestades-em-areas-da-regiao-sul/"
+       "n": "Tribuna Online",
+       "u": "https://tribunaonline.com.br/politica/fraudes-em-criptomoedas-pf/"
+      },
+      {
+       "n": "Mix Vale",
+       "u": "https://www.mixvale.com.br/2026/12/01/pf-pede-busca-contra-paulo-guedes-e-justica-nega-o-pedido-na-operacao-iznop/"
       }
      ]
     },
     {
      "kicker": "Rio de Janeiro",
-     "quando": "Hoje",
+     "quando": "Ontem",
      "titulo": "Chuvas atingem 20 municípios do Rio e deixam 57 pessoas fora de casa",
      "resumo": "Os desalojados estão em Comendador Levy Gasparian, Barra do Piraí, Vassouras e Teresópolis, segundo a Defesa Civil estadual. O risco de transbordamento de rios segue muito alto em Levy Gasparian e Barra do Piraí, e outras 22 cidades da bacia do Paraíba do Sul estão em alerta.",
      "fontes": [
@@ -510,18 +585,6 @@
        "u": "https://jurua24horas.com/noticia/governo-do-rio-ativa-gabinete-de-crise-para-monitorar-chuvas-fortes"
       }
      ]
-    },
-    {
-     "kicker": "Alagoas",
-     "quando": "Hoje",
-     "titulo": "Irmãos de 7 e 9 anos morrem em incêndio numa casa em Maceió",
-     "resumo": "O fogo atingiu a residência no bairro Antares, na parte alta da cidade, durante a madrugada; os bombeiros foram chamados por volta de 1h40. A causa ainda não foi identificada, e a Polícia Civil vai investigar.",
-     "fontes": [
-      {
-       "n": "Estadão Alagoas",
-       "u": "https://estadaoalagoas.com.br/2026/12/01/irmaos-de-7-e-9-anos-morrem-apos-incendio-atingir-residencia-em-maceio/"
-      }
-     ]
     }
    ]
   },
@@ -529,93 +592,109 @@
    "id": "mundo",
    "nome": "Mundo",
    "cor": "--int",
-   "nota": "Kiev, Ormuz, Israel, Espanha e ONU",
+   "nota": "Kim em Pequim, Ormuz, Iêmen, Mercosul e Venezuela",
    "itens": [
     {
-     "kicker": "Guerra na Ucrânia",
+     "kicker": "Ásia",
      "quando": "Hoje",
-     "titulo": "Ataque russo a Kiev deixa cinco mortos e 50 feridos; Otan diz que exigências de Moscou são inaceitáveis",
-     "resumo": "As pontes sobre o Dnipro foram fechadas por precaução e reabertas após o alerta aéreo, e Zelensky cobrou mais defesa antiaérea. O secretário-geral da Otan, Mark Rutte, disse que a Rússia não colabora com as negociações de paz; os aliados discutem nesta quarta o envio de sistemas de defesa aérea a Kiev.",
+     "titulo": "Kim Jong-un faz em Pequim a primeira visita de Estado de um líder norte-coreano à China desde 1982",
+     "resumo": "Recebido por Xi Jinping, Kim disse querer levar a relação a um nível estratégico inédito, e Xi defendeu mais comércio e obras de infraestrutura na fronteira. Os comunicados oficiais não citaram desnuclearização nem novos compromissos militares.",
      "fontes": [
       {
+       "n": "Observador",
+       "u": "https://observador.pt/2026/12/02/kim-jong-un-quer-elevar-relacoes-com-china-a-nivel-estrategico-mais-especial/"
+      },
+      {
+       "n": "CNBC",
+       "u": "https://www.cnbc.com/2026/12/01/north-korea-kim-jong-un-china-xi-meeting.html"
+      },
+      {
        "n": "IstoÉ",
-       "u": "https://istoe.com.br/ataque-russo-kiev-cinco-mortos-50-feridos-dezembro-2026"
-      },
-      {
-       "n": "Diário do Grande ABC",
-       "u": "https://www.dgabc.com.br/Noticia/4371713/otan-rutte-diz-que-exigencias-da-russia-sao-inaceitaveis"
-      },
-      {
-       "n": "O Liberal",
-       "u": "https://www.oliberal.com/mundo/ataque-aereo-russo-contra-a-ucrania-deixa-5-mortos-e-mais-de-20-feridos-kiev-fecha-pontes-1.1200042"
+       "u": "https://istoe.com.br/kim-jong-un-visita-china-xi-jinping-dezembro-2026"
       }
      ]
     },
     {
      "kicker": "Oriente Médio",
      "quando": "Hoje",
-     "titulo": "Irã diz que três petroleiros pegaram fogo após bater em minas perto de Ormuz",
-     "resumo": "Segundo a Guarda Revolucionária, os navios tentavam cruzar o estreito por uma rota não autorizada perto da costa de Omã; a versão iraniana não foi confirmada de forma independente. Houve também relatos de ataques de rebeldes houthis a instalações de petróleo da Arábia Saudita.",
+     "titulo": "Irã diz que mais três petroleiros bateram em minas perto de Ormuz; Brent volta a subir",
+     "resumo": "Segundo a Marinha e a Guarda Revolucionária iranianas, os incidentes ocorreram entre a noite de terça e esta quarta, no sul e no leste do estreito; a versão não foi verificada de forma independente. O Brent subia 0,6%, a US$ 95,40, depois da alta de quase 5% na véspera.",
      "fontes": [
       {
-       "n": "El Demócrata",
-       "u": "https://www.democrata.es/pt/internacional/ampliacao-ira-eleva-para-tres-os-petroleiros-em-chamas-apos-colidirem-com-minas-perto-de-oma-ao-tentar-cruzar-ormuz/"
+       "n": "Infobae (EFE)",
+       "u": "https://www.infobae.com/america/agencias/2026/12/02/iran-dice-que-tres-nuevos-petroleros-se-incendiaron-tras-chocar-con-minas-navales-en-ormuz/"
       },
       {
-       "n": "Brasil 247",
-       "u": "https://www.brasil247.com/mundo/marinha-iraniana-afirma-que-dois-petroleiros-atingiram-minas-no-estreito-de-ormuz/"
+       "n": "Yahoo Notícias",
+       "u": "https://es-us.noticias.yahoo.com/guardia-revolucionaria-iran%C3%AD-petroleros-chocaron-073148542.html"
       },
       {
-       "n": "Diário do Grande ABC (Estadão Conteúdo)",
-       "u": "https://dgabc.com.br/Noticia/4371837/petroleo-fecha-em-alta-de-4-com-tensoes-elevadas-no-oriente-medio"
+       "n": "RT",
+       "u": "https://actualidad-rt.com/actualidad/640745-petroleros-explotan-chocar-minas-navales"
       }
      ]
     },
     {
-     "kicker": "Israel",
+     "kicker": "Iêmen",
      "quando": "Hoje",
-     "titulo": "Eisenkot diz que em breve formará governo para substituir Netanyahu",
-     "resumo": "O ex-chefe militar afirma ter fechado acordos com todos os partidos do seu bloco e conversou pela primeira vez com Donald Trump. Netanyahu diz que não sai sem disputa e defende um governo de união nacional; nenhum dos dois tem ainda os 61 votos necessários, e o prazo de Eisenkot vai até 6 de dezembro, prorrogável por 14 dias.",
+     "titulo": "Mídia houthi relata bombardeios sauditas após ataque com mísseis que matou cerca de 60 soldados iemenitas",
+     "resumo": "Fontes militares disseram à AFP que o ataque houthi do lado saudita da fronteira deixou quase 60 mortos e 150 feridos entre as forças do governo do Iêmen. Veículos ligados aos houthis afirmam que Sanaa e Hodeidah foram atingidas em seguida; a coalizão liderada pela Arábia Saudita não confirmou.",
      "fontes": [
       {
        "n": "O Povo (AFP)",
-       "u": "https://opovo.com.br/noticias/mundo/2026/12/01/eisenkot-diz-que-em-breve-sera-premie-de-israel-apos-acordos-e-conversa-com-trump.html"
+       "u": "https://www.opovo.com.br/noticias/mundo/2026/12/02/imprensa-houthi-relata-ataques-sauditas-contra-varias-cidades-do-iemen.html"
+      },
+      {
+       "n": "O Povo (AFP)",
+       "u": "https://www.opovo.com.br/noticias/mundo/2026/12/01/ataque-houthi-mata-60-soldados-iemenitas-na-arabia-saudita.html"
+      },
+      {
+       "n": "Diário de Notícias",
+       "u": "https://www.dn.pt/internacional/ataque-huthi-mata-60-soldados-das-foras-iemenitas-segundo-fontes-militares"
       }
      ]
     },
     {
-     "kicker": "Espanha",
+     "kicker": "Mercosul",
      "quando": "Hoje",
-     "titulo": "Parlamento espanhol será instalado em 23 de dezembro, mas votação do novo governo ainda não tem data",
-     "resumo": "Feijóo, do PP, venceu as eleições de domingo sem maioria absoluta e disse querer um governo estável. Analistas esperam que o Vox peça ministérios e que a imigração seja o tema central da negociação entre os dois partidos.",
+     "titulo": "Lula vai à cúpula do Mercosul em Montevidéu, mas Itamaraty descarta encontro com Milei",
+     "resumo": "A reunião de chanceleres é na quinta e a de presidentes na sexta, quando a Argentina assume a presidência rotativa do bloco. Na pauta estão a divisão das cotas do acordo com a União Europeia e a aproximação com Caribe e América Central; a UE decide em 7 e 8 de dezembro se volta a importar frango e mel do Brasil.",
      "fontes": [
       {
-       "n": "Observador",
-       "u": "https://observador.pt/2026/12/01/legislatura-em-espanha-arranca-em-23-de-dezembro-mas-novo-governo-nao-tem-data/"
+       "n": "TV Sim Brasil",
+       "u": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/02/lula-milei-nao-terao-bilateral-cupula-mercosul-2"
       },
       {
-       "n": "Renascença",
-       "u": "https://rr.pt/noticia/mundo/2026/12/01/feijoo-quer-estabilidade-para-governar-e-nao-para-aguentar-a-qualquer-custo/495801/"
+       "n": "Planalto",
+       "u": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2026/11/presidente-lula-participa-da-69a-cupula-do-mercosul-em-montevideu-nos-dias-3-e-4-de-dezembro"
       },
       {
-       "n": "IstoÉ Dinheiro",
-       "u": "https://istoedinheiro.com.br/feijoo-vox-governo-espanha-apoio-ministerios"
+       "n": "Metrópoles",
+       "u": "https://www.metropoles.com/mundo/mercosul-se-reune-em-meio-a-rachas-internos-e-crises-politicas"
+      },
+      {
+       "n": "Correio da Manhã",
+       "u": "https://www.correiodamanha.com.br/mundo/internacional/2026/11/338866-cupula-do-mercosul-tera-agenda-de-aproximacao-com-o-caribe.html"
       }
      ]
     },
     {
-     "kicker": "ONU",
-     "quando": "Hoje",
-     "titulo": "Após dez votações sem acordo, Conselho de Segurança tenta escolher sucessor de Guterres até o fim do ano",
-     "resumo": "A Libéria assumiu a presidência rotativa do conselho prometendo destravar a escolha antes de 31 de dezembro, quando acaba o mandato de Guterres. A costa-riquenha Rebeca Grynspan lidera, mas tem votos contrários de dois membros permanentes; o argentino Rafael Grossi está entre os concorrentes.",
+     "kicker": "América Latina",
+     "quando": "Ontem",
+     "titulo": "Delcy Rodríguez anuncia indultos a presos políticos na Venezuela ainda em dezembro",
+     "resumo": "A presidente encarregada não disse quantas pessoas serão beneficiadas ao apresentar seu plano econômico ao Parlamento. A ONG Foro Penal contabiliza 319 presos por motivos políticos no país.",
      "fontes": [
       {
-       "n": "Observador",
-       "u": "https://observador.pt/2026/12/01/dez-votacoes-e-ainda-sem-sucessor-liberia-assume-lideranca-do-conselho-de-seguranca-para-desbloquear-impasse-na-sucessao-de-guterres"
+       "n": "RPP",
+       "u": "https://rpp.pe/mundo/venezuela/delcy-rodriguez-anuncia-indultos-a-presos-politicos-para-este-diciembre-en-venezuela-noticia-1720788"
       },
       {
-       "n": "SOL",
-       "u": "https://sol.iol.pt/internacional/noticias/sucessao-de-guterres-bloqueada-onu-arrisca-entrar-em-2027-sem-novo-secretario-geral/20261127/6b096c520cf294b9345ebf66"
+       "n": "Infobae",
+       "u": "https://www.infobae.com/venezuela/2026/12/02/sin-brindar-detalles-delcy-rodriguez-prometio-mas-indultos-para-presos-politicos-en-venezuela/"
+      },
+      {
+       "n": "El Tiempo",
+       "u": "https://www.eltiempo.com/amp/mundo/venezuela/delcy-rodriguez-anuncia-un-nuevo-indulto-para-presos-politicos-en-diciembre-3606060"
       }
      ]
     }
@@ -625,35 +704,59 @@
    "id": "esporte",
    "nome": "Esporte",
    "cor": "--esp",
-   "nota": "Rodada final, Flamengo, Copa feminina e F1",
+   "nota": "Rodada final do Brasileirão e Copa feminina",
    "itens": [
     {
      "kicker": "Brasileirão",
      "quando": "Hoje",
-     "titulo": "Inter e Grêmio podem cair juntos pela primeira vez na rodada final desta quarta",
-     "resumo": "Todos os jogos começam às 21h30; Inter, Grêmio, Botafogo e Mirassol disputam a permanência, e o Corinthians está praticamente salvo. Santos, Atlético-MG, Bragantino e Vasco brigam pelas últimas vagas na Libertadores.",
+     "titulo": "Rodada final às 21h30 define dois rebaixados; Grêmio e Mirassol fazem confronto direto",
+     "resumo": "Com Remo e Chapecoense já rebaixados e o Flamengo campeão, Internacional, Grêmio, Botafogo, Mirassol e Corinthians brigam para escapar; pelas contas da UFMG, o Inter tem 88,8% de risco de queda, o Grêmio 66,4% e o Botafogo 35,2%. Santos, Atlético-MG, Bragantino e Vasco disputam as últimas vagas na Libertadores.",
      "fontes": [
       {
-       "n": "Sportbuzz",
-       "u": "https://sportbuzz.com.br/futebol/2026/12/01/brasileirao-chega-a-ultima-rodada-com-decisoes-dramaticas-veja-os-jogos/"
+       "n": "Metrópoles",
+       "u": "https://www.metropoles.com/esportes/brasileirao-confira-os-duelos-e-o-que-esta-em-jogo-na-ultima-rodada"
       },
       {
-       "n": "CNN Brasil",
-       "u": "https://www.cnnbrasil.com.br/esportes/brasileirao/veja-as-chances-de-rebaixamento-no-brasileirao-apos-a-penultima-rodada/"
+       "n": "SBT News",
+       "u": "https://sbtnews.sbt.com.br/noticia/brasil/saiba-que-esta-em-jogo-na-ultima-rodada-do-brasileirao"
       },
       {
-       "n": "Folha Vitória",
-       "u": "https://www.folhavitoria.com.br/esportes/arbitro-capixaba-e-escalado-para-jogo-decisivo-na-luta-contra-o-rebaixamento/"
+       "n": "Band",
+       "u": "https://band.com.br/esportes/futebol/brasileirao-serie-a/gremio-x-mirassol-onde-assistir-e-provaveis-escalacoes"
       },
       {
-       "n": "Atleta Pro",
-       "u": "https://www.atletapro.com.br/gremio-inter-podem-cair-juntos-ultima-rodada-brasileirao/"
+       "n": "Soccerway",
+       "u": "https://br.soccerway.com/noticias/futebol-brasileirao-betano-liberta-sula-e-z4-saiba-do-que-cada-time-precisa-no-ultimo-dia-do-brasileirao/KhX9fJ9E"
+      }
+     ]
+    },
+    {
+     "kicker": "Copa feminina",
+     "quando": "Ontem",
+     "titulo": "Copa do Mundo Feminina de 2027 vende 450 mil ingressos em três horas e meia; jogos do Brasil esgotam",
+     "resumo": "Os pacotes da fase de grupos da seleção acabaram em 90 minutos, e compradores de 94 países participaram da primeira fase de vendas, que vai até 8 de dezembro. Uma nova etapa começa após o sorteio dos grupos, em 11 de dezembro, com ingressos para semifinais e final no Maracanã.",
+     "foto": {
+      "src": "fotos/jogadoras.jpg",
+      "credito": "Fernando Frazão/Agência Brasil (arquivo)"
+     },
+     "fontes": [
+      {
+       "n": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/copa-feminina-2027-tem-450-mil-ingressos-sao-vendidos-no-1o-dia"
+      },
+      {
+       "n": "SBT News",
+       "u": "https://sbtnews.sbt.com.br/noticia/brasil/copa-feminina-2027-tem-450-mil-ingressos-vendidos-no-1-dia"
+      },
+      {
+       "n": "CartaCapital",
+       "u": "https://www.cartacapital.com.br/esporte/mundial-feminino-2027-tem-450-mil-ingressos-vendidos-no-primeiro-dia/"
       }
      ]
     },
     {
      "kicker": "Flamengo",
-     "quando": "Hoje",
+     "quando": "Ontem",
      "titulo": "Leonardo Jardim acerta saída do Flamengo depois do Brasileirão",
      "resumo": "O técnico pode deixar o clube sem multa ao fim do campeonato, por uma cláusula do contrato, e o presidente Luiz Eduardo Baptista quer conversar com ele e com o diretor José Boto depois do jogo de quarta. Segundo a ESPN, a diretoria prefere um estrangeiro; Sérgio Conceição, Carlos Carvalhal e Fernando Diniz estão entre os nomes citados.",
      "fontes": [
@@ -676,44 +779,8 @@
      ]
     },
     {
-     "kicker": "Copa feminina",
-     "quando": "Hoje",
-     "titulo": "Inglaterra goleia Ucrânia por 4 a 0 na ida da repescagem europeia para a Copa de 2027",
-     "resumo": "Georgia Stanway marcou duas vezes, e Alessia Russo também fez gol na partida disputada na Espanha. Oito confrontos europeus valem vagas no Mundial do Brasil, e os jogos de volta são no sábado; o sorteio dos grupos é em 11 de dezembro, no Rio.",
-     "fontes": [
-      {
-       "n": "Goal",
-       "u": "https://www.goal.com/br/not%C3%ADcias/um-pe-no-brasil-stanway-marca-duas-vezes-no-fim-russo-tambem-faz-gol-e-inglaterra-de-sarina-wiegman-goleia-ucrania-na-ida-da-repescagem-para-a-copa-do-mundo-feminina/blt9f7332aacfd2f560"
-      },
-      {
-       "n": "Jornal Grande Bahia",
-       "u": "https://jornalgrandebahia.com.br/2026/12/copa-do-mundo-feminina-de-2027-oito-confrontos-europeus-disputam-sete-vagas-diretas-para-o-mundial-no-brasil/"
-      },
-      {
-       "n": "Fato Paulista",
-       "u": "https://fatopaulista.com.br/futebol-italia-supera-finlandia-repescagem-copa-feminina/"
-      }
-     ]
-    },
-    {
-     "kicker": "Fórmula 1",
-     "quando": "Hoje",
-     "titulo": "Bortoleto chega a Abu Dhabi um ponto à frente de Hülkenberg na disputa interna da Audi",
-     "resumo": "O brasileiro tem 15 pontos e é 14º no campeonato; a Audi está dois pontos atrás da Haas na luta pelo 7º lugar entre as equipes. A corrida de domingo, às 10h de Brasília, é na pista onde ele foi campeão da F2.",
-     "fontes": [
-      {
-       "n": "F1Mania",
-       "u": "https://www.f1mania.net/f1/f1-bortoleto-chega-a-abu-dhabi-em-vantagem-sobre-hulkenberg-e-busca-fechar-ano-em-alta/"
-      },
-      {
-       "n": "Lance!",
-       "u": "https://www.lance.com.br/formula-1/camara-ve-gp-de-abu-dhabi-como-preparacao-para-temporada-de-2027.html"
-      }
-     ]
-    },
-    {
      "kicker": "Copa do Brasil",
-     "quando": "Hoje",
+     "quando": "Ontem",
      "titulo": "Palmeiras e Grêmio decidem a Copa do Brasil no domingo, no Mané Garrincha",
      "resumo": "A final em jogo único será em Brasília, três dias depois de o Grêmio jogar a última rodada do Brasileirão ameaçado de rebaixamento. A CBF ainda não divulgou o horário da partida.",
      "fontes": [
@@ -726,6 +793,22 @@
        "u": "https://www.terra.com.br/esportes/futebol/copa-do-brasil/cbf-confirma-data-da-final-da-copa-do-brasil-entre-palmeiras-e-gremio-saiba-dia-e-horario,87111a115055ce8067c026873397d4c7dg54ocn6.html"
       }
      ]
+    },
+    {
+     "kicker": "Fórmula 1",
+     "quando": "Ontem",
+     "titulo": "Bortoleto chega a Abu Dhabi um ponto à frente de Hülkenberg na disputa interna da Audi",
+     "resumo": "O brasileiro tem 15 pontos e é 14º no campeonato; a Audi está dois pontos atrás da Haas na luta pelo 7º lugar entre as equipes. A corrida de domingo, às 10h de Brasília, é na pista onde ele foi campeão da F2.",
+     "fontes": [
+      {
+       "n": "F1Mania",
+       "u": "https://www.f1mania.net/f1/f1-bortoleto-chega-a-abu-dhabi-em-vantagem-sobre-hulkenberg-e-busca-fechar-ano-em-alta/"
+      },
+      {
+       "n": "Lance!",
+       "u": "https://www.lance.com.br/formula-1/camara-ve-gp-de-abu-dhabi-como-preparacao-para-temporada-de-2027.html"
+      }
+     ]
     }
    ]
   },
@@ -733,11 +816,35 @@
    "id": "saude",
    "nome": "Saúde",
    "cor": "--sau",
-   "nota": "Aids, canetas sintéticas e covid",
+   "nota": "Covid em alta em nove estados, aids e alerta de fumaça",
    "itens": [
     {
+     "kicker": "Covid",
+     "quando": "Ontem",
+     "titulo": "Casos graves de covid sobem em nove unidades da federação, e variante PJ.2.1 domina amostras no Rio",
+     "resumo": "O Brasil soma 159 mil notificações de covid em 2026, bem abaixo de 2025, mas o boletim InfoGripe da Fiocruz registrou alta de casos graves em estados do Sul, Sudeste, na Bahia e no DF, ainda em patamar baixo. No Rio, a linhagem PJ.2.1, monitorada pela OMS, apareceu em 58% dos genomas analisados; não há indício de que cause quadros mais graves.",
+     "foto": {
+      "src": "fotos/vacina.jpg",
+      "credito": "Tomaz Silva/Agência Brasil (arquivo)"
+     },
+     "fontes": [
+      {
+       "n": "Correio da Manhã",
+       "u": "https://www.correiodamanha.com.br/nacional/brasil/2026/12/339591-brasil-chega-a-159-mil-casos-notificados-de-covid-em-2026-com-alta-recente.html"
+      },
+      {
+       "n": "Nexo",
+       "u": "https://www.nexojornal.com.br/grafico/2026/12/01/covid-em-alta-dados-brasil"
+      },
+      {
+       "n": "O Tempo",
+       "u": "https://www.otempo.com.br/saude-e-bem-estar/2026/11/30/variante-pj-2-1-da-covid-circula-no-brasil-sob-monitoramento-da-oms-veja-sintomas-e-onde-ha-casos"
+      }
+     ]
+    },
+    {
      "kicker": "HIV/aids",
-     "quando": "Hoje",
+     "quando": "Ontem",
      "titulo": "Brasil registra pela primeira vez queda simultânea de infecções por HIV, casos e mortes por aids",
      "resumo": "O boletim de 2026, lançado no Dia Mundial de Luta contra a Aids, mostra 39.051 novas infecções em 2025 e mortalidade de 3,4 por 100 mil habitantes, 35% menor que em 2015. A taxa de aids caiu em 16 estados e subiu em 11, com as maiores altas no Amapá, no Espírito Santo e no Pará.",
      "foto": {
@@ -764,8 +871,29 @@
      ]
     },
     {
-     "kicker": "Medicamentos",
+     "kicker": "Saúde indígena",
      "quando": "Ontem",
+     "titulo": "Fiocruz e Sesai lançam sistema que avisa aldeias com cinco dias de antecedência sobre fumaça e poluição",
+     "resumo": "O AlertAr Saúde Indígena cruza dados de satélite e de estações em solo com a previsão dos ventos para indicar para onde as partículas vão se deslocar. A ideia é dar tempo às equipes de saúde para reorganizar atendimento e logística em terras indígenas remotas.",
+     "foto": {
+      "src": "https://imagens.ebc.com.br/ejnhbsQ7YO9XMfJguMq9R_rpEAk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/_ja_2839.jpg?itok=mtUDAX07",
+      "credito": "Joédson Alves/Agência Brasil (arquivo)"
+     },
+     "destaque": false,
+     "fontes": [
+      {
+       "n": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/alerta-de-poluicao-do-ar-comeca-ser-usado-em-aldeias-indigenas"
+      },
+      {
+       "n": "Agenda do Poder",
+       "u": "https://agendadopoder.com.br/fumaca-em-santarem-eleva-atendimentos-e-leva-cinco-ministros-ao-oeste-do-para/"
+      }
+     ]
+    },
+    {
+     "kicker": "Medicamentos",
+     "quando": "30/11",
      "titulo": "Anvisa aprova a primeira caneta de semaglutida sintética para perda de peso",
      "resumo": "A agência também liberou outra versão sintética para tratamento do diabetes tipo 2. Os novos produtos usam a mesma substância do Ozempic e do Wegovy, mas fabricada por síntese química; a fabricante diz que o preço deve ser menor.",
      "fontes": [
@@ -782,30 +910,6 @@
        "u": "https://www.otempo.com.br/saude-e-bem-estar/2026/11/30/anvisa-aprova-primeira-caneta-de-semaglutida-sintetica-para-emagrecer-e-outra-para-diabetes"
       }
      ]
-    },
-    {
-     "kicker": "Covid",
-     "quando": "Ontem",
-     "titulo": "Variante PJ.2.1 já foi detectada em nove unidades da federação; OMS vê risco adicional baixo",
-     "resumo": "A cepa, classificada pela OMS como variante sob monitoramento, predomina nas amostras sequenciadas no Rio e atinge sobretudo pessoas com 70 anos ou mais. A Opas diz não haver evidência de que ela seja mais transmissível ou cause casos mais graves.",
-     "foto": {
-      "src": "fotos/vacina.jpg",
-      "credito": "Tomaz Silva/Agência Brasil (arquivo)"
-     },
-     "fontes": [
-      {
-       "n": "O Tempo",
-       "u": "https://www.otempo.com.br/saude-e-bem-estar/2026/11/30/variante-pj-2-1-da-covid-circula-no-brasil-sob-monitoramento-da-oms-veja-sintomas-e-onde-ha-casos"
-      },
-      {
-       "n": "Exame",
-       "u": "https://exame.com/brasil/covid-19-o-que-se-sabe-sobre-a-pj-2-1-variante-que-domina-casos-no-rio-e-avanca-no-brasil/"
-      },
-      {
-       "n": "Agência Brasil",
-       "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/rio-de-janeiro-registra-mais-de-20-mil-casos-de-covid-19-em-2026"
-      }
-     ]
     }
    ]
   },
@@ -813,11 +917,31 @@
    "id": "educacao",
    "nome": "Educação",
    "cor": "--edu",
-   "nota": "Pé-de-Meia, alfabetização e Enem",
+   "nota": "Fumaça suspende aulas na Ufopa, Pé-de-Meia e Enem",
    "itens": [
     {
+     "kicker": "Ensino superior",
+     "quando": "Ontem",
+     "titulo": "Fumaça leva a Ufopa a suspender aulas presenciais em Santarém e em mais cinco campi no Pará",
+     "resumo": "A Universidade Federal do Oeste do Pará acionou protocolo de emergência por causa da má qualidade do ar provocada pelos incêndios na região. Santarém tem situação de emergência reconhecida pelo governo federal até maio de 2027.",
+     "fontes": [
+      {
+       "n": "Beloud",
+       "u": "https://www.beloud.com/news/150222023"
+      },
+      {
+       "n": "Gira Marília",
+       "u": "https://www.giromarilia.com.br/cidades/nacional/incendios-em-florestas-cobrem-cidades-do-para-com-fumaca/"
+      },
+      {
+       "n": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/focos-de-incendio-voltam-deixar-cidades-cobertas-de-fumaca-no-para"
+      }
+     ]
+    },
+    {
      "kicker": "Pé-de-Meia",
-     "quando": "Hoje",
+     "quando": "Ontem",
      "titulo": "MEC divulga calendário de dezembro do Pé-de-Meia, com pagamentos de 21 a 28",
      "resumo": "Os depósitos seguem o mês de nascimento: nascidos em janeiro e fevereiro recebem em 21 de dezembro, e os de novembro e dezembro, no dia 28. Têm direito estudantes do ensino médio público de 14 a 24 anos, de famílias no CadÚnico e com frequência mínima de 80%.",
      "foto": {
@@ -841,7 +965,7 @@
     },
     {
      "kicker": "Alfabetização",
-     "quando": "Hoje",
+     "quando": "Ontem",
      "titulo": "Mato Grosso do Sul premia 30 escolas após taxa de alfabetização subir de 47% para 66%",
      "resumo": "A premiação Escola Destaque reconhece unidades da rede estadual com os melhores resultados de alfabetização na idade certa. A cerimônia ocorre nesta terça.",
      "fontes": [
@@ -877,17 +1001,25 @@
    "id": "ciencia",
    "nome": "Ciência e tecnologia",
    "cor": "--cie",
-   "nota": "IA em São Paulo, Europa Clipper e Nvidia",
+   "nota": "Nvidia no Congresso dos EUA e Europa Clipper",
    "itens": [
     {
-     "kicker": "Inteligência artificial",
+     "kicker": "Tecnologia",
      "quando": "Hoje",
-     "titulo": "São Paulo sedia conferência de ministros da América Latina sobre transformação digital e IA",
-     "resumo": "Organizado pela Cepal e pelo Ministério da Ciência, Tecnologia e Inovação, o encontro vai até quarta e deve aprovar a nova Agenda Digital regional, a eLAC2028, e a Declaração de São Paulo. O Brasil assume a presidência do grupo até 2028; nesta quarta há uma sessão sobre IA e democracia.",
+     "titulo": "Deputados dos EUA acusam Jensen Huang de \"cegueira deliberada\" após interrogatório de quase 12 horas",
+     "resumo": "Em sessão fechada de duas comissões da Câmara, o presidente da Nvidia negou ter repassado informações sensíveis e disse não acreditar que Alice Huang, ex-executiva de um cliente em Singapura, tenha espionado para a China. Os republicanos Brian Mast e John Moolenaar criticaram as respostas em que ele disse não se lembrar; Pequim nega a suspeita de espionagem.",
      "fontes": [
       {
-       "n": "BS9",
-       "u": "https://www.bs9.com.br/brasil/2026/12/01/sao-paulo-recebe-conferencia-ministerial-internacional-sobre-transformacao-digital-e-inteligencia-artificial.html"
+       "n": "Diário de Notícias",
+       "u": "https://www.dn.pt/internacional/patro-da-nvidia-acusado-de-cegueira-deliberada-aps-audio-de-quase-12-horas-no-congresso"
+      },
+      {
+       "n": "Business Standard",
+       "u": "https://www.business-standard.com/world-news/five-takeaways-from-jensen-huang-s-11-hour-questioning-in-washington-126120200511_1.html"
+      },
+      {
+       "n": "Sábado",
+       "u": "https://www.sabado.pt/mundo/detalhe/congressistas-republicanos-acusam-ceo-da-nvidia-de-cegueira-voluntaria-em-relacao-a-china"
       }
      ]
     },
@@ -900,32 +1032,28 @@
       {
        "n": "NeoTeo",
        "u": "https://www.neoteo.com/pt/europa-clipper-tem-sobrevoo-da-terra-previsto-para-3-de-dezembro-de-2026"
-      }
-     ]
-    },
-    {
-     "kicker": "Nvidia",
-     "quando": "Hoje",
-     "titulo": "Jensen Huang nega à Câmara dos EUA ter passado informações sensíveis à China",
-     "resumo": "Em depoimento fechado, o presidente da Nvidia disse não ver Alice Huang, ligada a uma empresa suspeita de desviar chips para a China, como espiã, e admitiu erros na vida pessoal. Ele fala em sessão pública no Senado na quinta; a empresa perdeu mais de US$ 1 trilhão em valor de mercado em um mês.",
-     "fontes": [
-      {
-       "n": "Times Brasil",
-       "u": "https://timesbrasil.com.br/mundo/huang-diz-que-nao-comprometeu-seguranca-nacional-dos-eua/"
       },
       {
-       "n": "Euronews",
-       "u": "https://pt.euronews.com/2026/12/01/estados-unidos-jensen-huang-da-nvidia-questionado-no-congresso-por-riscos-de-seguranca-nac"
-      },
-      {
-       "n": "Metrópoles",
-       "u": "https://www.metropoles.com/mundo/ceo-jensen-huang-chega-ao-congresso-dos-eua-para-depor-sobre-caso-nvidia"
+       "n": "EarthSky",
+       "u": "https://earthsky.org/space/europa-clipper-jupiters-icy-ocean-moon/"
       }
      ]
     },
     {
      "kicker": "Inteligência artificial",
-     "quando": "Hoje",
+     "quando": "Ontem",
+     "titulo": "São Paulo sedia conferência de ministros da América Latina sobre transformação digital e IA",
+     "resumo": "Organizado pela Cepal e pelo Ministério da Ciência, Tecnologia e Inovação, o encontro vai até quarta e deve aprovar a nova Agenda Digital regional, a eLAC2028, e a Declaração de São Paulo. O Brasil assume a presidência do grupo até 2028; nesta quarta há uma sessão sobre IA e democracia.",
+     "fontes": [
+      {
+       "n": "BS9",
+       "u": "https://www.bs9.com.br/brasil/2026/12/01/sao-paulo-recebe-conferencia-ministerial-internacional-sobre-transformacao-digital-e-inteligencia-artificial.html"
+      }
+     ]
+    },
+    {
+     "kicker": "Inteligência artificial",
+     "quando": "Ontem",
      "titulo": "União Europeia passa a proibir imagens sexuais geradas por IA sem consentimento",
      "resumo": "A regra entra em vigor nesta terça, após relatórios apontarem milhões de imagens sexualizadas produzidas por ferramentas de IA em redes sociais, inclusive de crianças. No Reino Unido e no Canadá, autoridades relataram ciberataques a serviços públicos feitos com ajuda de IA.",
      "fontes": [
@@ -949,11 +1077,11 @@
    "id": "cultura",
    "nome": "Cultura e entretenimento",
    "cor": "--cul",
-   "nota": "Michael Caine, bilheteria recorde e TV",
+   "nota": "Michael Caine, Ivete e estreias de dezembro",
    "itens": [
     {
      "kicker": "Cinema",
-     "quando": "Hoje",
+     "quando": "Ontem",
      "titulo": "Morre Michael Caine, ator britânico vencedor de dois Oscars, aos 93 anos",
      "resumo": "Segundo a família, ele morreu em casa, em Londres, ao lado dos parentes. Em mais de seis décadas fez cerca de 160 filmes, de Alfie e O Homem que Queria Ser Rei ao mordomo Alfred da trilogia Batman, e ganhou o Oscar de ator coadjuvante por Hannah e Suas Irmãs e Regras da Vida; a morte ocorreu dois dias depois da de Pádua Moreira, que o dublou no Brasil desde 1972.",
      "fontes": [
@@ -976,62 +1104,50 @@
      ]
     },
     {
-     "kicker": "Cinema",
+     "kicker": "Famosos",
+     "quando": "Ontem",
+     "titulo": "Título de Marcelo Sangalo, filho de Ivete, no jiu-jítsu baiano vira polêmica após desclassificação de rival",
+     "resumo": "O jovem de 17 anos perdeu a luta na categoria faixa-branca do Campeonato Baiano, em Lauro de Freitas, mas ficou com o ouro porque a federação desclassificou o adversário por já ter competido em faixas mais altas. A mãe do atleta desclassificado contestou a decisão nas redes; a federação manteve o resultado.",
+     "fontes": [
+      {
+       "n": "Metrópoles",
+       "u": "https://www.metropoles.com/celebridades/entenda-a-treta-envolvendo-marcelo-sangalo-filho-de-ivete"
+      },
+      {
+       "n": "Terra",
+       "u": "https://www.terra.com.br/diversao/gente/filho-de-ivete-sangalo-perde-luta-mas-leva-o-ouro-apos-atitude-de-rival-entenda-a-polemica,53fb490766ee9625530c6ddadf42df3fspqer704.html"
+      },
+      {
+       "n": "Aratu On",
+       "u": "https://aratuon.com.br/entretenimento/estreia-de-marcelo-sangalo-no-jiu-jitsu-vira-polemica-apos-desclassificacao-de-rival/"
+      }
+     ]
+    },
+    {
+     "kicker": "Streaming",
      "quando": "Hoje",
+     "titulo": "Série documental de Walter Salles sobre Sócrates estreia na sexta no Globoplay",
+     "resumo": "\"Sócrates Brasileiro\" tem cinco episódios e abre a programação de dezembro da plataforma, que inclui ainda a comédia \"Bolão da Firma\" e as temporadas completas de \"Lost\". Na TV aberta, o mês terá os especiais de Roberto Carlos e de Fábio Jr. com Roupa Nova.",
+     "fontes": [
+      {
+       "n": "O Universo da TV",
+       "u": "https://www.ouniversodatv.com/2026/12/globoplay-prepara-dezembro-com-novas.html"
+      },
+      {
+       "n": "O Tempo",
+       "u": "https://www.otempo.com.br/entretenimento/filmes-e-series/2026/11/30/dezembro-tem-novidades-nos-streamings-veja-o-que-chega-a-netflix-prime-video-disney-e-mais"
+      }
+     ]
+    },
+    {
+     "kicker": "Cinema",
+     "quando": "Ontem",
      "titulo": "Cinemas brasileiros somam 122 milhões de ingressos até novembro, melhor marca desde a pandemia",
      "resumo": "Dados da Ancine mostram alta de 18% no público e renda de R$ 2,61 bilhões no ano. Os filmes nacionais ficaram com cerca de 9% dos ingressos, e a comédia Minha Melhor Amiga passou de 3 milhões de espectadores.",
      "fontes": [
       {
        "n": "Agora RN",
        "u": "https://agorarn.com.br/cultura/cinemas-brasileiros-122-milhoes-filmes-nacionais"
-      }
-     ]
-    },
-    {
-     "kicker": "Música",
-     "quando": "30/11",
-     "titulo": "Mike Love, cofundador dos Beach Boys, morreu de parada cardíaca, segundo a revista People",
-     "resumo": "O cantor, de 85 anos, foi atendido por paramédicos em casa, em Malibu, no sábado. Fundou a banda em 1961 com os primos Wilson e Al Jardine e vendeu mais de 100 milhões de discos com o grupo; em outubro, fez o último show sentado.",
-     "fontes": [
-      {
-       "n": "Rolling Stone Brasil",
-       "u": "https://rollingstone.com.br/musica/causa-da-morte-de-mike-love-do-beach-boys-e-revelada/"
-      },
-      {
-       "n": "Terra",
-       "u": "https://www.terra.com.br/diversao/musica/mike-love-cofundador-dos-beach-boys-morre-aos-85-anos,93d1f9322510cc099bef6c6c64faaed8p1jgq7py.html"
-      },
-      {
-       "n": "Metrópoles",
-       "u": "https://www.metropoles.com/celebridades/morre-mike-love-vocalista-e-fundador-dos-beach-boys-aos-85-anos"
-      }
-     ]
-    },
-    {
-     "kicker": "TV",
-     "quando": "Ontem",
-     "titulo": "Globo abre seleção em que o público vai escolher um participante do BBB 27",
-     "resumo": "A emissora anunciou uma etapa extra de inscrições, com espectadores sorteados e votação popular para definir quem entra na casa.",
-     "fontes": [
-      {
-       "n": "Terra",
-       "u": "https://www.terra.com.br/diversao/tv/reality-shows/globo-vai-sortear-dois-espectadores-para-participar-do-bbb-27,421d3f78f1f0dde4832713a0763bb8fcd0byz17w.html"
-      },
-      {
-       "n": "Pipoca Moderna",
-       "u": "https://pipocamoderna.com.br/2026/11/bbb-27-inscricao-extra/"
-      }
-     ]
-    },
-    {
-     "kicker": "Famosos",
-     "quando": "Ontem",
-     "titulo": "Anitta nega gravidez e diz que estava com intoxicação alimentar em desfile da Grande Rio",
-     "resumo": "Em vídeo nas redes sociais, a cantora disse que foi ao hospital antes do minidesfile de domingo e se apresentou mesmo com febre e inchaço. Ela também pediu atenção aos incêndios no Amazonas.",
-     "fontes": [
-      {
-       "n": "Área VIP",
-       "u": "https://www.areavip.com.br/famosos/anitta-se-pronuncia-sobre-rumores-de-possivel-gravidez/"
       }
      ]
     }
