@@ -1,33 +1,33 @@
 {
  "data": "Quinta-feira, 3 de dezembro de 2026",
- "edicao": "Edição do meio-dia",
- "atualizado": "03/12/2026 · 12h40 (Brasília)",
- "proxima": "Próxima atualização: 19h",
- "mercado_hora": "Cotações de 10h30",
- "fontes": 62,
+ "edicao": "Edição da noite",
+ "atualizado": "03/12/2026 · 19h04 (Brasília)",
+ "proxima": "Próxima atualização: amanhã, 7h",
+ "mercado_hora": "Cotações de 17h00",
+ "fontes": 74,
  "mercado": [
   {
-   "nome": "Ibovespa · 10h30",
-   "valor": "171.875 pts",
-   "var": "-0,43%",
+   "nome": "Ibovespa · fech. 17h",
+   "valor": "170.703 pts",
+   "var": "-1,11%",
    "dir": "down"
   },
   {
-   "nome": "Dólar · 9h48",
-   "valor": "R$ 5,62",
-   "var": "+0,62%",
+   "nome": "Dólar · fech. 17h",
+   "valor": "R$ 5,68",
+   "var": "+1,71%",
    "dir": "up"
   },
   {
-   "nome": "Bitcoin · 9h15",
-   "valor": "US$ 51.366",
-   "var": "-14% em 24h",
+   "nome": "Bitcoin · 18h",
+   "valor": "US$ 54.300",
+   "var": "-8,5% em 24h",
    "dir": "down"
   },
   {
-   "nome": "DI jan/2031 · 9h16",
-   "valor": "13,95%",
-   "var": "+0,09 p.p.",
+   "nome": "Juros futuros longos · fech.",
+   "valor": "+0,20 p.p.",
+   "var": "alta na sessão",
    "dir": "up"
   },
   {
@@ -39,19 +39,19 @@
  ],
  "agenda": [
   {
-   "hora": "Qui 03/12 · tarde",
-   "txt": "Senado retoma a votação do projeto que reduz a quarentena de políticos em agências reguladoras; Lula discute a PEC fiscal com Motta e Alcolumbre",
-   "cat": "politica"
-  },
-  {
-   "hora": "Qui 03/12 · 12h",
-   "txt": "Brasil enfrenta Marrocos pelas oitavas da Copa do Mundo Sub-17, em Doha; CCXP26 abre em São Paulo",
-   "cat": "esporte"
+   "hora": "Qui 03/12 · 22h",
+   "txt": "Edmundo González deve desembarcar em Caracas, após 27 meses de exílio na Espanha",
+   "cat": "mundo"
   },
   {
    "hora": "Sex 04/12",
-   "txt": "Cúpula de presidentes do Mercosul em Montevidéu, com Lula; Argentina assume a presidência do bloco",
+   "txt": "Cúpula de presidentes do Mercosul em Montevidéu, com Lula e Milei; Argentina assume a presidência do bloco",
    "cat": "mundo"
+  },
+  {
+   "hora": "Sex 04 a Seg 07/12",
+   "txt": "Governo deve apresentar o novo pacote fiscal, com PEC e projeto de lei",
+   "cat": "economia"
   },
   {
    "hora": "Sex 04 a Ter 15/12",
@@ -64,8 +64,8 @@
    "cat": "esporte"
   },
   {
-   "hora": "Ter 08 e Qua 09/12",
-   "txt": "Copom e Fed fazem as últimas reuniões do ano; Selic está em 13,75%",
+   "hora": "Ter 08 a Qua 16/12",
+   "txt": "Senado vota quarentena nas agências (8); Copom e Fed decidem juros (9); jornada máxima cai para 42 horas semanais (16)",
    "cat": "economia"
   }
  ],
@@ -162,44 +162,49 @@
   }
  ],
  "manchete": {
-  "kicker": "Segurança pública",
-  "titulo": "Congresso promulga a PEC da Segurança Pública; Lula assina a criação do ministério que Alckmin vai comandar",
-  "resumo": "Em sessão solene conduzida por Davi Alcolumbre, com Lula, Alckmin, Hugo Motta e Edson Fachin, o Congresso transformou a proposta na Emenda Constitucional 142. O texto põe o Sistema Único de Segurança Pública na Constituição e endurece as regras para integrantes de facções e milícias.",
+  "kicker": "Contas públicas",
+  "titulo": "Governo diz que pacote fiscal não vai cortar saúde, educação nem BPC; dólar sobe 1,7% e fecha a R$ 5,68",
+  "resumo": "Depois de reunião com Davi Alcolumbre e Hugo Motta no Alvorada, Lula acertou apresentar entre sexta e segunda uma PEC e ao menos um projeto de lei de controle de gastos. Em nota, o Planalto negou mudanças nos pisos de saúde e educação e nos critérios do BPC e da Previdência, num dia em que o Ibovespa caiu 1,1%, aos 170.703 pontos.",
   "foto": {
-   "src": "https://imagens.ebc.com.br/WQtfVTLgIOhpEENeXA1cJ1GZNdk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/10/13/pzzb7392.jpg?itok=rYFU2mmI",
+   "src": "https://imagens.ebc.com.br/A-IpkskoGRR5tQIy0LWQSw3MfEA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/30/pzzb2022.jpg?itok=k5wZNz1-",
    "credito": "Fabio Rodrigues-Pozzebom/Agência Brasil (arquivo)"
   },
-  "entenda": "A PEC foi aprovada pelo Senado em dois turnos no início de novembro, sem votos contrários e sem mudanças em relação ao texto da Câmara; a redução da maioridade penal, debatida durante a tramitação, ficou de fora. Pela emenda, a Polícia Federal passa a ter garantida a investigação de facções e milícias que atuam em mais de um estado ou no exterior, a PRF pode patrulhar ferrovias e hidrovias federais e os municípios podem criar polícias próprias se comprovarem capacidade de mantê-las. A União terá de repassar a estados e ao Distrito Federal metade dos recursos do Fundo Nacional de Segurança Pública e do Fundo Penitenciário, sem contingenciamento, e 10% do superávit do Fundo Social irá para a segurança, de forma gradual entre 2027 e 2029. Rouco, Lula pediu que Alckmin falasse em nome do governo; o vice disse que a emenda é uma resposta à sociedade e defendeu seguir o dinheiro do crime. Alcolumbre lembrou que governo e oposição votaram juntos. Entidades de policiais militares e civis cobram clareza sobre a divisão de competências.",
+  "entenda": "O novo pacote completa a primeira etapa do ajuste, já aprovada pelo Congresso, com efeito estimado de cerca de R$ 60 bilhões em 2027. O texto foi preparado pela equipe do ministro Dario Durigan e pelo Planejamento; Luiz Carlos Trabuco, presidente do conselho do Bradesco, assume a Fazenda no ano que vem. Nesta quinta, o Estadão informou que Lula havia barrado a proposta de limitar o crescimento dos gastos com saúde e educação ao teto do arcabouço, e a notícia acelerou a venda de ativos; o Planalto respondeu que o presidente nunca defendeu essa limitação e que não houve recuo. Integrantes da equipe econômica que apoiavam a trava dizem que, sem enfrentar essas despesas, será difícil reduzir o prêmio de risco cobrado pelos investidores. Na votação da primeira etapa, a oposição, pelo senador Rogério Marinho (PL-RN), afirmou que o ajuste se apoia em mais receita e no adiamento de pagamentos, e não em corte de gastos. O pano de fundo é uma economia em desaceleração: o PIB recuou 0,4% no terceiro trimestre, e a Selic está em 13,75%.",
   "fatos": [
-   "Presos sem condenação definitiva terão os direitos políticos suspensos, e integrantes de facções e milícias ficarão em presídios de segurança máxima, com restrições à progressão de regime, segundo o Metrópoles",
-   "O governo deve formalizar o Ministério da Segurança Pública, desmembrado do Ministério da Justiça, para Alckmin assumir em 2027",
-   "Hugo Motta disse que o desafio agora é transformar a mudança na Constituição em segurança nas ruas, segundo o NSC Total"
+   "O pacote deve somar cerca de R$ 70 bilhões, com até R$ 50 bilhões em cortes e R$ 20 bilhões em receitas, segundo autoridade ouvida pela Bloomberg; entre as medidas estudadas estão corte de 30% nas emendas parlamentares e revisão dos precatórios",
+   "O Ibovespa teve a terceira queda seguida e chegou a ficar abaixo dos 170 mil pontos durante o pregão; os juros futuros longos subiram mais de 0,2 ponto",
+   "O dólar fechou a R$ 5,68, em alta pelo quarto dia seguido, também pressionado pela valorização da moeda americana no exterior"
   ],
   "fontes": [
    {
-    "n": "Metrópoles",
-    "u": "https://www.metropoles.com/brasil/congresso-promulga-pec-da-seguranca-publica",
-    "d": "o que a PEC muda"
+    "n": "CNN Brasil",
+    "u": "https://www.cnnbrasil.com.br/politica/nao-havera-cortes-diz-governo-sobre-educacao-saude-e-bpc/",
+    "d": "nota do Planalto"
    },
    {
-    "n": "NSC Total",
-    "u": "https://www.nsctotal.com.br/politica/congresso-promulga-pec-da-seguranca-publica-que-endurece-regras-contra-faccoes-e-lula-cria-ministerio-nao-vamos-recuar",
-    "d": "falas na sessão"
+    "n": "BP Money",
+    "u": "https://bpmoney.com.br/politica/lula-alcolumbre-motta-acordo-pacote-fiscal-sexta/",
+    "d": "acordo no Alvorada"
    },
    {
-    "n": "Diário do Grande ABC",
-    "u": "https://dgabc.com.br/Noticia/4372188/alcolumbre-promulga-pec-da-seguranca-ao-lado-de-lula-e-fachin",
-    "d": "recursos para estados"
+    "n": "InvestNews/Bloomberg",
+    "u": "https://investnews.com.br/economia/novo-pacote-fiscal-de-lula-de-r-70-bilhoes-sera-primeiro-teste-do-efeito-trabuco/",
+    "d": "valor do pacote"
    },
    {
-    "n": "TV Sim Brasil",
-    "u": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/03/congresso-promulga-pec-seguranca-sem-maioridade-penal",
-    "d": "maioridade fora do texto"
+    "n": "Forbes Brasil",
+    "u": "https://forbes.com.br/forbes-money/2026/12/ibovespa-registra-3a-queda-seguida-sem-anuncio-de-novas-medidas-fiscais/",
+    "d": "reação do mercado"
    },
    {
-    "n": "Agência Brasil",
-    "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/alckmin-vai-comandar-o-ministerio-da-seguranca-publica",
-    "d": "Alckmin no ministério"
+    "n": "Cruzeiro FM",
+    "u": "https://www.cruzeirofm.com.br/2026/12/03/economia/dolar-sobe-171-e-fecha-a-r-568-ibovespa-recua-111/",
+    "d": "fechamento do câmbio"
+   },
+   {
+    "n": "Gazeta do Povo",
+    "u": "https://www.gazetadopovo.com.br/republica/governo-lula-deu-nova-pedalada-fiscal-diz-rogerio-marinho-sobre-ajuste-aprovado-no-senado/",
+    "d": "crítica da oposição"
    }
   ]
  },
@@ -208,85 +213,65 @@
    "id": "politica",
    "nome": "Política",
    "cor": "--pol",
-   "nota": "PEC fiscal, quarentena nas agências e decisões no STF",
+   "nota": "Pacote fiscal, quarentena adiada e decisões no STF",
    "itens": [
-    {
-     "kicker": "Contas públicas",
-     "quando": "Hoje",
-     "titulo": "Lula reúne Motta, Alcolumbre e ministros no Alvorada para fechar o texto da PEC fiscal",
-     "resumo": "A proposta de emenda à Constituição deve trazer mecanismos de controle de emendas parlamentares, precatórios e gastos administrativos, e complementa a primeira etapa do ajuste, com impacto estimado de R$ 56 bilhões em 2027. Participam Dario Durigan, Bruno Moretti, o futuro ministro da Fazenda, Luiz Carlos Trabuco, e Camilo Santana; o governo quer aprovar o texto até o fim do ano.",
-     "lados": [
-      {
-       "quem": "Governo",
-       "txt": "Diz que a PEC é necessária para controlar despesas e emendas e abrir espaço para a queda dos juros."
-      },
-      {
-       "quem": "Oposição",
-       "txt": "Na votação da primeira etapa, Rogério Marinho (PL-RN) afirmou que o ajuste se apoia em mais receita e adiamento de pagamentos, não em corte de gastos."
-      }
-     ],
-     "foto": {
-      "src": "fotos/lula.jpg",
-      "credito": "Paulo Pinto/Agência Brasil (arquivo)"
-     },
-     "fontes": [
-      {
-       "n": "Metrópoles",
-       "u": "https://www.metropoles.com/brasil/lula-discute-pec-fiscal-motta-alcolumbre-ministros"
-      },
-      {
-       "n": "InfoMoney",
-       "u": "https://www.infomoney.com.br/politica/lula-deve-se-reunir-hoje-com-alcolumbre-e-motta-para-debater-novo-ajuste-fiscal/"
-      },
-      {
-       "n": "Gazeta do Povo",
-       "u": "https://www.gazetadopovo.com.br/republica/governo-lula-deu-nova-pedalada-fiscal-diz-rogerio-marinho-sobre-ajuste-aprovado-no-senado/"
-      }
-     ]
-    },
     {
      "kicker": "Senado",
      "quando": "Hoje",
-     "titulo": "Senado tenta votar hoje projeto que reduz de três anos para 90 dias a quarentena de políticos em agências reguladoras",
-     "resumo": "O texto da relatora Eliziane Gama (PT-MA) vale para ministros, secretários, dirigentes partidários e parlamentares, e a votação de quarta foi adiada pelo impasse sobre permitir parentes de parlamentares nos cargos. A versão da Câmara previa 30 dias e incluía estatais, que o Senado retirou.",
+     "titulo": "Alcolumbre cancela sessão e adia para terça a votação que muda a quarentena de políticos em agências reguladoras",
+     "resumo": "O adiamento dá tempo aos líderes para negociar uma quarentena de três meses, no lugar do fim da regra atual de 36 meses previsto no parecer de Eliziane Gama (PT-MA). O outro ponto de impasse é a permissão para parentes de parlamentares e dirigentes partidários ocuparem as diretorias.",
      "lados": [
       {
        "quem": "A favor",
-       "txt": "A relatora diz que a mudança traz renovação à composição de agências como Anvisa, Aneel, Anac, Anatel e ANP."
+       "txt": "A relatora diz que a mudança renova a composição de agências como Anvisa, Aneel, Anac e ANP e propôs a mesma quarentena de três meses para parentes."
       },
       {
        "quem": "Contra",
-       "txt": "Rogério Marinho (PL-RN) e entidades como Fiesp, Firjan e IBGC dizem que a quarentena evita interferência política e protege a autonomia técnica."
+       "txt": "Rogério Marinho (PL-RN) quer manter o veto a parentes; Oriovisto Guimarães (PSDB-PR) e entidades da indústria de infraestrutura dizem que a mudança pode afetar a confiança de investidores."
       }
      ],
      "fontes": [
       {
+       "n": "Tribuna do Sertão",
+       "u": "https://www.tribunadosertao.com.br/geral/2026/12/03/1036461-alcolumbre-cancela-sessao-e-adiamento-da-votacao-a-agencias-sera-na-terca-feira"
+      },
+      {
        "n": "SBT News",
-       "u": "https://sbtnews.sbt.com.br/noticia/politica/impasse-no-senado-adia-votacao-sobre-quarentena-nas-agencias"
+       "u": "https://sbtnews.sbt.com.br/noticia/politica/senado-cancela-sessao-e-adia-quarentena-das-agencias"
       },
       {
-       "n": "Senado Notícias",
-       "u": "https://www12.senado.leg.br/noticias/videos/2026/12/mudanca-na-quarentena-para-agencias-reguladoras-e-adiada-para-esta-quinta"
-      },
-      {
-       "n": "Correio Braziliense",
-       "u": "https://www.correiobraziliense.com.br/politica/2026/12/7548280-polemica-sobre-nomeacoes-em-agencias-reguladoras-adia-votacao-no-senado.html"
+       "n": "Revista Oeste",
+       "u": "https://revistaoeste.com/politica/senado-adia-novamente-votacao-de-projeto-que-facilita-indicacoes-politicas-em-agencias-reguladoras/"
       }
      ]
     },
     {
      "kicker": "STF",
      "quando": "Hoje",
-     "titulo": "Fachin arquiva inquérito contra Bolsonaro por declarações sobre vacinas e máscaras na pandemia",
-     "resumo": "O presidente do STF acolheu pedido da Procuradoria-Geral da República, que não viu provas suficientes de intenção de causar pânico ou de incentivo direto a crimes. A investigação começou em 2021 a pedido da CPI da Covid e pode ser reaberta se surgirem provas novas.",
-     "fontes": [
+     "titulo": "Moraes libera portos a contratar fora do Ogmo para se adaptarem ao fim da escala 6x1",
+     "resumo": "A liminar permite que terminais privados contratem trabalhadores sem registro nos órgãos gestores de mão de obra e que portos públicos façam o mesmo em caráter excepcional, depois de oferecer as vagas aos registrados. Na quarta, Flávio Dino deu cinco dias ao governo para explicar como vai aplicar a transição, que reduz a jornada máxima para 42 horas semanais em 16 de dezembro.",
+     "lados": [
       {
-       "n": "Gazeta do Povo",
-       "u": "https://www.gazetadopovo.com.br/republica/fachin-arquiva-inquerito-bolsonaro-declaracoes-pandemia/"
+       "quem": "Empresas do setor",
+       "txt": "Dizem que a escassez de mão de obra e a demora das seleções dos Ogmos impediriam ampliar as equipes a tempo, argumento acolhido por Moraes."
       },
       {
-       "n": "Rios de Notícias",
-       "u": "https://www.riosdenoticias.com.br/stf-arquiva-investigacao-contra-bolsonaro-por-declaracoes-na-pandemia/"
+       "quem": "Regra anterior",
+       "txt": "Entendimento do TST de 2021, agora suspenso, exigia contratar só trabalhadores registrados nos terminais privados; os registrados mantêm a prioridade."
+      }
+     ],
+     "fontes": [
+      {
+       "n": "O Tempo",
+       "u": "https://www.otempo.com.br/economia/2026/12/3/stf-libera-contratacao-fora-de-cadastro-para-portos-se-adaptarem-a-fim-da-6x1"
+      },
+      {
+       "n": "Jota",
+       "u": "https://www.jota.info/trabalho/moraes-flexibiliza-regra-de-contratacao-em-portos-para-adequa-la-a-escala-5x2"
+      },
+      {
+       "n": "A Crítica",
+       "u": "https://acritica.net/politica/fim-escala-6x1-dino-esclarecimentos/"
       }
      ]
     },
@@ -313,6 +298,22 @@
       {
        "n": "Revista Fórum",
        "u": "https://revistaforum.com.br/politica/bolsonaro-ficar-de-fora-dosimetria-stf"
+      }
+     ]
+    },
+    {
+     "kicker": "STF",
+     "quando": "Hoje",
+     "titulo": "Fachin arquiva inquérito contra Bolsonaro por declarações sobre vacinas e máscaras na pandemia",
+     "resumo": "O presidente do STF acolheu pedido da Procuradoria-Geral da República, que não viu provas suficientes de intenção de causar pânico ou de incentivo direto a crimes. A investigação começou em 2021 a pedido da CPI da Covid e pode ser reaberta se surgirem provas novas.",
+     "fontes": [
+      {
+       "n": "Gazeta do Povo",
+       "u": "https://www.gazetadopovo.com.br/republica/fachin-arquiva-inquerito-bolsonaro-declaracoes-pandemia/"
+      },
+      {
+       "n": "Rios de Notícias",
+       "u": "https://www.riosdenoticias.com.br/stf-arquiva-investigacao-contra-bolsonaro-por-declaracoes-na-pandemia/"
       }
      ]
     },
@@ -346,33 +347,69 @@
    "id": "economia",
    "nome": "Economia",
    "cor": "--eco",
-   "nota": "Bolsa em queda, indústria fraca e tombo do bitcoin",
+   "nota": "Bolsa e dólar sob pressão fiscal, bitcoin e Bolsa Família",
    "itens": [
     {
      "kicker": "Mercado",
      "quando": "Hoje",
-     "titulo": "Ibovespa cai e dólar passa de R$ 5,60 com indústria fraca, espera pela PEC fiscal e exterior negativo",
-     "resumo": "Por volta das 10h30, a bolsa marcava 171.875 pontos, em queda de cerca de 0,4%, depois de perder 1,15% na quarta; às 9h48 o dólar chegava a R$ 5,62. Os juros futuros longos subiram perto de 0,1 ponto, e os índices futuros de Nova York recuavam mais de 0,5% com a audiência do presidente da Nvidia e a queda das criptomoedas.",
+     "titulo": "Ibovespa cai 1,1% pelo terceiro pregão seguido e dólar fecha a R$ 5,68, maior valor em uma semana",
+     "resumo": "A bolsa terminou aos 170.703 pontos, depois de tocar 169.997 na mínima do dia, e os juros futuros longos subiram mais de 0,2 ponto. Analistas atribuem a queda à falta de detalhes do pacote fiscal e à troca no comando da Fazenda; Vale e Suzano subiram. Em Nova York, o Dow Jones caiu 0,2%, e a Nasdaq subiu 0,3%.",
      "foto": {
       "src": "fotos/real.jpg",
       "credito": "José Cruz/Agência Brasil (arquivo)"
      },
      "fontes": [
       {
-       "n": "InfoMoney",
-       "u": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-03122026/"
+       "n": "Forbes Brasil",
+       "u": "https://forbes.com.br/forbes-money/2026/12/ibovespa-registra-3a-queda-seguida-sem-anuncio-de-novas-medidas-fiscais/"
       },
       {
-       "n": "Metrópoles",
-       "u": "https://www.metropoles.com/brasil/ibovespa-abre-em-baixa-apos-pib-cair-e-com-pec-do-ajuste-fiscal-no-radar"
+       "n": "Cruzeiro FM",
+       "u": "https://www.cruzeirofm.com.br/2026/12/03/economia/dolar-sobe-171-e-fecha-a-r-568-ibovespa-recua-111/"
       },
       {
-       "n": "Portal do Agronegócio",
-       "u": "https://www.portaldoagronegocio.com.br/economia/mercado-financeiro/noticias/ibovespa-recua-na-abertura-dolar-sobe-a-r-5-62-e-bitcoin-cai-mais-de-14"
+       "n": "ADVFN",
+       "u": "https://br.advfn.com/jornal/2026/12/mercados-brasil-fechamento-b3-ibovespa-hoje-qui"
       },
       {
-       "n": "BP Money",
-       "u": "https://bpmoney.com.br/mercado/dolar-passa-de-5-60-ibovespa-cai-industria-pacote-fiscal/"
+       "n": "The Motley Fool",
+       "u": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/"
+      }
+     ]
+    },
+    {
+     "kicker": "Benefícios",
+     "quando": "Hoje",
+     "titulo": "Bolsa Família de dezembro será pago a todos os beneficiários no dia 10",
+     "resumo": "O governo unificou as três datas previstas (10, 11 e 14) e antecipou o pagamento de cerca de 15 milhões de famílias, sem mudar os valores. Segundo a Secom, o objetivo é reduzir os efeitos do El Niño sobre os mais vulneráveis e evitar que o dinheiro caísse num sábado, com agências fechadas.",
+     "fontes": [
+      {
+       "n": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bolsa-familia-governo-antecipa-e-unifica-parcelas-para-10-de-dezembro"
+      },
+      {
+       "n": "BM&C News",
+       "u": "https://bmcnews.com.br/economia/bolsa-familia-governo-antecipa-e-unifica-parcelas-para-10-de-dezembro/"
+      }
+     ]
+    },
+    {
+     "kicker": "Criptomoedas",
+     "quando": "Hoje",
+     "titulo": "Bitcoin fecha o dia perto de US$ 54 mil, em queda de 8,5%, após alerta sobre risco à criptografia",
+     "resumo": "A moeda chegou a cair 14% e a ser negociada perto de US$ 51 mil pela manhã, o menor preço em dois anos, depois que a NSA e grandes empresas de tecnologia pediram migração urgente para a criptografia pós-quântica. Ações de segurança digital dispararam: a Palo Alto Networks subiu cerca de 14% em Nova York.",
+     "fontes": [
+      {
+       "n": "CoinDesk",
+       "u": "https://coindesk.com/pt-br/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk"
+      },
+      {
+       "n": "Cointelegraph",
+       "u": "https://cointelegraph.com.br/markets/bitcoin-price-drops-56-us-fuels-crypto-quantum-security-nerves"
+      },
+      {
+       "n": "The Motley Fool",
+       "u": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/"
       }
      ]
     },
@@ -397,64 +434,18 @@
      ]
     },
     {
-     "kicker": "Criptomoedas",
-     "quando": "Hoje",
-     "titulo": "Bitcoin despenca até 14% e vai ao menor preço em dois anos após alerta sobre risco à criptografia",
-     "resumo": "A moeda era negociada perto de US$ 51 mil pela manhã, depois que a NSA e grandes empresas de tecnologia dos EUA pediram migração urgente para a criptografia pós-quântica. O alerta, feito na noite de quarta, também pesou sobre as bolsas.",
-     "fontes": [
-      {
-       "n": "Investing.com/Reuters",
-       "u": "https://br.investing.com/news/cryptocurrency-news/big-techs-fazem-alerta-sobre-criptografia-e-preco-do-bitcoin-despenca-2144341"
-      },
-      {
-       "n": "Portal do Agronegócio",
-       "u": "https://www.portaldoagronegocio.com.br/economia/mercado-financeiro/noticias/ibovespa-recua-na-abertura-dolar-sobe-a-r-5-62-e-bitcoin-cai-mais-de-14"
-      },
-      {
-       "n": "BP Money",
-       "u": "https://bpmoney.com.br/mercado/dolar-passa-de-5-60-ibovespa-cai-industria-pacote-fiscal/"
-      }
-     ]
-    },
-    {
-     "kicker": "Trabalho",
+     "kicker": "IBGE",
      "quando": "Ontem",
-     "titulo": "Senado aprova Estatuto do Aprendiz com mudança no cálculo da cota de vagas; texto volta à Câmara",
-     "resumo": "A cota de 5% a 15% foi mantida, mas uma emenda aprovada por 35 a 33 retira do cálculo funções perigosas, insalubres e ligadas a safras, o que pode reduzir o número mínimo de aprendizes. As regras atuais seguem valendo até o fim da tramitação.",
-     "lados": [
-      {
-       "quem": "Autora da emenda",
-       "txt": "Tereza Cristina (PP-MS) defende excluir do cálculo funções incompatíveis com adolescentes."
-      },
-      {
-       "quem": "Relator",
-       "txt": "Veneziano Vital do Rêgo (MDB-PB) estima que a mudança pode custar cerca de 377 mil vagas."
-      }
-     ],
+     "titulo": "PIB recua 0,4% no terceiro trimestre, primeira queda desde 2021",
+     "resumo": "Serviços e consumo das famílias caíram, e o investimento recuou 0,7%; agropecuária e indústria cresceram. Na comparação com o mesmo período de 2025, a alta foi de 1,1%. Economistas passaram a ver risco de recessão técnica se o quarto trimestre não reagir e cortaram as projeções para 2027.",
      "fontes": [
       {
-       "n": "IstoÉ",
-       "u": "https://istoe.com.br/senado-aprova-estatuto-aprendiz-mudancas-cotas"
+       "n": "IBGE",
+       "u": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48824-pib-recua-0-4-no-terceiro-trimestre-puxado-pela-queda-nos-servicos"
       },
       {
-       "n": "TV Senado",
-       "u": "https://www12.senado.leg.br/tv/programas/noticias-1/2026/12/estatuto-do-aprendiz-e-aprovado-com-modificacoes-e-volta-para-analise-da-camara"
-      }
-     ]
-    },
-    {
-     "kicker": "Previdência",
-     "quando": "Ontem",
-     "titulo": "Ministro diz que governo alertou fundos de previdência de estados e municípios sobre riscos do Banco Master",
-     "resumo": "Em entrevista ao programa Bom Dia, Ministro, da EBC, Wolney Queiroz afirmou que a maior parte dos regimes próprios de previdência seguiu a orientação e que os que aplicaram no banco mesmo assim tiveram problemas. Esses regimes, que pagam servidores estaduais e municipais, são separados do INSS, mas seguem diretrizes do ministério.",
-     "foto": {
-      "src": "https://imagens.ebc.com.br/ZOVMfkBzgjd6RdPaJyzhnv21wWI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/02/pzzb2415.jpg?itok=9g7dy9lA",
-      "credito": "Fabio Rodrigues-Pozzebom/Agência Brasil"
-     },
-     "fontes": [
-      {
-       "n": "Agência Brasil",
-       "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/wolney-queiroz-diz-que-governo-alertou-fundos-sobre-banco-master"
+       "n": "InfoMoney",
+       "u": "https://www.infomoney.com.br/economia/pib-terceiro-trimestre-2026-ibge-021226/"
       }
      ]
     }
@@ -464,7 +455,7 @@
    "id": "brasil",
    "nome": "Brasil",
    "cor": "--bra",
-   "nota": "Temporais em SP, morte em ação da PM e crime organizado",
+   "nota": "Temporais em SP, lavagem do tráfico e violência policial",
    "itens": [
     {
      "kicker": "Tempo",
@@ -487,6 +478,22 @@
       {
        "n": "NC News",
        "u": "https://ncnews.com.br/2026/12/03/litoral-paulista-e-grande-sao-paulo-entram-em-alerta-laranja-para-temporais-nesta-quinta-feira/"
+      }
+     ]
+    },
+    {
+     "kicker": "Polícia Federal",
+     "quando": "Hoje",
+     "titulo": "PF faz operação contra grupo suspeito de lavar dinheiro do tráfico internacional e vender créditos tributários falsos",
+     "resumo": "A Operação Gazua cumpriu um mandado de prisão e 12 de busca em Campinas, Sumaré, Guarujá, Praia Grande, Angra dos Reis e Brasília, e a Justiça bloqueou até R$ 11,3 milhões. A investigação é desdobramento de apurações sobre um esquema de lavagem ligado ao PCC que, segundo a PF, movimentou cerca de R$ 7,5 bilhões.",
+     "fontes": [
+      {
+       "n": "Diário do Grande ABC",
+       "u": "https://www.dgabc.com.br/Noticia/4372181/acao-da-pf-mira-suspeitos-de-lavar-dinheiro-do-trafico-internacional-e-fraudar-fisco"
+      },
+      {
+       "n": "Porto Ferreira Hoje",
+       "u": "https://www.portoferreirahoje.com.br/noticia/2026/12/03/operacao-da-pf-de-campinas-investiga-esquema-de-lavagem-de-dinheiro-do-crime-organizado-e-fraude-fiscal-em-5-cidades/"
       }
      ]
     },
@@ -565,22 +572,6 @@
        "u": "https://istoe.com.br/padre-julio-lancellotti-spray-pimenta-gcm-mooca"
       }
      ]
-    },
-    {
-     "kicker": "Crime organizado",
-     "quando": "Ontem",
-     "titulo": "Operação do MP de São Paulo mira infiltração do PCC em contratos das prefeituras de Barueri e Osasco",
-     "resumo": "O Gaeco cumpre mandados em dez cidades, incluindo Curitiba e Vila Velha, contra um esquema que, segundo a investigação, usou dinheiro do tráfico e de jogos ilegais para obter contratos que somam R$ 316 milhões. A Justiça decretou três prisões preventivas, afastou seis servidores e proibiu 13 empresas de participar de licitações por 180 dias.",
-     "fontes": [
-      {
-       "n": "Agência Brasil",
-       "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/sp-operacao-pastelaria-combate-infiltracao-do-pcc-em-barueri-e-osasco"
-      },
-      {
-       "n": "Clic Portela",
-       "u": "https://www.clicportela.com.br/noticia/183983/sp-operacao-pastelaria-combate-infiltracao-do-pcc-em-barueri-e-osasco"
-      }
-     ]
     }
    ]
   },
@@ -593,48 +584,80 @@
     {
      "kicker": "Venezuela",
      "quando": "Hoje",
-     "titulo": "Edmundo González deve chegar hoje a Caracas após mais de dois anos de exílio na Espanha",
-     "resumo": "O ex-candidato de oposição deixou o país em 2024, depois de uma ordem de prisão, e anunciou que vai a uma peregrinação em Guanare no sábado, ao lado de María Corina Machado. O ministro do Interior, Diosdado Cabello, respondeu na TV estatal com um 'que venha'; o país é governado por Delcy Rodríguez desde a captura de Nicolás Maduro por forças dos EUA, em janeiro.",
+     "titulo": "Edmundo González embarca em Madri e deve chegar a Caracas à noite, após 27 meses de exílio",
+     "resumo": "O ex-candidato de oposição deixou a Venezuela em 2024, depois de uma ordem de prisão, e deve desembarcar por volta das 22h de Brasília; no sábado, vai à peregrinação da Virgem de Coromoto com María Corina Machado. O país é governado de forma interina por Delcy Rodríguez desde a captura de Nicolás Maduro pelos EUA, em janeiro.",
+     "lados": [
+      {
+       "quem": "Oposição",
+       "txt": "González disse ao embarcar que finalmente volta para casa; ele e Machado não participam do diálogo de transição patrocinado pelos EUA."
+      },
+      {
+       "quem": "Governo interino",
+       "txt": "Jorge Rodríguez, presidente da Assembleia, disse que ele pode voltar quando quiser; o ministro Diosdado Cabello respondeu com um 'que venha'."
+      }
+     ],
      "fontes": [
       {
-       "n": "Euronews",
-       "u": "https://www.euronews.com/2026/12/03/venezuelas-interior-minister-says-let-him-come-as-opposition-leader-gonzalez-prepares-to-r"
+       "n": "Primicias/EFE",
+       "u": "https://www.primicias.ec/internacional/edmundo-gonzalez-regresa-venezuela-caracas-exilio-espana-138553/"
       },
       {
-       "n": "EFE",
-       "u": "https://unitel.bo/noticias/agencias/temas-del-dia-de-efe-internacional-del-jueves-3-de-diciembre-de-2026-1200-gmt-ND25268713"
+       "n": "Efecto Cocuyo",
+       "u": "https://efectococuyo.com/politica/se-espera-que-edmundo-gonzalez-urrutia-llegue-a-venezuela-este-jueves-cerca-de-las-900-pm/"
       },
       {
-       "n": "El Nacional",
-       "u": "https://www.elnacional.com/2026/12/edmundo-gonzalez-preve-regresar-este-jueves-a-venezuela-tras-mas-de-dos-anos-de-exilio-en-espana/"
+       "n": "Telemundo",
+       "u": "https://telemundo.com/noticias/noticias-telemundo/internacional/edmundo-gonzalez-aborda-un-vuelo-en-espana-rumbo-a-venezuela-finalment-rcna612661"
+      },
+      {
+       "n": "El Tiempo",
+       "u": "https://eltiempo.com/mundo/venezuela/edmundo-gonzalez-regresa-a-venezuela-junto-a-maria-corina-machado-su-llegada-pone-a-prueba-al-chavismo-y-el-rumbo-de-la-transicion-en-el-pais-3606607"
       }
      ]
     },
     {
      "kicker": "Mercosul",
      "quando": "Hoje",
-     "titulo": "Chanceleres do Mercosul se reúnem em Montevidéu com Brasil e Argentina em atrito; cúpula de presidentes é amanhã",
-     "resumo": "O Brasil reduziu as relações com o governo Milei ao nível de encarregado de negócios, e Uruguai e Argentina querem negociar acordos fora do bloco, o que o Brasil rejeita. O Paraguai participa pela primeira vez sob o presidente Pedro Alliana, que assumiu após a saída de Santiago Peña.",
+     "titulo": "Lula viaja a Montevidéu para a cúpula do Mercosul, primeiro encontro com Milei desde a crise diplomática",
+     "resumo": "Os presidentes se reúnem nesta sexta, quando o Uruguai passa a presidência do bloco à Argentina; não há reunião bilateral prevista entre os dois. O Brasil não tem embaixador em Buenos Aires desde agosto, e o acordo com o Canadá segue travado pela preferência de Argentina e Paraguai por negociações individuais.",
      "fontes": [
       {
-       "n": "CNN Brasil",
-       "u": "https://www.cnnbrasil.com.br/internacional/chanceleres-do-mercosul-se-reunem-em-montevideu-em-meio-a-tensao-no-bloco/"
+       "n": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-embarca-para-montevideu-nesta-tarde-para-69a-cupula-do-mercosul"
       },
       {
        "n": "Metrópoles",
-       "u": "https://www.metropoles.com/mundo/mercosul-se-reune-em-meio-a-rachas-internos-e-crises-politicas"
+       "u": "https://www.metropoles.com/brasil/lula-vai-a-cupula-do-mercosul-sob-tensao-com-milei-e-impasses-para-resolver"
+      },
+      {
+       "n": "Revista Oeste",
+       "u": "https://revistaoeste.com/mundo/lula-vai-ao-uruguai-para-cupula-do-mercosul-em-meio-a-crise-com-milei/"
       }
      ]
     },
     {
      "kicker": "Ucrânia",
-     "quando": "Hoje",
-     "titulo": "Após ataques russos com 24 mortos, Otan discute escalada e Rubio alerta para risco de a guerra se espalhar",
-     "resumo": "Dez pessoas morreram em Kiev e seis em Kharkiv; drones caíram em frente à embaixada alemã e perto da Ópera. Na reunião de chanceleres da Otan, o secretário-geral Mark Rutte disse que a Rússia faz ações cada vez mais perigosas contra os aliados.",
+     "quando": "Ontem",
+     "titulo": "Otan discute proposta de Polônia e Ucrânia para derrubar mísseis russos ainda sobre território ucraniano",
+     "resumo": "A ideia surgiu depois que três mísseis de cruzeiro russos caíram na Polônia e de ataques que deixaram 24 mortos na Ucrânia. Marco Rubio disse que um país atacado tem o direito de derrubar mísseis e alertou para o risco de a guerra se espalhar; Mark Rutte pediu cautela pelo risco de escalada.",
+     "lados": [
+      {
+       "quem": "A favor",
+       "txt": "Polônia, Lituânia e Ucrânia defendem neutralizar as ameaças antes que cheguem ao território aliado."
+      },
+      {
+       "quem": "Com reservas",
+       "txt": "Alemanha e Suécia preferem concentrar a defesa no território da Otan e citam dificuldades jurídicas."
+      }
+     ],
      "fontes": [
       {
-       "n": "Segunda Base",
-       "u": "https://www.segundabase.com.br/noticias/guerra-da-ucrania-russia-noticias-de-hoje-3-de-dezembro/374263/"
+       "n": "Terra (EFE)",
+       "u": "https://www.terra.com.br/noticias/mundo/otan-discute-proposta-de-interceptar-misseis-russos-sobre-territorio-ucraniano,8df48174fd0362f3776c6ddccae73b19xvmfhy5b.html"
+      },
+      {
+       "n": "Exame",
+       "u": "https://exame.com/mundo/na-otan-marco-rubio-alerta-para-risco-crescente-de-a-guerra-na-ucrania-se-espalhar/"
       },
       {
        "n": "CNN Portugal",
@@ -684,21 +707,61 @@
    "id": "esporte",
    "nome": "Esporte",
    "cor": "--esp",
-   "nota": "Sub-17 em campo, fim do Brasileirão e decisões no fim de semana",
+   "nota": "Sub-17 nas quartas e decisões no fim de semana",
    "itens": [
     {
      "kicker": "Seleção sub-17",
      "quando": "Hoje",
-     "titulo": "Brasil enfrenta Marrocos pelas oitavas de final da Copa do Mundo Sub-17, em Doha",
-     "resumo": "A partida começou ao meio-dia de Brasília, no complexo Aspire, no Catar, e o vencedor avança às quartas de final. Em 2025, o Brasil eliminou o Marrocos nas quartas do mesmo torneio.",
+     "titulo": "Brasil vence o Marrocos por 2 a 0 e enfrenta a Itália nas quartas da Copa do Mundo Sub-17",
+     "resumo": "Lucca Caramico abriu o placar de cabeça no segundo tempo, após cruzamento de Kauê Furquim, e Rodrigo Júnior ampliou com chute de fora da área, em Doha. A Itália chegou às quartas ao bater a Bélgica, também por 2 a 0.",
      "fontes": [
       {
-       "n": "VAVEL Brasil",
-       "u": "https://vavel.com/br/futebol/2026/12/03/1281966-brasil-sub-17-x-marrocos-sub-17-ao-vivo-resultado-gols-e-lance-a-lance-na-copa-do-mundo-sub-17.html"
+       "n": "O Povo",
+       "u": "https://www.opovo.com.br/esportes/futebol-internacional/2026/12/03/brasil-vence-marrocos-e-avanca-para-as-quartas-da-copa-do-mundo-sub-17.html"
       },
       {
-       "n": "ESPN",
-       "u": "https://www.espn.com.br/futebol/artigo/_/id/15986712/joia-do-bahia-brilha-e-selecao-brasileira-vence-marrocos-quartas-de-final-mundial-sub-17"
+       "n": "Lance!",
+       "u": "https://www.lance.com.br/futebol-internacional/brasil-vence-marrocos-e-se-classifica-para-as-quartas-da-copa-do-mundo-sub-17.html"
+      },
+      {
+       "n": "Conmebol",
+       "u": "https://www.conmebol.com/pt-br/noticias-pt-br/brasil-vence-marrocos-e-se-classifica-entre-os-oito-melhores-do-mundial-sub-17/"
+      }
+     ]
+    },
+    {
+     "kicker": "Copa do Brasil",
+     "quando": "Hoje",
+     "titulo": "Grêmio e Palmeiras se preparam para a final de domingo em Brasília, com ingressos esgotados",
+     "resumo": "Pela primeira vez o título será decidido em jogo único, às 16h, no Mané Garrincha, com mais de 60 mil ingressos divididos entre as torcidas. Campeão da Libertadores no fim de novembro, o Palmeiras viaja depois ao Catar para o Intercontinental.",
+     "fontes": [
+      {
+       "n": "Gazeta Esportiva",
+       "u": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-se-reapresenta-e-inicia-preparacao-para-final-da-copa-do-brasil/"
+      },
+      {
+       "n": "Terra",
+       "u": "https://www.terra.com.br/esportes/palmeiras/palmeiras-monta-operacao-especial-para-final-e-viagem-ao-intercontinental,f260034391319f04de13828927b89bddrnkblf3j.html"
+      },
+      {
+       "n": "Futebol Interior",
+       "u": "https://www.futebolinterior.com.br/gremio-e-palmeiras-ingressos-esgotados/"
+      }
+     ]
+    },
+    {
+     "kicker": "Fórmula 1",
+     "quando": "Hoje",
+     "titulo": "GP de Abu Dhabi fecha a temporada no domingo; Bortoleto disputa com Hülkenberg quem termina à frente na Audi",
+     "resumo": "Kimi Antonelli e a Mercedes já são campeões; a disputa é pelo terceiro lugar, com George Russell (282 pontos) à frente de Hamilton e Norris. Bortoleto tem 15 pontos, um a mais que o companheiro, e a corrida será às 10h de Brasília.",
+     "fontes": [
+      {
+       "n": "F1Mania",
+       "u": "https://www.f1mania.net/f1/f1-o-que-esta-em-jogo-no-gp-de-abu-dhabi-veja-as-disputas-da-ultima-corrida-de-2026/"
+      },
+      {
+       "n": "VAVEL Brasil",
+       "u": "https://www.vavel.com/br/motor/2026/12/03/formula1/1281914-gp-de-abu-dhabi-encerra-temporada-2026-da-f1.html"
       }
      ]
     },
@@ -737,38 +800,6 @@
        "u": "https://www.metropoles.com/esportes/de-libertadores-a-gente-entende-diz-neymar-apos-classificacao-para-2027"
       }
      ]
-    },
-    {
-     "kicker": "Copa do Brasil",
-     "quando": "Hoje",
-     "titulo": "Final entre Grêmio e Palmeiras, no domingo em Brasília, tem ingressos esgotados",
-     "resumo": "Pela primeira vez o título será decidido em jogo único, às 16h, no Mané Garrincha; mais de 60 mil ingressos foram divididos igualmente entre as torcidas.",
-     "fontes": [
-      {
-       "n": "Futebol Interior",
-       "u": "https://www.futebolinterior.com.br/gremio-e-palmeiras-ingressos-esgotados/"
-      },
-      {
-       "n": "Terra",
-       "u": "https://www.terra.com.br/esportes/gremio/cbf-divulga-precos-dos-ingressos-para-final-da-copa-do-brasil-2026,1e3c051879184c3de6044cd8b069620f038rd690.html"
-      }
-     ]
-    },
-    {
-     "kicker": "Fórmula 1",
-     "quando": "Hoje",
-     "titulo": "GP de Abu Dhabi fecha a temporada no domingo; Bortoleto disputa com Hülkenberg quem termina à frente na Audi",
-     "resumo": "Kimi Antonelli e a Mercedes já são campeões; a disputa é pelo terceiro lugar, com George Russell (282 pontos) à frente de Hamilton e Norris. Bortoleto tem 15 pontos, um a mais que o companheiro, e a corrida será às 10h de Brasília.",
-     "fontes": [
-      {
-       "n": "F1Mania",
-       "u": "https://www.f1mania.net/f1/f1-o-que-esta-em-jogo-no-gp-de-abu-dhabi-veja-as-disputas-da-ultima-corrida-de-2026/"
-      },
-      {
-       "n": "VAVEL Brasil",
-       "u": "https://www.vavel.com/br/motor/2026/12/03/formula1/1281914-gp-de-abu-dhabi-encerra-temporada-2026-da-f1.html"
-      }
-     ]
     }
    ]
   },
@@ -776,7 +807,7 @@
    "id": "saude",
    "nome": "Saúde",
    "cor": "--sau",
-   "nota": "Câncer de pele, HPV e suspeita de leptospirose",
+   "nota": "Câncer de pele, leptospirose e HPV",
    "itens": [
     {
      "kicker": "Câncer de pele",
@@ -795,6 +826,22 @@
       {
        "n": "Prensa Mercosur",
        "u": "https://prensamercosur.org/2026/12/03/dezembro-laranja-alerta-para-prevencao-ao-cancer-de-pele-no-verao/"
+      }
+     ]
+    },
+    {
+     "kicker": "Vigilância",
+     "quando": "Hoje",
+     "titulo": "Atibaia ainda espera exames do Adolfo Lutz para saber se 22 corredores com febre tiveram leptospirose",
+     "resumo": "Os participantes da Brutus Race, prova com lama realizada em 8 de novembro, têm de 26 a 53 anos, e há relatos de internações em UTI. A leptospirose é hipótese, não diagnóstico; a prefeitura diz que o pedido de autorização não citava contato com lama, e a organizadora afirma ter as licenças e ter reforçado os protocolos.",
+     "fontes": [
+      {
+       "n": "NC News",
+       "u": "https://ncnews.com.br/2026/12/03/brutus-race-entenda-o-que-aconteceu-na-corrida-em-atibaia-que-terminou-com-internacoes-e-suspeita-de-leptospirose/"
+      },
+      {
+       "n": "Correio Braziliense",
+       "u": "https://www.correiobraziliense.com.br/brasil/2026/12/7548264-corrida-na-lama-termina-com-suspeitas-de-leptospirose-em-atibaia-sp.html"
       }
      ]
     },
@@ -823,22 +870,6 @@
      }
     },
     {
-     "kicker": "Vigilância",
-     "quando": "Hoje",
-     "titulo": "Atibaia aguarda o Instituto Adolfo Lutz para saber se 22 corredores com febre tiveram leptospirose",
-     "resumo": "Os participantes da Brutus Race, prova com lama realizada em 8 de novembro, têm de 26 a 53 anos, e alguns foram internados em UTI. A prefeitura diz que a documentação da prova não mencionava contato com lama; a organizadora afirma que não há ligação confirmada entre a corrida e os casos.",
-     "fontes": [
-      {
-       "n": "NC News",
-       "u": "https://ncnews.com.br/2026/12/03/brutus-race-entenda-o-que-aconteceu-na-corrida-em-atibaia-que-terminou-com-internacoes-e-suspeita-de-leptospirose/"
-      },
-      {
-       "n": "Correio Braziliense",
-       "u": "https://www.correiobraziliense.com.br/brasil/2026/12/7548264-corrida-na-lama-termina-com-suspeitas-de-leptospirose-em-atibaia-sp.html"
-      }
-     ]
-    },
-    {
      "kicker": "SUS",
      "quando": "Ontem",
      "titulo": "Profissionais de saúde serão treinados para identificar sinais de violência contra a mulher no atendimento",
@@ -856,8 +887,24 @@
    "id": "educacao",
    "nome": "Educação",
    "cor": "--edu",
-   "nota": "Educação cidadã, ultraprocessados e ensino fundamental",
+   "nota": "Selo Alfabetização, educação cidadã e merenda",
    "itens": [
+    {
+     "kicker": "Alfabetização",
+     "quando": "Hoje",
+     "titulo": "Redes de ensino têm até sexta para recorrer da nota preliminar do Selo Alfabetização",
+     "resumo": "O MEC divulgou na noite de quarta a pontuação de cada critério no Simec; os recursos serão analisados até 21 de dezembro e o resultado final sai no dia 23. A terceira edição teve 5.036 inscritos, cerca de 90% dos municípios do país, o maior número desde a criação do selo.",
+     "fontes": [
+      {
+       "n": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/mec-inicia-revisao-de-nota-preliminar-do-selo-alfabetizacao"
+      },
+      {
+       "n": "O Povo",
+       "u": "https://www.opovo.com.br/noticias/brasil/2026/12/03/mec-inicia-revisao-de-nota-preliminar-do-selo-alfabetizacao.html"
+      }
+     ]
+    },
     {
      "kicker": "Nova lei",
      "quando": "Hoje",
@@ -883,18 +930,6 @@
       {
        "n": "O Povo",
        "u": "https://opovo.com.br/noticias/brasil/2026/12/02/senado-aprova-projeto-que-proibe-ultraprocessados-nas-escolas-de-todo-o-brasil.html"
-      }
-     ]
-    },
-    {
-     "kicker": "Senado",
-     "quando": "Ontem",
-     "titulo": "Comissão do Senado aprova política nacional para os anos finais do ensino fundamental",
-     "resumo": "O projeto da Escola das Adolescências, do senador Camilo Santana (PT-CE), foi aprovado por unanimidade na Comissão de Educação e prioriza o ensino de matemática e a escuta dos alunos do 6º ao 9º ano. Se não houver recurso para votação no plenário, segue para a Câmara; a adesão de estados e municípios será voluntária.",
-     "fontes": [
-      {
-       "n": "Tribuna do Sertão",
-       "u": "https://www.tribunadosertao.com.br/politica/2026/12/02/1035297-ce-aprova-programa-do-mec-para-alunos-do-6o-ao-9o-ano"
       }
      ]
     },
@@ -940,13 +975,29 @@
    "id": "ciencia",
    "nome": "Ciência e tecnologia",
    "cor": "--cie",
-   "nota": "Alerta sobre criptografia, Nvidia e Europa Clipper",
+   "nota": "Agente de IA da Meta, alerta sobre criptografia e Europa Clipper",
    "itens": [
+    {
+     "kicker": "Inteligência artificial",
+     "quando": "Hoje",
+     "titulo": "Meta lança no Brasil o Muse, agente de IA que executa tarefas como compras e reservas",
+     "resumo": "O agente monta um plano a partir de um objetivo e executa os passos, pedindo aprovação antes de compras e envio de e-mails; funciona no WhatsApp, em aplicativo próprio e no computador. O uso básico é gratuito, com planos pagos de R$ 86 e R$ 429 por mês, e por padrão as conversas treinam a IA da Meta, o que pode ser desligado.",
+     "fontes": [
+      {
+       "n": "TV Sim Brasil",
+       "u": "https://tvsimbrasil.com.br/brasil/tecnologia/noticia/2026/12/03/muse-agente-ia-meta-chega-graca-brasil"
+      },
+      {
+       "n": "Sergipe News",
+       "u": "https://www.sergipenewsoficial.com/noticia/meta-lanca-o-muse-no-brasil-testamos-o-novo-agente-pessoal-de-inteligencia-artificial"
+      }
+     ]
+    },
     {
      "kicker": "Segurança digital",
      "quando": "Hoje",
      "titulo": "NSA e grandes empresas de tecnologia pedem migração urgente para criptografia pós-quântica",
-     "resumo": "Google, Microsoft, Apple, OpenAI, Anthropic, Cloudflare e outras empresas divulgaram mensagens quase idênticas depois que a NSA citou descobertas não reveladas de empresas de IA como ameaça aos sistemas de criptografia. Um segundo comunicado, da Casa Branca e da CISA, diz que os avanços não representam ameaça imediata e generalizada.",
+     "resumo": "Google, Microsoft, Apple, OpenAI, Anthropic, Cloudflare e outras empresas divulgaram mensagens quase idênticas depois que a NSA citou descobertas não reveladas de empresas de IA como ameaça aos sistemas de criptografia. O alerta derrubou o bitcoin e fez as ações de segurança digital subirem em Nova York.",
      "lados": [
       {
        "quem": "NSA e empresas",
@@ -995,8 +1046,8 @@
     {
      "kicker": "Espaço",
      "quando": "Hoje",
-     "titulo": "Sonda Europa Clipper passa a cerca de 3.200 km da Terra nesta tarde a caminho de Júpiter",
-     "resumo": "A maior aproximação está prevista para as 17h14 de Brasília, sobre o oeste da África, e a gravidade do planeta vai dar impulso à nave sem gasto de combustível. A equipe da Nasa também vai calibrar os nove instrumentos científicos comparando as medições com dados já conhecidos da Terra; a chegada a Júpiter é prevista para abril de 2030.",
+     "titulo": "Sonda Europa Clipper passa a cerca de 3.200 km da Terra e ganha impulso a caminho de Júpiter",
+     "resumo": "A maior aproximação estava prevista para as 17h14 de Brasília, sobre o oeste da África; a gravidade do planeta acelera a nave sem gasto de combustível. A equipe da Nasa aproveita a passagem para calibrar os nove instrumentos científicos, e a chegada a Júpiter é prevista para abril de 2030.",
      "fontes": [
       {
        "n": "Starlust",
@@ -1039,8 +1090,8 @@
     {
      "kicker": "Eventos",
      "quando": "Hoje",
-     "titulo": "CCXP26 abre ao meio-dia no São Paulo Expo com o Marvel Day e painel de Vingadores: Doutor Destino",
-     "resumo": "A programação de hoje vai até as 21h e inclui sessão especial de Vingadores: Ultimato e encontro de dubladores brasileiros da Marvel; o ator Elijah Wood participa de sessões de fotos e autógrafos. Há ônibus gratuito a partir da estação Jabaquara do Metrô.",
+     "titulo": "CCXP26 abre em São Paulo com o Marvel Day e painel de Vingadores: Doutor Destino",
+     "resumo": "O primeiro dia, que vai até as 21h no São Paulo Expo, teve sessão especial de Vingadores: Ultimato, encontro de dubladores brasileiros da Marvel e participação do roteirista Brian Michael Bendis. O ator Elijah Wood atende fãs em sessões de fotos e autógrafos, e o evento segue até domingo.",
      "fontes": [
       {
        "n": "Terra",
