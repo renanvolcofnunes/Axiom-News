@@ -1,33 +1,33 @@
 {
  "data": "Sexta-feira, 4 de dezembro de 2026",
- "edicao": "Edição da manhã",
- "atualizado": "04/12/2026 · 07h05 (Brasília)",
- "proxima": "Próxima atualização: 12h30",
- "mercado_hora": "Cotações de 06h00",
- "fontes": 71,
+ "edicao": "Edição do meio-dia",
+ "atualizado": "04/12/2026 · 12h50 (Brasília)",
+ "proxima": "Próxima atualização: 19h",
+ "mercado_hora": "Cotações de 11h25",
+ "fontes": 80,
  "mercado": [
   {
-   "nome": "Ibovespa · fech. 03/12",
-   "valor": "170.703 pts",
-   "var": "-1,11%",
-   "dir": "down"
-  },
-  {
-   "nome": "Dólar · fech. 03/12",
-   "valor": "R$ 5,68",
-   "var": "+1,7%",
+   "nome": "Ibovespa · 11h25",
+   "valor": "171.470 pts",
+   "var": "+0,45%",
    "dir": "up"
   },
   {
-   "nome": "Bitcoin · 6h",
-   "valor": "US$ 51.055",
-   "var": "-4,9% no dia",
+   "nome": "Dólar · 10h33",
+   "valor": "R$ 5,685",
+   "var": "-0,01%",
    "dir": "down"
   },
   {
-   "nome": "Kospi (Seul) · fech. hoje",
-   "valor": "5.241 pts",
-   "var": "-5,01%",
+   "nome": "Bitcoin · 11h40",
+   "valor": "US$ 51.000",
+   "var": "-40% no ano",
+   "dir": "down"
+  },
+  {
+   "nome": "Payroll EUA · novembro",
+   "valor": "-6 mil vagas",
+   "var": "desemprego 4,0%",
    "dir": "down"
   },
   {
@@ -39,33 +39,28 @@
  ],
  "agenda": [
   {
-   "hora": "Sex 04/12 · 10h10",
-   "txt": "Cúpula do Mercosul em Montevidéu, com Lula e Milei; o Uruguai passa a presidência do bloco à Argentina",
-   "cat": "mundo"
-  },
-  {
-   "hora": "Sex 04/12 · 10h30",
-   "txt": "EUA divulgam o relatório de emprego de novembro (payroll), antes da reunião do Fed",
-   "cat": "economia"
-  },
-  {
-   "hora": "Sex 04 ou Seg 07/12",
-   "txt": "Governo deve apresentar ao Congresso o novo pacote fiscal, com PEC e projeto de lei",
+   "hora": "Sex 04/12 · 15h",
+   "txt": "Governo divulga a balança comercial de novembro; à noite, a CCXP26 reúne o elenco de O Senhor dos Anéis",
    "cat": "economia"
   },
   {
    "hora": "Sex 04 a Ter 15/12",
-   "txt": "STF julga no plenário virtual a Lei da Dosimetria, que pode reduzir penas de condenados pelo 8 de Janeiro",
+   "txt": "STF segue julgando no plenário virtual a Lei da Dosimetria; placar parcial é de 2 a 0 pela validade",
    "cat": "politica"
   },
   {
    "hora": "Sáb 05 e Dom 06/12",
-   "txt": "Mutirão gratuito contra câncer de pele no sábado; no domingo, GP de Abu Dhabi às 10h e final da Copa do Brasil, Grêmio x Palmeiras, às 16h em Brasília",
+   "txt": "Mutirão gratuito contra câncer de pele no sábado; no domingo, GP de Abu Dhabi às 10h e final da Copa do Brasil, Grêmio x Palmeiras, às 16h no Mané Garrincha",
    "cat": "esporte"
   },
   {
+   "hora": "Seg 07/12",
+   "txt": "Governo deve apresentar o novo pacote fiscal, com PEC e projeto de lei; Brasil enfrenta a Itália nas quartas do Mundial Sub-17",
+   "cat": "economia"
+  },
+  {
    "hora": "Ter 08 a Qua 16/12",
-   "txt": "Senado vota quarentena nas agências (8); Copom e Fed decidem juros (9); jornada máxima cai para 42 horas semanais (16)",
+   "txt": "Senado vota quarentena nas agências (8); Copom e Fed decidem juros (9); Bolsa Família é pago a todos (10); jornada máxima cai para 42 horas (16)",
    "cat": "economia"
   }
  ],
@@ -162,44 +157,49 @@
   }
  ],
  "manchete": {
-  "kicker": "Segurança pública",
-  "titulo": "Congresso promulga a PEC da Segurança, e Lula cria por medida provisória o ministério que Alckmin vai comandar",
-  "resumo": "A Emenda Constitucional 142 leva o Sistema Único de Segurança Pública para a Constituição, amplia o papel da PF e da PRF e endurece o cumprimento de pena de chefes de facções e milícias. Na mesma cerimônia, com os chefes dos Três Poderes, Lula assinou a MP que recria o Ministério da Segurança Pública, entregue ao vice Geraldo Alckmin.",
+  "kicker": "STF",
+  "titulo": "Moraes e Toffoli votam para validar a Lei da Dosimetria, que pode reduzir penas de Bolsonaro e de condenados pelo 8 de Janeiro",
+  "resumo": "O julgamento começou às 11h no plenário virtual, e o relator, Alexandre de Moraes, rejeitou as quatro ações que contestam a lei; Dias Toffoli acompanhou, e o placar está em 2 a 0. Os demais ministros têm até 15 de dezembro para votar, e um pedido de vista ou de destaque pode interromper a análise.",
   "foto": {
-   "src": "https://imagens.ebc.com.br/NowryN7zHPrDchyEOCeJVcJBpQk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/03/maioridade.jpg?itok=IGwod6lh",
-   "credito": "Lula Marques/Agência Brasil"
+   "src": "https://imagens.ebc.com.br/JqHvFoqAEwNMxBM4sThGT3BKprI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/manifestacao1_mcamgo_abr_080120231818-8.jpg?itok=6xDwX7zO",
+   "credito": "Marcelo Camargo/Agência Brasil (arquivo)"
   },
-  "entenda": "A proposta foi enviada pelo governo em 2025, aprovada pela Câmara em março e pelo Senado, por unanimidade, no início de novembro; o Senado retirou o trecho que destinava dinheiro das apostas on-line à segurança. A emenda permite forças-tarefa entre a PF e as polícias estaduais, com troca de informações e provas, autoriza polícias municipais de natureza civil sob controle do Ministério Público e reserva metade do Fundo Nacional de Segurança Pública e do Fundo Penitenciário a estados e municípios. Os governadores continuam no comando das polícias estaduais, ponto que Davi Alcolumbre fez questão de destacar. O novo ministério deve absorver PF, PRF, Polícia Penal Federal e Força Nacional, hoje ligadas à Justiça. Para o Planalto, Alckmin, que governou São Paulo por quatro mandatos, pode aproximar a União dos governadores de oposição. Críticos lembram o crescimento do PCC no sistema prisional paulista nas gestões tucanas, e o senador Hamilton Mourão (Republicanos-RS) previu embates no Congresso; durante a tramitação, partidos de oposição criticaram a ampliação dos poderes federais.",
+  "entenda": "A Lei 15.402/2026 foi aprovada pelo Congresso, vetada integralmente por Lula e promulgada em maio, depois que deputados (318 a 144) e senadores (49 a 24) derrubaram o veto; no dia seguinte, Moraes suspendeu sua aplicação até o julgamento. As ações foram apresentadas pela ABI, pelo PDT e pelas federações PSOL-Rede e PT-PCdoB-PV, que apontam vício na tramitação no Senado e veem na lei uma anistia indireta; a Presidência e a AGU também se manifestaram contra. O Congresso e a PGR defendem que o Legislativo tem autonomia para definir penas e regras de execução. Em voto de 155 páginas, Moraes considerou a escolha do Congresso legítima e razoável, mas afirmou que uma eventual anistia a crimes contra o Estado Democrático de Direito seria inconstitucional. Se a lei for mantida, a revisão das penas não será automática: cada defesa terá de pedir, e o relator analisará caso a caso. Deputados de oposição disseram que a decisão chega tarde e voltaram a defender a anistia.",
   "fatos": [
-   "Líderes de facções e milícias terão de cumprir pena em presídios de segurança máxima, com limites à progressão de regime, à liberdade provisória e às saídas temporárias",
-   "10% do superávit anual do Fundo Social, abastecido pelo pré-sal, passam a ir para os fundos de segurança pública",
-   "Pesquisa Ipsos de outubro apontou crime e violência como a maior preocupação de 46% dos entrevistados"
+   "Golpe de Estado e abolição violenta do Estado Democrático de Direito no mesmo contexto passam a ter a pena mais grave aumentada de um sexto até a metade, em vez de penas somadas",
+   "Quem agiu em multidão pode ter a pena reduzida de um a dois terços, benefício que não vale para líderes e financiadores",
+   "Bolsonaro cumpre pena de 27 anos e 3 meses; estimativas divulgadas por parlamentares e veículos variam sobre quanto ela pode cair"
   ],
   "fontes": [
    {
-    "n": "Agência Brasil",
-    "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-promulga-emenda-com-novo-pacto-federativo-para-seguranca",
-    "d": "o que diz a emenda"
-   },
-   {
-    "n": "CNN Brasil",
-    "u": "https://www.cnnbrasil.com.br/politica/congresso-promulga-pec-da-seguranca-em-sessao-com-chefes-dos-tres-poderes/",
-    "d": "cerimônia e ministério"
-   },
-   {
-    "n": "O Tempo",
-    "u": "https://www.otempo.com.br/politica/congresso/2026/12/3/congresso-promulga-a-pec-da-seguranca-e-lula-cria-ministerio-na-mesma-cerimonia",
-    "d": "tramitação e pesquisa"
+    "n": "Times Brasil",
+    "u": "https://timesbrasil.com.br/brasil/toffoli-acompanha-moraes-e-stf-tem-2-votos-pela-dosimetria/",
+    "d": "placar e critérios"
    },
    {
     "n": "Gazeta do Povo",
-    "u": "https://www.gazetadopovo.com.br/republica/congresso-promulga-pec-seguranca-lula-recria-ministerio-alckmin/",
-    "d": "regras para facções"
+    "u": "https://www.gazetadopovo.com.br/republica/moraes-vota-na-lei-da-dosimetria/",
+    "d": "votação do veto"
+   },
+   {
+    "n": "CNN Brasil",
+    "u": "https://www.cnnbrasil.com.br/politica/stf-comeca-a-julgar-hoje-lei-da-dosimetria-que-pode-beneficiar-bolsonaro/",
+    "d": "argumentos dos lados"
    },
    {
     "n": "CartaCapital",
-    "u": "https://www.cartacapital.com.br/politica/alckmin-assume-ministerio-da-seguranca-com-peso-simbolico-mas-historico-em-sp-gera-criticas/",
-    "d": "críticas e defesas"
+    "u": "https://www.cartacapital.com.br/politica/moraes-vota-por-validar-a-lei-da-dosimetria-que-reduz-a-pena-de-bolsonaro/",
+    "d": "autores das ações"
+   },
+   {
+    "n": "Jovem Pan",
+    "u": "https://jovempan.com.br/politica/moraes-vota-a-favor-da-lei-da-dosimetria-e-stf-tem-placar-de-1-a-0/",
+    "d": "voto sobre anistia"
+   },
+   {
+    "n": "ND Mais",
+    "u": "https://ndmais.com.br/politica/moraes-dosimetria-reacao-deputados-anistia-bolsonaro/",
+    "d": "reação da oposição"
    }
   ]
  },
@@ -208,8 +208,38 @@
    "id": "politica",
    "nome": "Política",
    "cor": "--pol",
-   "nota": "PL das big techs, caso Master no STF e racha no PL",
+   "nota": "Dosimetria no STF, big techs e caso Master",
    "itens": [
+    {
+     "kicker": "Dosimetria",
+     "quando": "Hoje",
+     "titulo": "Voto de Moraes divide autores das ações e oposição, que volta a falar em anistia",
+     "resumo": "Os partidos que contestam a lei pedem que o caso vá ao plenário presencial; Moraes negou o pedido do PSOL e da Rede na quarta-feira. Na oposição, deputados do PL e do Novo dizem que a validação chega tarde e que só uma anistia encerraria o tema.",
+     "lados": [
+      {
+       "quem": "Autores das ações (PT, PSOL, Rede, PDT, ABI)",
+       "txt": "Afirmam que o Senado mudou o conteúdo do texto sem devolvê-lo à Câmara e que a lei funciona como anistia indireta a crimes contra a democracia."
+      },
+      {
+       "quem": "Oposição (PL, Novo)",
+       "txt": "O líder do PL na Câmara, Sóstenes Cavalcante, disse que a decisão está atrasada e não pacifica o país; o deputado Jeffrey Chiquini (Novo-PR) sustenta que a lei já deveria estar sendo aplicada."
+      }
+     ],
+     "fontes": [
+      {
+       "n": "ND Mais",
+       "u": "https://ndmais.com.br/politica/moraes-dosimetria-reacao-deputados-anistia-bolsonaro/"
+      },
+      {
+       "n": "CartaCapital",
+       "u": "https://www.cartacapital.com.br/politica/moraes-vota-por-validar-a-lei-da-dosimetria-que-reduz-a-pena-de-bolsonaro/"
+      },
+      {
+       "n": "Gazeta do Povo",
+       "u": "https://www.gazetadopovo.com.br/republica/moraes-vota-na-lei-da-dosimetria/"
+      }
+     ]
+    },
     {
      "kicker": "Câmara",
      "quando": "Ontem",
@@ -261,32 +291,6 @@
      ]
     },
     {
-     "kicker": "STF",
-     "quando": "Hoje",
-     "titulo": "STF começa hoje a julgar no plenário virtual a Lei da Dosimetria, que pode reduzir penas do 8 de Janeiro",
-     "resumo": "Os ministros têm até 15 de dezembro para votar se a lei é constitucional. O relator, Alexandre de Moraes, negou pedido de PSOL e Rede para levar o caso a sessão presencial.",
-     "lados": [
-      {
-       "quem": "PSOL e Rede",
-       "txt": "Defendem sessão presencial, com sustentação oral, pelo tamanho da controvérsia constitucional."
-      },
-      {
-       "quem": "Relator",
-       "txt": "Moraes diz que o formato virtual não prejudica o debate e que o regimento permite ao relator escolhê-lo."
-      }
-     ],
-     "fontes": [
-      {
-       "n": "Plantão Brasil",
-       "u": "https://www.plantaobrasil.net/noticias/166878-moraes-mantem-julgamento-de-lei-que-pode-reduzir-penas-do-8-de-janeiro-no-plenario-virtual"
-      },
-      {
-       "n": "Revista Fórum",
-       "u": "https://revistaforum.com.br/politica/bolsonaro-ficar-de-fora-dosimetria-stf"
-      }
-     ]
-    },
-    {
      "kicker": "Partidos",
      "quando": "Ontem",
      "titulo": "Flávio Bolsonaro critica Valdemar Costa Neto e diz que o PL deve ficar na oposição a Lula",
@@ -301,28 +305,6 @@
        "u": "https://www.metropoles.com/mundo/flavio-diz-que-frases-infelizes-de-valdemar-mais-atrapalham-do-que-ajudam"
       }
      ]
-    },
-    {
-     "kicker": "Maioridade penal",
-     "quando": "02/12",
-     "titulo": "Relator apresenta parecer pela redução da maioridade penal para 16 anos em todos os crimes",
-     "resumo": "Mendonça Filho (PL-PE) propõe que jovens de 16 e 17 anos cumpram pena em presídios separados dos adultos, com regras a definir em lei; a comissão especial deve votar na próxima semana, após pedido de vista. Para passar, a PEC precisa de 308 votos em dois turnos na Câmara e depois vai ao Senado.",
-     "lados": [
-      {
-       "quem": "A favor",
-       "txt": "Partidos de oposição e setores conservadores defendem a medida há anos como resposta à violência."
-      },
-      {
-       "quem": "Contra",
-       "txt": "A base do governo, partidos de esquerda e entidades de defesa da infância se opõem; Lula disse em outubro que só apoia a redução para crimes hediondos."
-      }
-     ],
-     "fontes": [
-      {
-       "n": "Agência Brasil",
-       "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/relator-apresenta-parecer-por-reducao-da-maioridade-penal-para-16-anos"
-      }
-     ]
     }
    ]
   },
@@ -330,89 +312,89 @@
    "id": "economia",
    "nome": "Economia",
    "cor": "--eco",
-   "nota": "Pacote fiscal, tombo na Ásia e bitcoin em US$ 50 mil",
+   "nota": "Pacote fiscal fica para segunda e emprego nos EUA alivia a Bolsa",
    "itens": [
     {
      "kicker": "Contas públicas",
      "quando": "Hoje",
-     "titulo": "Governo prepara pacote de R$ 70 bilhões a R$ 80 bilhões; apresentação pode ficar para segunda",
-     "resumo": "Lula acertou com Davi Alcolumbre e Hugo Motta enviar uma PEC e ao menos um projeto de lei, com cerca de R$ 50 bilhões em contenção de despesas e R$ 20 bilhões em receitas; entre as medidas estudadas estão corte de até 30% nas emendas obrigatórias, regras para precatórios e limite a supersalários. O Planalto descartou mexer nos pisos de saúde e educação e cortar aposentadorias e o BPC; fontes do governo e do Congresso dizem que a entrega formal pode passar para segunda (7).",
+     "titulo": "Governo adia para segunda-feira o novo pacote fiscal; Lula barra mudança nos pisos de saúde e educação",
+     "resumo": "O anúncio, previsto para hoje, foi remarcado para o início da semana, segundo o presidente da Câmara, Hugo Motta, para a equipe econômica concluir os textos. O pacote, de R$ 50 bilhões a R$ 80 bilhões segundo estimativas de quem participa das negociações, deve mexer em emendas parlamentares e precatórios e criar travas de gastos para períodos de dívida alta.",
      "foto": {
       "src": "fotos/real.jpg",
       "credito": "José Cruz/Agência Brasil (arquivo)"
      },
      "fontes": [
       {
-       "n": "Diário do Grande ABC",
-       "u": "https://www.dgabc.com.br/Noticia/4372305/governo-prepara-novo-pacote-fiscal-com-impacto-de-ate-rs-80-bilhoes"
-      },
-      {
-       "n": "O Povo",
-       "u": "https://mais.opovo.com.br/jornal/economia/2026/12/04/lula-alcolumbre-e-motta-fazem-acordo-para-anunciar-ajuste-fiscal.html"
-      },
-      {
        "n": "Brasil em Folhas",
-       "u": "https://brasilemfolhas.com.br/2026/12/governo-apresenta-novo-pacote-de-ajuste-fiscal-nesta-sexta-feira/"
+       "u": "https://brasilemfolhas.com.br/2026/12/governo-anuncia-novo-pacote-fiscal-na-proxima-segunda-feira/"
+      },
+      {
+       "n": "SBT News",
+       "u": "https://sbtnews.sbt.com.br/noticia/economia/governo-deve-anunciar-novo-ajuste-fiscal-nesta-sexta"
+      },
+      {
+       "n": "WSCOM",
+       "u": "https://wscom.com.br/destaque/destaque-em-alta/2026/12/04/governo-ajuste-fiscal-70-bilhoes-corte-emendas-precatorios/"
+      },
+      {
+       "n": "Plantão Brasil",
+       "u": "https://www.plantaobrasil.net/noticias/167171-governo-lula-prepara-anuncio-de-novo-pacote-fiscal-para-a-proxima-segunda-feira"
       }
      ]
     },
     {
-     "kicker": "Mercados",
+     "kicker": "Mercado",
      "quando": "Hoje",
-     "titulo": "Bolsa de Seul cai 5% e tem negócios suspensos; Ásia recua com temor sobre IA e segurança digital",
-     "resumo": "O Kospi fechou em queda de 5,01%, o Nikkei de 2,7% e Taiwan de 2,6%, com Samsung, SK Hynix e SoftBank entre as maiores perdas; os futuros da Nasdaq recuavam mais de 2% de manhã. Pesaram a reportagem do Wall Street Journal sobre receita da OpenAI abaixo da meta, o depoimento do presidente da Nvidia sobre desvio de chips e a expectativa de alta de juros nos EUA, antes do relatório de emprego que sai às 10h30.",
+     "titulo": "EUA fecham 6 mil vagas em novembro, e Ibovespa sobe 0,45% no fim da manhã",
+     "resumo": "O mercado esperava a criação de cerca de 90 mil empregos; o desemprego americano caiu para 4,0% e os salários subiram menos que o previsto, o que reduz a pressão sobre o Fed. Às 11h25 o Ibovespa marcava 171.470 pontos, com a incerteza fiscal limitando a alta, e o dólar oscilava perto de R$ 5,68.",
      "fontes": [
       {
-       "n": "Times Brasil",
-       "u": "https://timesbrasil.com.br/mundo/bolsas-asiaticas-revertem-ganhos-e-fecham-em-queda-com-tombo-do-bitcoin-e-temores-sobre-ia/"
+       "n": "Trademap",
+       "u": "https://trademap.com.br/noticias/news-8678015"
       },
       {
-       "n": "Executive Digest",
-       "u": "https://executivedigest.sapo.pt/bolsas-europeias-em-baixa-preocupadas-com-setor-da-ia/"
+       "n": "InfoMoney/Estadão Conteúdo",
+       "u": "https://www.infomoney.com.br/mercados/ibovespa-sobe-com-corte-de-vagas-nos-eua-mas-temor-fiscal-no-brasil-limita-avanco/"
       },
       {
-       "n": "KuCoin",
-       "u": "https://www.kucoin.com/news/flash/u-s-november-nonfarm-payrolls-to-be-released-tonight-at-21-30-92-5-probability-of-25-basis-point-rate-hike-in-december"
+       "n": "BPMoney",
+       "u": "https://bpmoney.com.br/mercado/cambio/dolar-hoje-recua-payroll-fraco-eua-04-12-2026/"
+      }
+     ]
+    },
+    {
+     "kicker": "Previsões",
+     "quando": "Hoje",
+     "titulo": "OCDE prevê crescimento de 1,8% para o Brasil em 2026 e 1,6% em 2027",
+     "resumo": "A organização cita juros altos, inflação e dívida pública como freios e projeta a Selic em 12% no fim de 2027. Para a economia mundial, a previsão de 2026 subiu para 3,2%, sustentada por investimentos em inteligência artificial.",
+     "fontes": [
+      {
+       "n": "Exame",
+       "u": "https://exame.com/economia/ocde-brasil-resistiu-as-instabilidades-mas-selic-inflacao-e-divida-pesam-no-crescimento/"
+      },
+      {
+       "n": "EFE",
+       "u": "https://unitel.bo/noticias/agencias/temas-del-dia-de-efe-internacional-del-viernes-4-de-diciembre-de-2026-1200-gmt-AE25301573"
       }
      ]
     },
     {
      "kicker": "Criptomoedas",
      "quando": "Hoje",
-     "titulo": "Bitcoin cai perto de US$ 50 mil, menor preço desde o início de 2024",
-     "resumo": "A moeda recuava cerca de 5% de manhã, depois de perder mais de 10% na quinta, e ficou abaixo do chamado preço realizado, o custo médio de compra dos investidores, pela primeira vez desde 2023. Cerca de US$ 2,8 bilhões em apostas alavancadas foram liquidados em 24 horas; autoridades americanas dizem que o alerta da NSA sobre criptografia não significa que a do bitcoin tenha sido quebrada.",
+     "titulo": "Bitcoin fica perto de US$ 51 mil após liquidações de US$ 2,8 bilhões em 24 horas",
+     "resumo": "A moeda chegou a encostar em US$ 50 mil de madrugada, menor nível em mais de dois anos, e acumula queda de mais de 40% no ano. Pesaram o alerta de empresas de tecnologia sobre riscos futuros à criptografia e a possível venda de parte das reservas da japonesa Metaplanet.",
      "fontes": [
+      {
+       "n": "Gazeta Mercantil",
+       "u": "https://gazetamercantil.com/bitcoin-hoje-50-mil-dolares-liquidacoes-criptomoedas"
+      },
+      {
+       "n": "Olhar Digital",
+       "u": "https://olhardigital.com.br/2026/12/04/pro/bitcoin-cai-mais-de-14-apos-alerta-de-empresas-sobre-risco-da-ia/"
+      },
       {
        "n": "Bit Notícias",
        "u": "https://bitnoticias.com.br/mercado/preco-do-bitcoin-hoje-04-de-dezembro-de-2026/"
-      },
-      {
-       "n": "Executive Digest",
-       "u": "https://executivedigest.sapo.pt/bolsas-europeias-em-baixa-preocupadas-com-setor-da-ia/"
-      }
-     ]
-    },
-    {
-     "kicker": "Mercado",
-     "quando": "Ontem",
-     "titulo": "Ibovespa cai 1,1% pelo terceiro pregão seguido e dólar fecha a R$ 5,68, maior valor em uma semana",
-     "resumo": "A bolsa terminou aos 170.703 pontos, depois de tocar 169.997 na mínima do dia, e os juros futuros longos subiram mais de 0,2 ponto. Analistas atribuem a queda à falta de detalhes do pacote fiscal e à troca no comando da Fazenda; Vale e Suzano subiram. Em Nova York, o Dow Jones caiu 0,2%, e a Nasdaq subiu 0,3%.",
-     "fontes": [
-      {
-       "n": "Forbes Brasil",
-       "u": "https://forbes.com.br/forbes-money/2026/12/ibovespa-registra-3a-queda-seguida-sem-anuncio-de-novas-medidas-fiscais/"
-      },
-      {
-       "n": "Cruzeiro FM",
-       "u": "https://www.cruzeirofm.com.br/2026/12/03/economia/dolar-sobe-171-e-fecha-a-r-568-ibovespa-recua-111/"
-      },
-      {
-       "n": "ADVFN",
-       "u": "https://br.advfn.com/jornal/2026/12/mercados-brasil-fechamento-b3-ibovespa-hoje-qui"
-      },
-      {
-       "n": "The Motley Fool",
-       "u": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/"
       }
      ]
     },
@@ -438,29 +420,49 @@
    "id": "brasil",
    "nome": "Brasil",
    "cor": "--bra",
-   "nota": "Ônibus parados em Vitória, temporais no Sudeste e lavagem do tráfico",
+   "nota": "Lavagem de dinheiro em SP, temporais e ônibus parados em Vitória",
    "itens": [
     {
-     "kicker": "Tempo",
-     "quando": "Ontem",
-     "titulo": "Estado de São Paulo segue em alerta para tempestades até domingo; chuvas já mataram 15 desde outubro",
-     "resumo": "A Defesa Civil prevê chuva mais ampla nesta quinta, com maiores volumes no leste, e nova intensificação no sábado; o Inmet mantém alerta laranja, com risco de ventos de até 100 km/h e granizo. As mortes registradas desde 15 de outubro incluem casos em Jaú, Lins, Ubatuba e na capital.",
+     "kicker": "Segurança",
+     "quando": "Hoje",
+     "titulo": "MP de São Paulo faz operações contra lavagem de dinheiro e pede bloqueio de até R$ 2,2 bilhões",
+     "resumo": "As operações Fiat Lux e Registro Fechado, do Gaeco, cumprem 25 mandados de prisão e 59 de busca em nove cidades paulistas contra suspeitos de usar empresas de fachada. A Justiça também autorizou o sequestro de 19 imóveis e a suspensão de 31 empresas.",
+     "fontes": [
+      {
+       "n": "IstoÉ",
+       "u": "https://istoe.com.br/mp-operacao-lavagem-dinheiro-sao-paulo-22-bilhoes"
+      },
+      {
+       "n": "Fato Paulista",
+       "u": "https://fatopaulista.com.br/operacao-ministerio-publico-sao-paulo-operacoes-lavagem-dinheiro/"
+      }
+     ]
+    },
+    {
+     "kicker": "Clima",
+     "quando": "Hoje",
+     "titulo": "Chuva volumosa atinge Centro-Oeste e Norte, e DF tem alerta de tempestade com granizo",
+     "resumo": "A frente fria mantém alertas no Sudeste: a Defesa Civil paulista prevê temporais, ventos e granizo até domingo, e o Rio segue monitorando cidades atingidas. No Centro-Oeste e no Norte, a previsão é de acumulados altos ao longo da sexta-feira.",
      "foto": {
       "src": "https://imagens.ebc.com.br/PIvJwUGOqnO277LQ44VwuUFlO9s=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/20/v0030538.jpg?itok=oC1QD1mn",
       "credito": "Rafa Neddermeyer/Agência Brasil (arquivo)"
      },
      "fontes": [
       {
-       "n": "IstoÉ",
-       "u": "https://istoe.com.br/sao-paulo-alerta-tempestades-ate-domingo-dezembro-2026"
+       "n": "Climatempo",
+       "u": "https://www.climatempo.com.br/noticia/primavera/previsao-brasil-04-12-sexta-feira-de-atencao-para-chuva-volumosa-no-centro-oeste-e-norte-do-brasil"
+      },
+      {
+       "n": "Acorda DF",
+       "u": "https://acordadf.com.br/noticias/brasilia/df-tem-alerta-de-tempestade-com-granizo-nesta-sexta/"
       },
       {
        "n": "Agência SP",
-       "u": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-mantem-alerta-ate-domingo-6-no-estado-de-sao-paulo-com-previsao-de-chuvas-ventos-e-granizo/"
+       "u": "https://agenciasp.sp.gov.br/defesa-civil/defesa-civil-mantem-atencao-para-chuvas"
       },
       {
-       "n": "NC News",
-       "u": "https://ncnews.com.br/2026/12/03/litoral-paulista-e-grande-sao-paulo-entram-em-alerta-laranja-para-temporais-nesta-quinta-feira/"
+       "n": "Jornal Cruzeiro",
+       "u": "https://www.jornalcruzeiro.com.br/sorocaba/noticias/2026/12/768952-defesa-civil-alerta-para-chuvas-ventos-e-granizo-na-regiao-ate-domingo.html"
       }
      ]
     },
@@ -503,28 +505,6 @@
        "u": "https://www.portoferreirahoje.com.br/noticia/2026/12/03/operacao-da-pf-de-campinas-investiga-esquema-de-lavagem-de-dinheiro-do-crime-organizado-e-fraude-fiscal-em-5-cidades/"
       }
      ]
-    },
-    {
-     "kicker": "São Paulo",
-     "quando": "Ontem",
-     "titulo": "Homem é morto por policiais militares dentro de casa no Jardim Ângela; família contesta versão da PM",
-     "resumo": "O caso aconteceu por volta das 7h50, na zona sul da capital. A Secretaria da Segurança Pública não havia se manifestado até a publicação da reportagem.",
-     "lados": [
-      {
-       "quem": "Polícia Militar",
-       "txt": "Diz que o homem trocou tiros com os policiais e morreu no local."
-      },
-      {
-       "quem": "Família",
-       "txt": "Parentes e vizinhos afirmam que ele dormia quando os policiais entraram na casa sem autorização."
-      }
-     ],
-     "fontes": [
-      {
-       "n": "Metrópoles",
-       "u": "https://www.metropoles.com/sao-paulo/homem-e-morto-a-tiros-por-pms-dentro-da-propria-casa-em-periferia-de-sp"
-      }
-     ]
     }
    ]
   },
@@ -532,8 +512,90 @@
    "id": "mundo",
    "nome": "Mundo",
    "cor": "--int",
-   "nota": "Volta de González à Venezuela, Mercosul e tensão no Líbano",
+   "nota": "Mercosul sob tensão, explosão em centro nuclear russo e Líbano",
    "itens": [
+    {
+     "kicker": "Mercosul",
+     "quando": "Hoje",
+     "titulo": "Milei assume a presidência do Mercosul, e Lula diz que o Brasil poderá negociar acordos comerciais por conta própria",
+     "resumo": "Na cúpula de Montevidéu, os dois presidentes não se cumprimentaram na foto oficial e não tiveram reunião bilateral. Lula criticou acordos fechados por sócios fora do bloco e disse que o Brasil pode rever regras de origem e tarifas; à tarde, ele recebe o Prêmio Pepe Mujica.",
+     "lados": [
+      {
+       "quem": "Brasil",
+       "txt": "O chanceler Mauro Vieira afirmou que, se Argentina e Uruguai seguirem negociando fora do bloco, o Brasil fará o mesmo e revisará os princípios do comércio entre os sócios."
+      },
+      {
+       "quem": "Argentina",
+       "txt": "O chanceler Pablo Quirno disse que o país manterá a abertura comercial e negociará de forma bilateral quando for necessário; Milei defende flexibilizar as regras do bloco."
+      }
+     ],
+     "fontes": [
+      {
+       "n": "Infobae",
+       "u": "https://www.infobae.com/politica/2026/12/04/cumbre-del-mercosur-en-vivo-milei-asume-la-presidencia-del-bloque-en-un-contexto-de-maxima-tension-con-brasil/"
+      },
+      {
+       "n": "Plantão Brasil",
+       "u": "https://www.plantaobrasil.net/noticias/167173-lula-rompe-com-tradicao-do-mercosul-e-anuncia-negociacoes-comerciais-individuais-pelo-brasil"
+      },
+      {
+       "n": "Terra",
+       "u": "https://www.terra.com.br/noticias/brasil/em-meio-a-racha-diplomatico-lula-e-milei-participam-de-cupula-do-mercosul-hoje,298248f8d171d0ded792cdd9522e2a54waey4fbi.html"
+      },
+      {
+       "n": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-embarca-para-montevideu-nesta-tarde-para-69a-cupula-do-mercosul"
+      }
+     ]
+    },
+    {
+     "kicker": "Rússia",
+     "quando": "Hoje",
+     "titulo": "Explosão em instalação do centro nuclear de Sarov mata cinco funcionários",
+     "resumo": "O acidente ocorreu na noite de quinta-feira numa área de produção de munição convencional ligada ao Centro Nuclear Federal russo. Segundo as autoridades e a Rosatom, uma carga de pólvora detonou e não houve vazamento de radiação.",
+     "fontes": [
+      {
+       "n": "IstoÉ",
+       "u": "https://istoe.com.br/explosao-centro-pesquisa-nuclear-russia-cinco-mortos-sarov"
+      },
+      {
+       "n": "EFE",
+       "u": "https://unitel.bo/noticias/agencias/temas-del-dia-de-efe-internacional-del-viernes-4-de-diciembre-de-2026-1200-gmt-AE25301573"
+      }
+     ]
+    },
+    {
+     "kicker": "Líbano",
+     "quando": "Hoje",
+     "titulo": "Hezbollah convoca protestos após as orações desta sexta contra processo sobre seus explosivos",
+     "resumo": "O governo levou ao Conselho Judicial, cujas decisões não admitem recurso, o caso de mais de meia tonelada de explosivos do grupo apreendida em outubro. O primeiro-ministro Nawaf Salam defendeu a medida e condenou bloqueios de estradas; o Hezbollah acusa o governo de ceder a pressões dos EUA e de Israel.",
+     "fontes": [
+      {
+       "n": "Infobae/EFE",
+       "u": "https://www.infobae.com/america/mundo/2026/12/04/hezbollah-convoco-a-marchas-multitudinarias-en-libano-contra-la-decision-del-gobierno-sobre-los-explosivos-decomisados/"
+      },
+      {
+       "n": "Notícias ao Minuto",
+       "u": "https://www.noticiasaominuto.com/mundo/3094254/medio-oriente-hezbollah-convoca-protestos-no-libano-apos-apreensao-dos-seus-explosivos"
+      }
+     ]
+    },
+    {
+     "kicker": "Guerra na Ucrânia",
+     "quando": "Hoje",
+     "titulo": "Cerca de 40 países se reúnem em Paris para apertar o cerco à frota fantasma russa",
+     "resumo": "França e Reino Unido organizaram o encontro, que discute mais sanções a navios usados para driblar o embargo ao petróleo russo e mais interceptações no mar. Segundo o governo britânico, ao menos 600 embarcações já foram identificadas e punidas.",
+     "fontes": [
+      {
+       "n": "InfoMoney",
+       "u": "https://www.infomoney.com.br/mundo/lideres-europeus-se-reunem-para-intensificar-acoes-contra-frota-fantasma-da-russia/"
+      },
+      {
+       "n": "IstoÉ Dinheiro",
+       "u": "https://istoedinheiro.com.br/frota-fantasma-russia-reuniao-paris-sancoes"
+      }
+     ]
+    },
     {
      "kicker": "Venezuela",
      "quando": "Ontem",
@@ -563,110 +625,6 @@
        "u": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return"
       }
      ]
-    },
-    {
-     "kicker": "Mercosul",
-     "quando": "Hoje",
-     "titulo": "Lula e Milei participam hoje da cúpula do Mercosul em Montevidéu, sem reunião entre os dois",
-     "resumo": "A reunião vai das 10h10 às 13h, quando o Uruguai passa a presidência do bloco à Argentina; Lula deve ter encontro bilateral apenas com o anfitrião, Yamandú Orsi. O Brasil quer pôr os setores automotivo e de açúcar sob as regras do bloco, e o Itamaraty diz que não houve pedido de encontro com Milei, que apoiou Flávio Bolsonaro na eleição.",
-     "fontes": [
-      {
-       "n": "Terra",
-       "u": "https://www.terra.com.br/noticias/brasil/em-meio-a-racha-diplomatico-lula-e-milei-participam-de-cupula-do-mercosul-hoje,298248f8d171d0ded792cdd9522e2a54waey4fbi.html"
-      },
-      {
-       "n": "Agência Brasil",
-       "u": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-embarca-para-montevideu-nesta-tarde-para-69a-cupula-do-mercosul"
-      },
-      {
-       "n": "Metrópoles",
-       "u": "https://www.metropoles.com/brasil/lula-vai-a-cupula-do-mercosul-sob-tensao-com-milei-e-impasses-para-resolver"
-      },
-      {
-       "n": "Revista Oeste",
-       "u": "https://revistaoeste.com/mundo/lula-vai-ao-uruguai-para-cupula-do-mercosul-em-meio-a-crise-com-milei/"
-      }
-     ]
-    },
-    {
-     "kicker": "Líbano",
-     "quando": "Hoje",
-     "titulo": "Hezbollah convoca novos protestos após governo levar à Justiça caso de explosivos ligado ao grupo",
-     "resumo": "Milhares de apoiadores bloquearam ruas de Beirute por duas noites, inclusive acessos ao aeroporto, depois que 13 pessoas acusadas de transportar explosivos foram enviadas ao Conselho Judicial, cujas sentenças não têm recurso; um soldado morreu atropelado nos distúrbios. O Exército pôs blindados nos principais cruzamentos.",
-     "lados": [
-      {
-       "quem": "Governo",
-       "txt": "O ministro da Justiça, Adel Nasar, diz que a medida é aplicação da lei e que o Estado deve ter o monopólio das armas."
-      },
-      {
-       "quem": "Hezbollah",
-       "txt": "Vê uma ofensiva política em resposta a pressões dos EUA e de Israel e diz que os protestos podem ser só o começo."
-      }
-     ],
-     "fontes": [
-      {
-       "n": "Mundiario",
-       "u": "https://www.mundiario.com/internacional/hezbola-desafia-gobierno-libano-protestas-beirut-juicios-plan-desarme/20261204055315456588.html"
-      },
-      {
-       "n": "Al Jazeera",
-       "u": "https://www.aljazeera.com/news/2026/12/1/protests-erupt-as-lebanon-refers-hezbollah-case-to-judicial-council"
-      },
-      {
-       "n": "Infobae/EFE",
-       "u": "https://www.infobae.com/america/agencias/2026/12/04/viernes-4-de-diciembre-de-2026-0800-gmt/"
-      }
-     ]
-    },
-    {
-     "kicker": "Coreia do Sul",
-     "quando": "Ontem",
-     "titulo": "Suprema Corte confirma cinco anos de prisão para a ex-primeira-dama Kim Keon-hee por receber presentes em troca de favores",
-     "resumo": "A corte rejeitou os recursos da defesa e da promotoria e manteve a pena da segunda instância, ligada a joias, uma bolsa Dior e uma pintura recebidas em troca de nomeações e apoio. Somada a outra condenação, de quatro anos, a pena definitiva passa de nove anos; ela ainda responde a dois processos. O marido, Yoon Suk Yeol, foi afastado da Presidência após a tentativa de impor lei marcial em 2024.",
-     "fontes": [
-      {
-       "n": "The Korea Times",
-       "u": "https://www.koreatimes.co.kr/southkorea/law-crime/20261203/top-court-finalizes-5-year-prison-term-for-ex-first-lady-in-jobs-for-gifts-case"
-      },
-      {
-       "n": "Executive Digest",
-       "u": "https://executivedigest.sapo.pt/supremo-confirma-cinco-anos-de-prisao-para-ex-primeira-dama-sul-coreana/"
-      },
-      {
-       "n": "Xinhua",
-       "u": "https://english.news.cn/20261203/1e9289025c4049edb3cf55e56b598dca/c.html"
-      }
-     ]
-    },
-    {
-     "kicker": "Ucrânia",
-     "quando": "02/12",
-     "titulo": "Otan discute proposta de Polônia e Ucrânia para derrubar mísseis russos ainda sobre território ucraniano",
-     "resumo": "A ideia surgiu depois que três mísseis de cruzeiro russos caíram na Polônia e de ataques que deixaram 24 mortos na Ucrânia. Marco Rubio disse que um país atacado tem o direito de derrubar mísseis e alertou para o risco de a guerra se espalhar; Mark Rutte pediu cautela pelo risco de escalada.",
-     "lados": [
-      {
-       "quem": "A favor",
-       "txt": "Polônia, Lituânia e Ucrânia defendem neutralizar as ameaças antes que cheguem ao território aliado."
-      },
-      {
-       "quem": "Com reservas",
-       "txt": "Alemanha e Suécia preferem concentrar a defesa no território da Otan e citam dificuldades jurídicas."
-      }
-     ],
-     "fontes": [
-      {
-       "n": "Terra (EFE)",
-       "u": "https://www.terra.com.br/noticias/mundo/otan-discute-proposta-de-interceptar-misseis-russos-sobre-territorio-ucraniano,8df48174fd0362f3776c6ddccae73b19xvmfhy5b.html"
-      },
-      {
-       "n": "Exame",
-       "u": "https://exame.com/mundo/na-otan-marco-rubio-alerta-para-risco-crescente-de-a-guerra-na-ucrania-se-espalhar/"
-      },
-      {
-       "n": "CNN Portugal",
-       "u": "https://cnnportugal.iol.pt/aominuto/6207bf6c0cf2cc58e7e276ff"
-      }
-     ]
     }
    ]
   },
@@ -674,21 +632,45 @@
    "id": "esporte",
    "nome": "Esporte",
    "cor": "--esp",
-   "nota": "Final da Copa do Brasil no domingo e última corrida da F1",
+   "nota": "Reta final da F1 e da Copa do Brasil",
    "itens": [
     {
-     "kicker": "Copa do Brasil",
-     "quando": "Ontem",
-     "titulo": "Abel deve repetir o time campeão da Libertadores na final contra o Grêmio; Piquerez está fora",
-     "resumo": "O técnico poupou todos os titulares diante do Coritiba e indicou a escalação com Carlos Miguel, Gustavo Gómez, Arias, Flaco López e Ramón Sosa. A decisão, pela primeira vez em jogo único, é no domingo às 16h, no Mané Garrincha, com ingressos esgotados.",
+     "kicker": "Fórmula 1",
+     "quando": "Hoje",
+     "titulo": "Norris lidera o segundo treino em Abu Dhabi; Bortoleto termina em 11º e Rafael Câmara em 16º",
+     "resumo": "Max Verstappen foi o mais rápido no primeiro treino, em que Bortoleto, da Audi, ficou em 13º e Câmara, da Haas, em 18º. A última corrida da temporada é no domingo, às 10h de Brasília.",
      "fontes": [
+      {
+       "n": "Metrópoles",
+       "u": "https://www.metropoles.com/esportes/f1-norris-lidera-2o-treino-em-abu-dhabi-bortoleto-e-11o-e-camara-16o"
+      },
+      {
+       "n": "F1Mania",
+       "u": "https://www.f1mania.net/f1/f1-bortoleto-encerra-segundo-treino-livre-em-11o-no-gp-de-abu-dhabi/"
+      },
+      {
+       "n": "Tribuna do Sertão",
+       "u": "https://www.tribunadosertao.com.br/esportes/2026/12/04/1036879-bortoleto-fica-em-13o-e-camara-em-18o-no-primeiro-treino-da-f1-em-abu-dhabi"
+      }
+     ]
+    },
+    {
+     "kicker": "Copa do Brasil",
+     "quando": "Hoje",
+     "titulo": "Grêmio chega hoje a Brasília para a final contra o Palmeiras, com o Mané Garrincha perto de lotar",
+     "resumo": "Até quinta-feira, 68,6 mil dos 72 mil ingressos tinham sido emitidos para a decisão de domingo, às 16h. O Grêmio busca o sexto título da competição; o Palmeiras, campeão da Libertadores há uma semana, deve repetir a escalação da final continental, sem Piquerez.",
+     "fontes": [
+      {
+       "n": "Metrópoles",
+       "u": "https://www.metropoles.com/esportes/gremio-chega-a-brasilia-nesta-sexta-feira-para-a-final-da-copa-do-brasil"
+      },
+      {
+       "n": "Jornal de Brasília",
+       "u": "https://jornaldebrasilia.com.br/torcida/gremio-chega-a-brasilia-nesta-sexta-para-disputar-final-da-copa-do-brasil-contra-o-palmeiras/"
+      },
       {
        "n": "CNN Brasil",
        "u": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/abel-ferreira-indica-escalacao-do-palmeiras-para-final-da-copa-do-brasil/"
-      },
-      {
-       "n": "Futebol Interior",
-       "u": "https://www.futebolinterior.com.br/gremio-e-palmeiras-ingressos-esgotados/"
       }
      ]
     },
@@ -709,26 +691,6 @@
       {
        "n": "Conmebol",
        "u": "https://www.conmebol.com/pt-br/noticias-pt-br/brasil-vence-marrocos-e-se-classifica-entre-os-oito-melhores-do-mundial-sub-17/"
-      }
-     ]
-    },
-    {
-     "kicker": "Fórmula 1",
-     "quando": "Hoje",
-     "titulo": "Treinos livres abrem hoje o GP de Abu Dhabi, última etapa da Fórmula 1; Bortoleto briga com Hülkenberg na Audi",
-     "resumo": "Kimi Antonelli e a Mercedes já são campeões; a disputa é pelo terceiro lugar, com George Russell (282 pontos) à frente de Hamilton e Norris. Bortoleto tem 15 pontos, um a mais que o companheiro; a classificação é no sábado e a corrida, no domingo às 10h de Brasília.",
-     "fontes": [
-      {
-       "n": "Lance!",
-       "u": "https://www.lance.com.br/formula-1/formula-1-hoje-horarios-e-onde-assistir-ao-gp-de-abu-dhabi-nesta-sexta-feira-4.html"
-      },
-      {
-       "n": "F1Mania",
-       "u": "https://www.f1mania.net/f1/f1-o-que-esta-em-jogo-no-gp-de-abu-dhabi-veja-as-disputas-da-ultima-corrida-de-2026/"
-      },
-      {
-       "n": "VAVEL Brasil",
-       "u": "https://www.vavel.com/br/motor/2026/12/03/formula1/1281914-gp-de-abu-dhabi-encerra-temporada-2026-da-f1.html"
       }
      ]
     },
@@ -766,8 +728,24 @@
    "id": "saude",
    "nome": "Saúde",
    "cor": "--sau",
-   "nota": "Novo remédio para câncer de pulmão, pele e leptospirose",
+   "nota": "Dengue, câncer de pele e novos remédios",
    "itens": [
+    {
+     "kicker": "Dengue",
+     "quando": "Hoje",
+     "titulo": "Sorocaba confirma a primeira morte por dengue do ano, de um bebê de 1 ano e 6 meses",
+     "resumo": "A confirmação saiu na quinta-feira, mais de um mês após a morte. A cidade tem 104 casos em 2026, contra cerca de 14 mil no ano passado, mas a segunda dose da vacina chegou a apenas 26,9% do público-alvo.",
+     "fontes": [
+      {
+       "n": "Cruzeiro FM",
+       "u": "https://www.cruzeirofm.com.br/2026/12/04/noticias/sorocaba-registra-primeira-morte-por-dengue-em-2026-vitima-e-bebe-de-um-ano-e-seis-meses/"
+      },
+      {
+       "n": "Sorocabanices",
+       "u": "https://sorocabanices.com.br/noticias/sorocaba-e-regiao/sorocaba-confirma-primeira-morte-por-dengue-em-2026-vitima-era-um-bebe-de-1-ano-e-6-meses/"
+      }
+     ]
+    },
     {
      "kicker": "Câncer de pele",
      "quando": "Ontem",
@@ -805,6 +783,22 @@
      ]
     },
     {
+     "kicker": "Anvisa",
+     "quando": "30/11",
+     "titulo": "Anvisa registra a primeira semaglutida sintética com indicação para perda de peso",
+     "resumo": "O produto, da farmacêutica Althaia, também é indicado para diabetes tipo 2 e para a inflamação do fígado ligada à gordura. Preço e data de chegada às farmácias ainda não foram divulgados.",
+     "fontes": [
+      {
+       "n": "Cremerj News",
+       "u": "https://news.cremerj.org.br/2026/12/04/anvisa-aprova-primeira-caneta-de-semaglutida-sintetica-para-emagrecer/"
+      },
+      {
+       "n": "Super Rádio Tupi",
+       "u": "https://www.tupi.fm/saude/anvisa-aprova-primeira-caneta-semaglutida-sintetica-perda-peso/"
+      }
+     ]
+    },
+    {
      "kicker": "Vigilância",
      "quando": "Ontem",
      "titulo": "Atibaia ainda espera exames do Adolfo Lutz para saber se 22 corredores com febre tiveram leptospirose",
@@ -819,30 +813,6 @@
        "u": "https://www.correiobraziliense.com.br/brasil/2026/12/7548264-corrida-na-lama-termina-com-suspeitas-de-leptospirose-em-atibaia-sp.html"
       }
      ]
-    },
-    {
-     "kicker": "Vacinação",
-     "quando": "02/12",
-     "titulo": "SUS passa a oferecer vacina contra HPV sem limite de idade a pessoas com HIV e usuários de PrEP",
-     "resumo": "Nota técnica do Ministério da Saúde retirou o teto de 45 anos para esses grupos, o que amplia o acesso a cerca de 494 mil pessoas com HIV e mais de 20 mil usuários de PrEP acima dessa idade. O esquema é de três doses, nas unidades básicas e nos serviços especializados, e não substitui o rastreamento de câncer.",
-     "fontes": [
-      {
-       "n": "TV Sim Brasil",
-       "u": "https://tvsimbrasil.com.br/brasil/saude/noticia/2026/12/02/sus-libera-vacina-hpv-quem-tem-hiv-apos-45-anos"
-      },
-      {
-       "n": "Agência Brasil",
-       "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/vacinacao-contra-hpv-e-ampliada-para-maiores-de-45-com-hiv"
-      },
-      {
-       "n": "Primeira Hora/Agência Brasil",
-       "u": "https://primeirahora.com.br/vacinacao-contra-hpv-e-ampliada-para-maiores-de-45-com-hiv/"
-      }
-     ],
-     "foto": {
-      "src": "fotos/vacina.jpg",
-      "credito": "Tomaz Silva/Agência Brasil (arquivo)"
-     }
     }
    ]
   },
@@ -850,8 +820,44 @@
    "id": "educacao",
    "nome": "Educação",
    "cor": "--edu",
-   "nota": "Selo Alfabetização, educação cidadã e merenda",
+   "nota": "Enamed, currículo no DF e prazos do Enem",
    "itens": [
+    {
+     "kicker": "Medicina",
+     "quando": "Hoje",
+     "titulo": "Inep divulga hoje os resultados individuais e o gabarito definitivo do Enamed 2026",
+     "resumo": "A prova de 13 de setembro teve 152,9 mil inscritos, alta de mais de 58%, com a inclusão de estudantes do 4º ano, que recebem o boletim a partir de 12 de janeiro. Os conceitos dos cursos no Enade saem a partir de 14 de dezembro.",
+     "foto": {
+      "src": "fotos/enamed.jpg",
+      "credito": "Marcelo Camargo/Agência Brasil (arquivo)"
+     },
+     "fontes": [
+      {
+       "n": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/enamed-2026-resultados-individuais-serao-divulgados-nesta-sexta"
+      },
+      {
+       "n": "Inep",
+       "u": "https://www.gov.br/inep/pt-br"
+      }
+     ]
+    },
+    {
+     "kicker": "Distrito Federal",
+     "quando": "Ontem",
+     "titulo": "Professores protestam contra proposta que reduz aulas de educação física, artes e filosofia no DF",
+     "resumo": "A Secretaria de Educação quer mais espaço para português e matemática nos anos finais do fundamental e no ensino médio e diz que nenhuma disciplina será eliminada. O Conselho de Educação adiou a decisão, que deve voltar à pauta em 15 a 30 dias.",
+     "fontes": [
+      {
+       "n": "Agência Brasil (via Corumbá Online)",
+       "u": "https://www.corumbaonline.com.br/news/professores-fazem-ato-em-brasilia-contra-reducao-de-disciplinas/"
+      },
+      {
+       "n": "Agência Tocantins",
+       "u": "https://www.agenciatocantins.com.br/noticia/113727/professores-fazem-ato-em-brasilia-contra-reducao-de-disciplinas"
+      }
+     ]
+    },
     {
      "kicker": "Alfabetização",
      "quando": "Hoje",
@@ -885,30 +891,6 @@
      ]
     },
     {
-     "kicker": "Alimentação escolar",
-     "quando": "02/12",
-     "titulo": "Comissão do Senado aprova em primeiro turno a proibição de ultraprocessados nas escolas",
-     "resumo": "O projeto vale para escolas públicas e privadas da educação básica e veta também propaganda desses produtos no ambiente escolar; em creches com crianças de até 2 anos, ficam proibidos alimentos com açúcar, inclusive sucos. O texto ainda passa por turno suplementar na comissão antes de seguir para a Câmara.",
-     "fontes": [
-      {
-       "n": "O Povo",
-       "u": "https://opovo.com.br/noticias/brasil/2026/12/02/senado-aprova-projeto-que-proibe-ultraprocessados-nas-escolas-de-todo-o-brasil.html"
-      }
-     ]
-    },
-    {
-     "kicker": "Escolas",
-     "quando": "02/12",
-     "titulo": "Surto de sarna em escolas leva Divinópolis (MG) a pedir ao MEC para antecipar o fim do ano letivo",
-     "resumo": "A prefeitura confirmou 15 casos de escabiose na rede municipal e investiga dezenas de suspeitos; decretou emergência em saúde pública, suspendeu aulas em ao menos duas escolas e fez dedetização. Se não puder encerrar o ano antes de 18 de dezembro, propõe trocar as aulas presenciais por atividades a distância.",
-     "fontes": [
-      {
-       "n": "O Tempo",
-       "u": "https://www.otempo.com.br/cidades/2026/12/2/com-surto-de-sarna-em-escolas-cidade-mineira-quer-antecipar-ferias-para-alunos"
-      }
-     ]
-    },
-    {
      "kicker": "Enem",
      "quando": "27/11",
      "titulo": "Reaplicação do Enem será em 15 e 16 de dezembro para quem teve o pedido aceito; notas saem em 18 de janeiro",
@@ -926,11 +908,7 @@
        "n": "Correio Braziliense",
        "u": "https://www.correiobraziliense.com.br/cbradar/reaplicacao-do-enem-2026-sera-na-terca-e-na-quarta-15-e-16-de-dezembro-so-para-quem-teve-o-pedido-aceito-o-resultado-individual-sai-em-18-de-janeiro/"
       }
-     ],
-     "foto": {
-      "src": "fotos/enamed.jpg",
-      "credito": "Marcelo Camargo/Agência Brasil (arquivo)"
-     }
+     ]
     }
    ]
   },
@@ -938,49 +916,25 @@
    "id": "ciencia",
    "nome": "Ciência e tecnologia",
    "cor": "--cie",
-   "nota": "Receita da OpenAI, chips da Nvidia e criptografia",
+   "nota": "Chips nos EUA, criptografia e inteligência artificial",
    "itens": [
     {
-     "kicker": "Inteligência artificial",
+     "kicker": "Semicondutores",
      "quando": "Hoje",
-     "titulo": "OpenAI fica quase 20% abaixo da própria meta de receita, segundo o Wall Street Journal",
-     "resumo": "A empresa teria terminado novembro com ritmo de receita anual de cerca de US$ 50 bilhões, praticamente igual ao de dois meses antes. A notícia derrubou ações de empresas ligadas à infraestrutura de IA, como a SoftBank, que caiu 7% em Tóquio.",
+     "titulo": "Trump visita no Arizona as obras da nova fase da fábrica da TSMC que produz chips para a Nvidia",
+     "resumo": "A visita ocorre depois de uma semana em que o presidente da Nvidia, Jensen Huang, foi questionado no Senado sobre o desvio de chips para a China. A TSMC prometeu US$ 265 bilhões em investimentos nos EUA, e a Casa Branca fala em mais de 12 mil empregos na construção.",
      "fontes": [
       {
-       "n": "Executive Digest",
-       "u": "https://executivedigest.sapo.pt/bolsas-europeias-em-baixa-preocupadas-com-setor-da-ia/"
+       "n": "Boston Globe/AP",
+       "u": "https://www.bostonglobe.com/2026/12/04/nation/trump-arizona-vitsi/"
       },
       {
-       "n": "Times Brasil",
-       "u": "https://timesbrasil.com.br/mundo/bolsas-asiaticas-revertem-ganhos-e-fecham-em-queda-com-tombo-do-bitcoin-e-temores-sobre-ia/"
+       "n": "Forbes Portugal",
+       "u": "https://www.forbespt.com/trump-inaugura-fabrica-que-produz-chips-para-a-nvidia-depois-do-regresso-de-jensen-huang/"
       },
-      {
-       "n": "Seeking Alpha",
-       "u": "https://seekingalpha.com/news/4679421-openai-falls-short-of-internal-revenue-targets-as-year-end-push-intensifies-wsj-reports"
-      }
-     ]
-    },
-    {
-     "kicker": "Tecnologia",
-     "quando": "Ontem",
-     "titulo": "Jensen Huang reconhece no Senado dos EUA que chips da Nvidia podem ter sido desviados para a China",
-     "resumo": "Na audiência, o presidente da Nvidia disse não acreditar que a Megaspeed, empresa ligada a uma suposta espiã chinesa, repassasse chips de IA ao país, mas admitiu desvios apesar das restrições; parlamentares dos dois partidos cobram explicações. As ações de fabricantes de chips caíram na Ásia nesta sexta.",
-     "fontes": [
       {
        "n": "Executive Digest",
-       "u": "https://executivedigest.sapo.pt/bolsas-europeias-em-baixa-preocupadas-com-setor-da-ia/"
-      },
-      {
-       "n": "UPI/Yahoo",
-       "u": "https://www.yahoo.com/news/politics/articles/nvidia-ceo-jensen-huang-testifies-150632444.html"
-      },
-      {
-       "n": "Infobae/EFE",
-       "u": "https://www.infobae.com/america/agencias/2026/12/03/jensen-huang-comparece-en-el-senado-para-dar-mas-explicaciones-sobre-la-crisis-de-nvidia/"
-      },
-      {
-       "n": "Terra",
-       "u": "https://www.terra.com.br/economia/wall-street-abre-em-baixa-com-expectativa-por-audiencia-do-ceo-da-nvidia-no-senado,419a18f80af5cd035a0e3a1d76d2da94lejzz12c.html"
+       "u": "https://executivedigest.sapo.pt/governo-dos-eua-podera-entrar-no-capital-da-nvidia-trump-inaugura-fabrica-de-chips-para-empresa-em-plena-polemica-com-jensen-huang/"
       }
      ]
     },
@@ -1011,6 +965,26 @@
       {
        "n": "Olhar Digital",
        "u": "https://olhardigital.com.br/2026/12/03/seguranca/computadores-quanticos-e-ia-pressionam-sistemas-de-criptografia-atuais"
+      }
+     ]
+    },
+    {
+     "kicker": "Inteligência artificial",
+     "quando": "Hoje",
+     "titulo": "OpenAI fica quase 20% abaixo da própria meta de receita, segundo o Wall Street Journal",
+     "resumo": "A empresa teria terminado novembro com ritmo de receita anual de cerca de US$ 50 bilhões, praticamente igual ao de dois meses antes. A notícia derrubou ações de empresas ligadas à infraestrutura de IA, como a SoftBank, que caiu 7% em Tóquio.",
+     "fontes": [
+      {
+       "n": "Executive Digest",
+       "u": "https://executivedigest.sapo.pt/bolsas-europeias-em-baixa-preocupadas-com-setor-da-ia/"
+      },
+      {
+       "n": "Times Brasil",
+       "u": "https://timesbrasil.com.br/mundo/bolsas-asiaticas-revertem-ganhos-e-fecham-em-queda-com-tombo-do-bitcoin-e-temores-sobre-ia/"
+      },
+      {
+       "n": "Seeking Alpha",
+       "u": "https://seekingalpha.com/news/4679421-openai-falls-short-of-internal-revenue-targets-as-year-end-push-intensifies-wsj-reports"
       }
      ]
     },
@@ -1056,21 +1030,57 @@
    "id": "cultura",
    "nome": "Cultura e entretenimento",
    "cor": "--cul",
-   "nota": "CCXP26, Festival de Havana e estreias",
+   "nota": "CCXP26, temporada de prêmios e Monet",
    "itens": [
     {
-     "kicker": "Eventos",
+     "kicker": "CCXP26",
      "quando": "Hoje",
-     "titulo": "CCXP26 tem hoje Christopher Lloyd e reencontro do elenco de O Senhor dos Anéis",
-     "resumo": "No segundo dia, o ator de De Volta para o Futuro faz sua primeira visita ao Brasil, às 18h, e Elijah Wood, Dominic Monaghan, Billy Boyd e John Rhys-Davies celebram os 25 anos do primeiro filme às 20h. O sábado, já esgotado, tem Alok, Jake Gyllenhaal, Sylvester Stallone e Samuel L. Jackson; o evento vai até domingo no São Paulo Expo.",
+     "titulo": "CCXP26 reúne hoje elenco de O Senhor dos Anéis, Christopher Lloyd e painel do novo Aranhaverso",
+     "resumo": "Elijah Wood, Billy Boyd, Dominic Monaghan e John Rhys-Davies celebram os 25 anos do primeiro filme a partir das 20h. A programação inclui painel da Sony sobre Jumanji e Homem-Aranha: Além do Aranhaverso e o filme sobre Paula e Hortência; o sábado está esgotado.",
      "fontes": [
       {
-       "n": "Foyer",
-       "u": "https://foyer.digital/post-ccxp26-guia-convidados-paineis.html"
+       "n": "TMC",
+       "u": "https://tmc.com.br/entretenimento/ccxp26-sexta-04-fellowship-forever-chespirito-paula-hortencia/"
+      },
+      {
+       "n": "Conexão Pop",
+       "u": "https://conexaopop.com.br/ccxp26-celebra-25-anos-de-o-senhor-dos-aneis-com-encontro-especial-do-elenco-confira-programacao-e-os-horarios-desta-sexta-feira-4/"
       },
       {
        "n": "Terra",
-       "u": "https://www.terra.com.br/diversao/entre-telas/ccxp/ccxp-2026-abre-nesta-quinta-feira-com-foco-na-marvel-e-presenca-de-elijah-wood,48589243fb1f84cbe645258810650f086wv52wx6.html"
+       "u": "https://www.terra.com.br/diversao/entre-telas/ccxp/ccxp-2026-ator-de-de-volta-para-o-futuro-e-outros-artistas-se-encontram-nesta-sexta,0932b08e1941df664e7aa6fe4132dc8depx1fbu0.html"
+      }
+     ]
+    },
+    {
+     "kicker": "Prêmios",
+     "quando": "Hoje",
+     "titulo": "Critics Choice anuncia indicados nesta noite, com A Odisseia, de Christopher Nolan, como favorito",
+     "resumo": "O filme já liderava as pré-indicações técnicas, com 11 menções, e analistas preveem que pode bater o recorde de indicações da premiação. O anúncio está previsto para as 22h de Brasília.",
+     "fontes": [
+      {
+       "n": "EFE",
+       "u": "https://unitel.bo/noticias/agencias/temas-del-dia-de-efe-internacional-del-viernes-4-de-diciembre-de-2026-1200-gmt-AE25301573"
+      },
+      {
+       "n": "Omelete",
+       "u": "https://www.omelete.com.br/filmes/critics-choice-awards-2027-pre-indicados-a-odisseia-na-frente-veja-lista"
+      },
+      {
+       "n": "Variety",
+       "u": "https://variety.com/2026/film/awards/critics-choice-awards-predictions-2027-odyssey-la-bola-negra-1236964975/"
+      }
+     ]
+    },
+    {
+     "kicker": "Artes visuais",
+     "quando": "Hoje",
+     "titulo": "Homenagens pelo mundo marcam os cem anos da morte do pintor impressionista Claude Monet",
+     "resumo": "O artista francês morreu em 5 de dezembro de 1926, em Giverny, e o centenário é lembrado com exposições e eventos. Em Miami, a Art Basel abre até domingo com debates sobre o efeito da inteligência artificial no mercado de arte.",
+     "fontes": [
+      {
+       "n": "EFE",
+       "u": "https://unitel.bo/noticias/agencias/temas-del-dia-de-efe-internacional-del-viernes-4-de-diciembre-de-2026-1200-gmt-AE25301573"
       }
      ]
     },
@@ -1103,42 +1113,6 @@
       {
        "n": "Paraná Shop",
        "u": "https://www.paranashop.com.br/post/estreias-semana-cinemas-noite-ainda-infeliz-13-filmes-03-12"
-      }
-     ]
-    },
-    {
-     "kicker": "Luto",
-     "quando": "02/12",
-     "titulo": "Morre o ator americano Chi McBride, de Havaí 5-0 e Boston Public, aos 65 anos",
-     "resumo": "A morte foi confirmada pelo filho, Courtney McBride; a família disse que foi inesperada e não informou a causa. Em mais de 30 anos de carreira, ele também atuou em Um Toque de Vida e em filmes como Eu, Robô e O Terminal.",
-     "fontes": [
-      {
-       "n": "Sou Mais Pop",
-       "u": "https://soumaispop.com.br/2026/12/02/morre-chi-mcbride-aos-65-anos/"
-      },
-      {
-       "n": "IstoÉ",
-       "u": "https://istoe.com.br/morre-chi-mcbride-ator-hawaii-five-0-65-anos-2"
-      }
-     ]
-    },
-    {
-     "kicker": "Música",
-     "quando": "02/12",
-     "titulo": "MC Ryan SP é o artista mais ouvido do Brasil no Spotify em 2026; Bad Bunny lidera no mundo pelo 5º ano",
-     "resumo": "A retrospectiva da plataforma mostra o funk com cinco dos dez artistas mais tocados no país; a música do ano é \"Eu Te Seguro - Ao Vivo\", de Panda, e Henrique & Juliano mantêm o álbum mais ouvido. Anitta, Marília Mendonça e Ana Castela lideram entre as mulheres, nenhuma delas no top 10 geral.",
-     "fontes": [
-      {
-       "n": "Exame",
-       "u": "https://exame.com/pop/spotify-divulga-wrapped-2026-com-os-mais-ouvidos-do-ano-veja-ranking-completo/"
-      },
-      {
-       "n": "NSC Total",
-       "u": "https://www.nsctotal.com.br/entretenimento/spotify-wrapped-2026-os-albuns-as-musicas-e-os-artistas-mais-escutados-no-brasil-e-no-mundo"
-      },
-      {
-       "n": "GC Mais",
-       "u": "https://gcmais.com.br/noticias/2026/12/02/marilia-mendonca-supera-ana-castela-e-e-a-segunda-mulher-mais-ouvida-no-spotify-em-2026"
       }
      ]
     }
