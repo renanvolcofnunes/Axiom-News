@@ -1,21 +1,15 @@
 {
  "data": "Sábado, 5 de dezembro de 2026",
- "edicao": "Edição do meio-dia",
- "atualizado": "05/12/2026 · 12h45 (Brasília)",
- "proxima": "Próxima atualização: 19h",
- "mercado_hora": "Cotações de 10h39",
- "fontes": 85,
+ "edicao": "Edição da noite",
+ "atualizado": "05/12/2026 · 19h05 (Brasília)",
+ "proxima": "Próxima atualização: amanhã, 7h",
+ "mercado_hora": "Cotações de 18h30",
+ "fontes": 87,
  "mercado": [
   {
-   "nome": "Bitcoin · 9h42 (Binance)",
-   "valor": "US$ 43.926",
-   "var": "-14,31% em 24h",
-   "dir": "down"
-  },
-  {
-   "nome": "Ether · 10h39",
-   "valor": "US$ 1.371",
-   "var": "-12,49% em 24h",
+   "nome": "Bitcoin · 18h30",
+   "valor": "US$ 43.560",
+   "var": "-9,8% em 24h (mínima perto de US$ 41 mil)",
    "dir": "down"
   },
   {
@@ -31,6 +25,12 @@
    "dir": "up"
   },
   {
+   "nome": "Tesouro Prefixado 2032 · sexta",
+   "valor": "14,52% a.a.",
+   "var": "+0,22 ponto ante quinta",
+   "dir": "up"
+  },
+  {
    "nome": "Selic · em vigor",
    "valor": "13,75% a.a.",
    "var": "Copom decide em 9/12",
@@ -39,18 +39,8 @@
  ],
  "agenda": [
   {
-   "hora": "Sáb 05/12 · 16h",
-   "txt": "Execução de Nidal Hasan, autor do massacre de Fort Hood, prevista para as 13h locais no Texas",
-   "cat": "mundo"
-  },
-  {
-   "hora": "Sáb 05/12 · 18h",
-   "txt": "Trem do Samba sai da Central do Brasil rumo a Oswaldo Cruz; Samuel L. Jackson mantém painel na CCXP26, sem Stallone",
-   "cat": "cultura"
-  },
-  {
    "hora": "Dom 06/12 · 10h",
-   "txt": "GP de Abu Dhabi, última corrida da F1 no ano, com Hadjar na pole",
+   "txt": "GP de Abu Dhabi, última corrida da F1 no ano, com Hadjar na pole e Bortoleto em 16º",
    "cat": "esporte"
   },
   {
@@ -59,14 +49,24 @@
    "cat": "esporte"
   },
   {
+   "hora": "Dom 06/12",
+   "txt": "Último dia da CCXP26, com anúncio de Avenida Brasil 2 e painel da série de Harry Potter; Gâmbia divulga resultado oficial da eleição",
+   "cat": "cultura"
+  },
+  {
    "hora": "Seg 07/12",
-   "txt": "Governo deve apresentar o novo pacote fiscal; Globo de Ouro anuncia indicados; Brasil x Itália nas quartas do Mundial Sub-17",
+   "txt": "Governo deve protocolar no Senado a PEC do ajuste fiscal; BC divulga o boletim Focus",
    "cat": "economia"
   },
   {
    "hora": "Qua 09/12",
    "txt": "Copom e Fed decidem juros; até 15/12, STF julga no plenário virtual a Lei da Dosimetria e o recurso do PSD sobre a eleição no Rio",
    "cat": "economia"
+  },
+  {
+   "hora": "Sex 11/12",
+   "txt": "Sorteio dos grupos da Copa do Mundo Feminina de 2027, no Museu de Arte Moderna do Rio",
+   "cat": "esporte"
   }
  ],
  "acervo": [
@@ -162,45 +162,45 @@
   }
  ],
  "manchete": {
-  "kicker": "Criptomoedas",
-  "titulo": "Bitcoin desaba até 20% em dois dias e vai abaixo de US$ 44 mil com temor sobre segurança da criptografia",
-  "resumo": "A moeda digital chegou perto de US$ 42 mil e era negociada a cerca de US$ 43,9 mil na manhã deste sábado, queda de 14% em 24 horas e 65% abaixo do recorde de outubro de 2025. Liquidações de apostas alavancadas passaram de US$ 3,6 bilhões em um dia, segundo a CoinGlass, e outras criptomoedas, como ether e solana, também recuaram mais de 12%.",
-  "entenda": "A sequência de quedas começou na quarta-feira (2), quando a Agência de Segurança Nacional dos EUA (NSA) pediu que empresas migrem \"imediatamente\" para a criptografia pós-quântica, padrão pensado para resistir a computadores quânticos; Apple, OpenAI, Anthropic e outras grandes empresas de tecnologia apoiaram o apelo, citando avanços recentes da inteligência artificial em pesquisa de segurança. Não há demonstração pública de que a criptografia do bitcoin tenha sido quebrada, e executivos de corretoras afirmam que a queda é movida sobretudo pelo medo. Pesaram também a saída de US$ 715,6 milhões dos ETFs de bitcoin na quinta, a venda forçada de posições alavancadas e a queda das ações de tecnologia na sexta. O Standard Chartered cortou sua projeção para o fim de 2026 de US$ 100 mil para US$ 60 mil, e desenvolvedores do bitcoin discutem propostas de assinaturas resistentes à computação quântica até o fim de janeiro. O índice de medo e ganância do mercado cripto chegou a 2, numa escala de 0 a 100.",
+  "kicker": "Criptografia e criptomoedas",
+  "titulo": "Anthropic e OpenAI dizem que falhas de criptografia achadas por IA não são ameaça imediata; bitcoin segue perto de US$ 43 mil",
+  "resumo": "Em declaração conjunta neste sábado, as duas empresas afirmaram que modelos ainda não lançados encontraram fraquezas matemáticas antigas em parte da criptografia da internet, mas que os padrões pós-quânticos do NIST não são afetados. O bitcoin, que chegou perto de US$ 41 mil, era negociado a cerca de US$ 43,5 mil no fim da tarde, ainda em queda de quase 10% em 24 horas.",
+  "entenda": "A sequência de quedas começou na quarta-feira (2), quando a Agência de Segurança Nacional dos EUA (NSA) pediu que empresas migrem \"imediatamente\" para a criptografia pós-quântica, apoio que Apple, OpenAI, Anthropic e outras empresas de tecnologia deram citando avanços recentes da inteligência artificial em pesquisa de segurança. Na nota deste sábado, Anthropic e OpenAI disseram ter avisado o governo americano sobre as descobertas, mas não informaram quais algoritmos têm as fraquezas nem se as assinaturas digitais usadas pelo bitcoin estão entre eles; as duas anteciparam para o primeiro semestre de 2027 a migração dos próprios sistemas. Não há demonstração pública de que a criptografia do bitcoin tenha sido quebrada. Mesmo assim, corretoras passaram a transferir moedas para endereços considerados mais protegidos, e a semana somou liquidações de apostas alavancadas acima de US$ 4 bilhões e resgates de US$ 716 milhões em fundos de bitcoin na quinta. O Standard Chartered cortou sua projeção para o fim de 2026 de US$ 100 mil para US$ 60 mil.",
   "fatos": [
-   "Na semana, o bitcoin acumula perda de cerca de 26%, maior que a da semana do colapso da corretora FTX, em 2022, segundo levantamento citado pelo Brasil 247",
-   "O valor de mercado de todas as criptomoedas ficou abaixo de US$ 2 trilhões pela primeira vez desde setembro de 2024, segundo a CoinGecko",
-   "Como o mercado cripto funciona sem pausa, o sábado concentra a reação; a bolsa brasileira e o câmbio só voltam a operar na segunda-feira"
+   "Na semana, o bitcoin acumula perda de cerca de 25% e precisaria subir mais de 180% para voltar ao recorde de outubro de 2025",
+   "A Binance começou a mover reservas para endereços cujas chaves públicas nunca apareceram na rede e criou um fundo de US$ 10 milhões para a transição pós-quântica; a River transfere cerca de 32 mil bitcoins",
+   "O mercado cripto funciona sem pausa; a bolsa brasileira e o câmbio só voltam a operar na segunda-feira, dia em que o governo deve apresentar a PEC do ajuste fiscal"
   ],
   "fontes": [
    {
-    "n": "InfoMoney",
-    "u": "https://www.infomoney.com.br/mercados/slug-bitcoin-cai-14-por-cento-24-horas-maxima-historica/",
+    "n": "The Block",
+    "u": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
+    "d": "declaração e corretoras"
+   },
+   {
+    "n": "Bitcoin Magazine",
+    "u": "https://bitcoinmagazine.com/news/anthropic-openai-encryption-no-threat",
+    "d": "sem ameaça imediata"
+   },
+   {
+    "n": "The Hacker News",
+    "u": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+    "d": "falhas na criptografia"
+   },
+   {
+    "n": "SpaceMoney",
+    "u": "https://www.spacemoney.com.br/investimentos/bitcoin-hoje/bitcoin-recupera-us-44-6-mil-alerta-criptografico",
     "d": "cotação deste sábado"
    },
    {
-    "n": "Investing.com",
-    "u": "https://br.investing.com/news/cryptocurrency-news/bitcoin-abaixo-de-us-45-mil-com-temores-de-seguranca-abalando-confianca-institucional-2146128",
-    "d": "ETFs e liquidações"
+    "n": "Seu Dinheiro",
+    "u": "https://www.seudinheiro.com/2026/bolsa-dolar/bitcoin-btc-derrete-mais-15-se-aproxima-dos-us-40-mil-e-liquidacoes-superam-os-us-4-bilhoes-mlim/",
+    "d": "liquidações e ETFs"
    },
    {
-    "n": "BPMoney",
-    "u": "https://bpmoney.com.br/mercado/cripto/bitcoin-cai-15-us-43-mil-liquidacoes-4-bilhoes/",
-    "d": "queda de outras criptos"
-   },
-   {
-    "n": "CNN Brasil",
-    "u": "https://www.cnnbrasil.com.br/economia/money/tecnologia/valor-de-mercado-das-criptomoedas-despenca-para-menos-de-us2-tri/",
-    "d": "valor de mercado"
-   },
-   {
-    "n": "Terra",
-    "u": "https://www.terra.com.br/byte/a-nsa-pede-para-migrar-imediatamente-para-uma-criptografia-pos-quantica-apple-openai-anthropic-e-outras-gigantes-da-tecnologia-concordam,d540ef9a42e42832f978d13e5b23c2c4lnfvpjtl.html",
-    "d": "alerta da NSA"
-   },
-   {
-    "n": "Brasil 247",
-    "u": "https://www.brasil247.com/mundo/bitcoin-cai-ate-20-em-um-dia-e-acumula-perda-maior-que-na-semana-do-colapso-da-ftx",
-    "d": "perda na semana"
+    "n": "Economic News Brasil",
+    "u": "https://economicnewsbrasil.com.br/2026/12/05/queda-do-bitcoin-recuperacao-recorde/",
+    "d": "distância do recorde"
    }
   ]
  },
@@ -361,53 +361,53 @@
    "id": "economia",
    "nome": "Economia",
    "cor": "--eco",
-   "nota": "Tombo das criptomoedas e pacote fiscal na segunda",
+   "nota": "PEC fiscal na segunda e bitcoin ainda em baixa",
    "itens": [
     {
      "kicker": "Contas públicas",
-     "quando": "Ontem",
-     "titulo": "Governo adia para segunda-feira o novo pacote fiscal; Lula barra mudança nos pisos de saúde e educação",
-     "resumo": "O anúncio, previsto para hoje, foi remarcado para o início da semana, segundo o presidente da Câmara, Hugo Motta, para a equipe econômica concluir os textos. O pacote, de R$ 50 bilhões a R$ 80 bilhões segundo estimativas de quem participa das negociações, deve mexer em emendas parlamentares e precatórios e criar travas de gastos para períodos de dívida alta.",
+     "quando": "Hoje",
+     "titulo": "Lula dá aval à PEC do ajuste fiscal, que deve ser protocolada no Senado na segunda; meta é aprovar antes do Orçamento, em 17/12",
+     "resumo": "O texto prevê corte de emendas parlamentares, travas para gastos obrigatórios como os da Previdência quando a dívida pública subir e mudanças no pagamento de precatórios; o Planalto diz que os pisos de saúde e educação e os benefícios sociais ficam de fora. O relator deve ser o senador Camilo Santana (PT-CE), escolhido para a Casa Civil, e as medidas são preparadas com Luiz Carlos Trabuco, futuro ministro da Fazenda. Como é emenda constitucional, precisa de 49 votos em dois turnos no Senado antes de seguir para a Câmara.",
      "foto": {
       "src": "fotos/real.jpg",
       "credito": "José Cruz/Agência Brasil (arquivo)"
      },
      "fontes": [
       {
+       "n": "Rádio Pampa (CNN)",
+       "u": "https://www.radiopampa.com.br/lula-da-aval-a-pec-de-ajuste-fiscal-texto-sera-apresentado-nesta-segunda-feira/"
+      },
+      {
+       "n": "O Povo",
+       "u": "https://www.opovo.com.br/noticias/politica/2026/12/05/lula-negocia-ministerios-stf-julga-dosimetria-fachin-cobra-pf-resumo-da-semana-em-brasilia.html"
+      },
+      {
+       "n": "Tribuna do Sertão",
+       "u": "https://www.tribunadosertao.com.br/financas/2026/12/04/1037058-alcolumbre-defendeu-em-reuniao-com-lula-que-novo-pacote-fiscal-comece-pelo-senado-dizem-aliados"
+      },
+      {
        "n": "Brasil em Folhas",
-       "u": "https://brasilemfolhas.com.br/2026/12/governo-anuncia-novo-pacote-fiscal-na-proxima-segunda-feira/"
-      },
-      {
-       "n": "SBT News",
-       "u": "https://sbtnews.sbt.com.br/noticia/economia/governo-deve-anunciar-novo-ajuste-fiscal-nesta-sexta"
-      },
-      {
-       "n": "WSCOM",
-       "u": "https://wscom.com.br/destaque/destaque-em-alta/2026/12/04/governo-ajuste-fiscal-70-bilhoes-corte-emendas-precatorios/"
-      },
-      {
-       "n": "Plantão Brasil",
-       "u": "https://www.plantaobrasil.net/noticias/167171-governo-lula-prepara-anuncio-de-novo-pacote-fiscal-para-a-proxima-segunda-feira"
+       "u": "https://brasilemfolhas.com.br/2026/12/governo-lula-envia-novo-pacote-fiscal-ao-senado-na-segunda-feira/"
       }
      ]
     },
     {
      "kicker": "Criptomoedas",
      "quando": "Hoje",
-     "titulo": "Fundos de bitcoin têm saída de US$ 716 milhões, e Standard Chartered corta projeção para US$ 60 mil",
-     "resumo": "Os ETFs de bitcoin à vista nos EUA tiveram resgates líquidos na quinta, liderados pelos fundos da BlackRock e da Fidelity. O banco britânico reduziu a estimativa para o fim de 2026 de US$ 100 mil para US$ 60 mil, citando riscos ligados à IA e à computação quântica; a japonesa Metaplanet passou a admitir vender até 15% de suas reservas.",
+     "titulo": "Bitcoin cai até perto de US$ 41 mil, ensaia alta após nota de Anthropic e OpenAI e termina o sábado em baixa",
+     "resumo": "A moeda chegou a cerca de US$ 41 mil, subiu a US$ 44,6 mil depois da declaração das empresas de IA e voltou a US$ 43,5 mil no fim da tarde, segundo o The Block. Ether e solana recuaram de 12% a 14% em 24 horas; as liquidações em contratos futuros passaram de US$ 4 bilhões, segundo a CoinGlass.",
      "fontes": [
       {
-       "n": "InfoMoney",
-       "u": "https://www.infomoney.com.br/mercados/slug-bitcoin-cai-14-por-cento-24-horas-maxima-historica/"
+       "n": "SpaceMoney",
+       "u": "https://www.spacemoney.com.br/investimentos/bitcoin-hoje/bitcoin-recupera-us-44-6-mil-alerta-criptografico"
       },
       {
-       "n": "Investing.com",
-       "u": "https://br.investing.com/news/cryptocurrency-news/bitcoin-abaixo-de-us-45-mil-com-temores-de-seguranca-abalando-confianca-institucional-2146128"
+       "n": "The Block",
+       "u": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786"
       },
       {
-       "n": "BPMoney",
-       "u": "https://bpmoney.com.br/mercado/cripto/bitcoin-cai-15-us-43-mil-liquidacoes-4-bilhoes/"
+       "n": "Seu Dinheiro",
+       "u": "https://www.seudinheiro.com/2026/bolsa-dolar/bitcoin-btc-derrete-mais-15-se-aproxima-dos-us-40-mil-e-liquidacoes-superam-os-us-4-bilhoes-mlim/"
       }
      ]
     },
@@ -415,7 +415,7 @@
      "kicker": "Mercado",
      "quando": "Ontem",
      "titulo": "Dólar fecha a semana com alta de 3,5%, e Ibovespa acumula queda de 3,56% com o pacote fiscal adiado",
-     "resumo": "Na sexta, a moeda subiu pelo quinto pregão seguido e terminou a R$ 5,708, enquanto a bolsa caiu 0,25%, para 170,3 mil pontos, na quarta baixa consecutiva. Em Nova York, a Nasdaq recuou 2,37%, puxada pela queda de quase 8% da Nvidia.",
+     "resumo": "Na sexta, a moeda subiu pelo quinto pregão seguido e terminou a R$ 5,708, enquanto a bolsa caiu 0,25%, para 170,3 mil pontos, na quarta baixa consecutiva. Os juros dos títulos do Tesouro também subiram, e os prefixados voltaram a pagar mais de 14% ao ano, devolvendo parte do alívio que se seguiu ao anúncio de Trabuco para a Fazenda.",
      "fontes": [
       {
        "n": "Agência Brasil",
@@ -428,6 +428,10 @@
       {
        "n": "JA News",
        "u": "https://jornaldearuja.com/dolar-encerra-semana-em-alta-e-ibovespa-registra-quarta-queda-consecutiva/"
+      },
+      {
+       "n": "InfoMoney",
+       "u": "https://infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-04122026"
       }
      ]
     },
@@ -450,31 +454,6 @@
        "u": "https://www.seudinheiro.com/2026/bolsa-dolar/wall-street-4-12-26-lils/"
       }
      ]
-    },
-    {
-     "kicker": "Loterias",
-     "quando": "Hoje",
-     "titulo": "Mega-Sena acumula de novo, e prêmio do próximo concurso vai a R$ 130 milhões",
-     "resumo": "Ninguém acertou as seis dezenas no último sorteio, e o concurso 3095 tem prêmio estimado em R$ 130 milhões. Os veículos divergem sobre o dia do sorteio neste fim de semana; o horário oficial e o prazo das apostas são informados pelas Loterias Caixa.",
-     "foto": {
-      "src": "fotos/megasena.jpg",
-      "credito": "Marcelo Camargo/Agência Brasil (arquivo)"
-     },
-     "destaque": false,
-     "fontes": [
-      {
-       "n": "Agência Brasil",
-       "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-sena-acumula-para-r-130-milhoes-confira-os-numeros-sorteados"
-      },
-      {
-       "n": "Jovem Pan",
-       "u": "https://jovempan.com.br/brasil/mega-sena-ninguem-acerta-seis-dezenas-e-premio-vai-a-r-130-milhoes/"
-      },
-      {
-       "n": "GC Mais",
-       "u": "https://gcmais.com.br/noticias/2026/12/05/mega-sena-tem-sorteio-neste-sabado-05-12-veja-quando-sai-o-resultado-do-concurso-3095"
-      }
-     ]
     }
    ]
   },
@@ -482,33 +461,33 @@
    "id": "brasil",
    "nome": "Brasil",
    "cor": "--bra",
-   "nota": "Temporais em SP e violência policial em debate",
+   "nota": "Domingo de temporais e violência policial em debate",
    "itens": [
     {
      "kicker": "Clima",
      "quando": "Hoje",
-     "titulo": "Fim de semana tem alerta de temporais em várias regiões, com risco maior em São Paulo e no sul de Minas",
-     "resumo": "A Defesa Civil de São Paulo mantém alerta até domingo para chuva forte, raios, rajadas de vento e granizo, com atenção para a Grande São Paulo, Campinas, Ribeirão Preto, Vale do Paraíba e litoral; desde 15 de outubro, as chuvas já causaram 15 mortes no estado. O Inmet também prevê volumes altos no sul de Minas e no Sul do país, onde o domingo deve ser o dia mais crítico.",
+     "titulo": "Inmet alerta para tempestades no Sudeste, Sul e Centro-Oeste, com domingo mais crítico na Grande SP, na Zona da Mata e na serra do Rio",
+     "resumo": "O instituto aponta risco de alagamentos, enxurradas e deslizamentos no Sudeste, onde o solo já está encharcado; a Defesa Civil de São Paulo mantém alerta até domingo para chuva forte, raios, ventos e granizo. No Sul, o domingo deve ter temporais em boa parte da região, e a chuva continua na segunda no Paraná e no leste de Santa Catarina.",
      "foto": {
-      "src": "https://imagens.ebc.com.br/PIvJwUGOqnO277LQ44VwuUFlO9s=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/20/v0030538.jpg?itok=oC1QD1mn",
-      "credito": "Rafa Neddermeyer/Agência Brasil (arquivo)"
+      "src": "https://imagens.ebc.com.br/mkkkb_6IiPWVr4nQg-p5WTqirag=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/tnrgo_abr_130220193111.jpg?itok=zxp2ihDE",
+      "credito": "Tânia Rêgo/Agência Brasil (arquivo)"
      },
      "fontes": [
       {
-       "n": "Agência SP (via Diário de Suzano)",
-       "u": "https://www.diariodesuzano.com.br/regiao/2026/12/05/previsao-do-tempo-para-sabado-05-em-sp-instabilidades-atmosfericas-se-intensificam.html"
+       "n": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/tempestades-atingem-sudeste-centro-oeste-e-sul-neste-fim-de-semana"
       },
       {
-       "n": "IstoÉ",
-       "u": "https://istoe.com.br/sao-paulo-alerta-tempestades-ate-domingo-dezembro-2026"
+       "n": "Agência SP",
+       "u": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-mantem-alerta-ate-domingo-6-no-estado-de-sao-paulo-com-previsao-de-chuvas-ventos-e-granizo/"
       },
       {
-       "n": "DOL",
-       "u": "https://dol.com.br/noticias/brasil/970240/temporais-devem-atingir-varias-regioes-do-brasil-neste-final-de-semana"
+       "n": "InfoMoney",
+       "u": "https://www.infomoney.com.br/brasil/defesa-civil-de-sp-preve-tempo-instavel-e-temperaturas-amenas-no-final-de-semana/"
       },
       {
-       "n": "Correio do Estado",
-       "u": "https://correiodoestado.com.br/cidades/2026/12/05/alerta-de-tempestade-e-maxima-de-28c-em-campo-grande-neste-sabado.html"
+       "n": "Blog do Lago (Simepar)",
+       "u": "https://blogdolago.com.br/manchetes-do-dia-5-de-dezembro-de-2026"
       }
      ]
     },
@@ -602,89 +581,87 @@
    "id": "mundo",
    "nome": "Mundo",
    "cor": "--int",
-   "nota": "Ataque à Ucrânia, execução no Texas e eleição na Gâmbia",
+   "nota": "Fuzilamento no Texas, ataques na Ucrânia e Irã em Doha",
    "itens": [
-    {
-     "kicker": "Guerra na Ucrânia",
-     "quando": "Hoje",
-     "titulo": "Ataques russos com 123 drones e 25 mísseis matam ao menos oito pessoas na Ucrânia",
-     "resumo": "A ofensiva começou na noite de sexta e atingiu várias regiões; segundo Volodymyr Zelensky, as defesas derrubaram todos os mísseis de cruzeiro e a maioria dos drones, mas não os balísticos. Em Kiev, duas pessoas morreram e 17 ficaram feridas, e em Zaporíjia dois prédios foram parcialmente destruídos; a Rússia nega atacar civis.",
-     "fontes": [
-      {
-       "n": "DNoticias (Lusa)",
-       "u": "https://www.dnoticias.pt/2026/12/5/515314-pelo-menos-oito-mortos-em-ataques-russos-ao-territorio-ucraniano/"
-      },
-      {
-       "n": "O Liberal",
-       "u": "https://www.oliberal.com/mundo/ataque-russo-mata-duas-pessoas-e-deixa-ao-menos-17-feridas-em-kiev-na-ucrania-1.1201586"
-      },
-      {
-       "n": "La Insuperable (EFE)",
-       "u": "https://noticiaslainsuperable.com.ar/2026/12/05/kiev-ataque-ruso-misiles-drones-seis-muertos/"
-      },
-      {
-       "n": "112 Ukraine",
-       "u": "https://112.ua/en/rosia-zdijsnila-masovanu-ataku-na-ukrainu-balisticnimi-raketami-ta-dronami-5-grudna-202745"
-      }
-     ]
-    },
     {
      "kicker": "Estados Unidos",
      "quando": "Hoje",
-     "titulo": "EUA devem executar hoje por fuzilamento o autor do massacre de Fort Hood, após recusas da Suprema Corte e de juiz federal",
-     "resumo": "A execução do ex-major e psiquiatra do Exército Nidal Hasan, que matou 13 pessoas na base do Texas em 2009, está marcada para as 13h locais (16h em Brasília). Na sexta, nenhum dos nove juízes da Suprema Corte divergiu da negativa, e na madrugada um juiz federal do Kansas rejeitou um habeas corpus; será a primeira execução pelo Exército americano desde 1961.",
+     "titulo": "EUA executam por fuzilamento o autor do massacre de Fort Hood, no primeiro caso da Justiça Militar desde 1945",
+     "resumo": "O ex-major Nidal Hasan, de 56 anos, que matou 13 pessoas na base do Texas em 2009, teve a morte confirmada às 13h17 locais (16h17 em Brasília), diante de 55 sobreviventes e parentes de vítimas. O pelotão teve 14 militares voluntários; o governo chegou a cogitar transmitir a execução pela internet, mas desistiu após críticas.",
      "fontes": [
       {
-       "n": "CNN Brasil",
-       "u": "https://cnnbrasil.com.br/internacional/suprema-corte-dos-eua-rejeita-recurso-e-mantem-execucao-de-nidal-hasan"
+       "n": "Gazeta do Povo",
+       "u": "https://www.gazetadopovo.com.br/mundo/eua-fuzilamento-militar-nidal-hasan-fort-hood/"
       },
       {
-       "n": "CNN Portugal",
-       "u": "https://cnnportugal.iol.pt/nidal-hasan/fort-hood/atirador-de-fort-hood-vai-mesmo-ser-fuzilado-hoje-depois-de-ver-negado-o-ultimo-recurso-judicial/20261205/6b1422810cf22114c912a1ee"
+       "n": "Diário do Nordeste",
+       "u": "https://diariodonordeste.verdesmares.com.br/ultima-hora/mundo/quem-foi-nidal-hasan-militar-executado-por-fuzilamento-nos-eua-pela-primeira-vez-desde-a-2-guerra-1.3810115"
       },
       {
-       "n": "Brasil de Fato",
-       "u": "https://www.brasildefato.com.br/2026/12/05/fuzilamento-militar-de-condenado-nos-eua-retoma-metodo-nao-utilizado-desde-a-segunda-guerra-ong-classifica-pratica-como-barbarie/"
+       "n": "ICL Notícias",
+       "u": "https://iclnoticias.com.br/eua-fuzilam-ex-major-na-primeria-execucao/"
       },
       {
        "n": "Observador",
-       "u": "https://observador.pt/2026/12/04/fort-hood-supremo-tribunal-dos-eua-mantem-execucao-por-fuzilamento-de-nidal-hasan"
+       "u": "https://observador.pt/especiais/major-do-exercito-dos-eua-e-o-primeiro-fuzilado-em-80-anos-quem-e-nidal-hasan"
       }
      ]
     },
     {
-     "kicker": "Casa Branca",
+     "kicker": "Guerra na Ucrânia",
      "quando": "Hoje",
-     "titulo": "Trump anuncia Michael Waltz, embaixador na ONU, como novo porta-voz da Casa Branca a partir de janeiro",
-     "resumo": "Waltz substituirá Karoline Leavitt como secretário de Imprensa em 1º de janeiro, e o novo representante dos EUA na ONU será indicado depois. Ex-assessor de Segurança Nacional, ele deixou aquele cargo em 2025 após incluir por engano um jornalista num grupo de mensagens sobre ataques no Iêmen.",
+     "titulo": "Ataques russos matam ao menos 12 na Ucrânia e atingem a hidrelétrica de Kaniv; Europa pede retomada das negociações",
+     "resumo": "Seis mortes foram registradas na região de Zaporíjia, e houve vítimas também em Rivne, Izium e Kiev; mísseis balísticos atingiram a usina no rio Dnipro, cuja barragem, única travessia da cidade, foi fechada. Na sexta, UE, Otan, Ucrânia e cinco países europeus pediram novas conversas com russos e americanos; o Kremlin questionou a participação de França e Reino Unido e nega atacar civis.",
      "fontes": [
       {
-       "n": "Diário do Grande ABC",
-       "u": "https://www.dgabc.com.br/Noticia/4372565/trump-anuncia-michael-waltz-como-secretario-de-imprensa-da-casa-branca"
+       "n": "Terra (Reuters)",
+       "u": "https://www.terra.com.br/noticias/mundo/pelo-menos-12-pessoas-morrem-em-ataques-russos-a-ucrania,36cc7cad8c9addff4775c4d67f18ae0fb1o35etc.html"
       },
       {
-       "n": "Midiamax",
-       "u": "https://midiamax.com.br/mundo/2026/trump-anuncia-michael-waltz-secretario-imprensa-casa-branca"
+       "n": "France 24",
+       "u": "https://france24.com/es/europa/20261205-al-menos-12-muertos-en-ataques-a%C3%A9reos-rusos-en-ucrania-europa-presiona-para-reanudar-los-di%C3%A1logos"
+      },
+      {
+       "n": "Transmissão Política (AFP)",
+       "u": "https://transmissaopolitica.com.br/politica-internacional/2026/12/05/russia-ucrania-ataques-negociacoes-paz/"
+      },
+      {
+       "n": "DNoticias (Lusa)",
+       "u": "https://www.dnoticias.pt/2026/12/5/515314-pelo-menos-oito-mortos-em-ataques-russos-ao-territorio-ucraniano/"
       }
      ]
     },
     {
-     "kicker": "África",
+     "kicker": "Oriente Médio",
      "quando": "Hoje",
-     "titulo": "Gâmbia escolhe presidente, e Adama Barrow tenta um terceiro mandato",
-     "resumo": "Barrow, no poder desde 2017, aparece à frente nas pesquisas, numa candidatura que a EFE descreve como polêmica por buscar mais um mandato. Os eleitores votam depositando bolinhas de gude em tambores identificados com cada candidato.",
+     "titulo": "No Fórum de Doha, Guterres defende reabrir Ormuz e manter direito do Irã de enriquecer urânio para encerrar a guerra",
+     "resumo": "O secretário-geral da ONU disse que a saída para a guerra iniciada por EUA e Israel em fevereiro deve seguir o direito internacional e criticou a paralisia do Conselho de Segurança. No mesmo fórum, o chanceler iraniano, Abbas Araghchi, afirmou que o país reabre o estreito se Washington cumprir as condições do plano de Teerã; não há data para nova rodada de conversas.",
+     "lados": [
+      {
+       "quem": "Irã",
+       "txt": "Condiciona a navegação normal em Ormuz à retirada das sanções mais recentes, ao desbloqueio de ativos e ao fim do bloqueio naval; diz que a escolha entre guerra e paz cabe aos EUA."
+      },
+      {
+       "quem": "Estados Unidos",
+       "txt": "O governo Trump discorda das condições iranianas e exige o fim do enriquecimento de urânio, posição distante da referência de 3,75% citada por Guterres."
+      }
+     ],
      "fontes": [
       {
-       "n": "US News/Reuters",
-       "u": "https://www.usnews.com/news/world/articles/2026-12-05/incumbent-barrow-seeks-third-term-as-gambia-votes-for-president"
+       "n": "Agência Brasil (Lusa)",
+       "u": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/guterres-defente-garantias-ao-ira-para-fim-da-guerra-no-oriente-medio"
       },
       {
-       "n": "CT Post/AP",
-       "u": "https://www.ctpost.com/news/world/article/gambianos-eligen-con-canicas-a-su-pr-ximo-22565799.php"
+       "n": "IstoÉ",
+       "u": "https://istoe.com.br/ira-eua-paquistao-negociacoes-paz-estreito-ormuz"
       },
       {
-       "n": "EFE",
-       "u": "https://www.infobae.com/america/agencias/2026/12/05/sabado-5-de-diciembre-de-2026-0200-gmt/"
+       "n": "Tribuna do Sertão (Sputnik)",
+       "u": "https://www.tribunadosertao.com.br/geral/2026/12/05/1037920-o-ira-abrira-o-estreito-de-ormuz-se-os-eua-atenderem-as-suas-exigencias-diz-chanceler"
+      },
+      {
+       "n": "Jerusalem Post",
+       "u": "https://www.jpost.com/middle-east/iran-news/article-917188"
       }
      ]
     },
@@ -725,6 +702,26 @@
        "u": "https://www.infobae.com/politica/2026/12/04/cumbre-del-mercosur-en-vivo-milei-asume-la-presidencia-del-bloque-en-un-contexto-de-maxima-tension-con-brasil/"
       }
      ]
+    },
+    {
+     "kicker": "África",
+     "quando": "Hoje",
+     "titulo": "Urnas fecham na Gâmbia, onde Adama Barrow tenta o terceiro mandato; resultado oficial deve sair no domingo",
+     "resumo": "Barrow, no poder desde 2017, enfrentou seis adversários, entre eles o ex-vice-presidente Ousainou Darboe e Isatou Touray, primeira mulher a disputar a Presidência; mais de 1,14 milhão de pessoas podiam votar. Os primeiros resultados parciais eram esperados para a noite deste sábado, e os eleitores votam depositando bolinhas de gude em tambores de cada candidato.",
+     "fontes": [
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term"
+      },
+      {
+       "n": "US News/Reuters",
+       "u": "https://www.usnews.com/news/world/articles/2026-12-05/incumbent-barrow-seeks-third-term-as-gambia-votes-for-president"
+      },
+      {
+       "n": "CT Post/AP",
+       "u": "https://www.ctpost.com/news/world/article/gambianos-eligen-con-canicas-a-su-pr-ximo-22565799.php"
+      }
+     ]
     }
    ]
   },
@@ -732,8 +729,56 @@
    "id": "esporte",
    "nome": "Esporte",
    "cor": "--esp",
-   "nota": "Pole surpresa em Abu Dhabi e véspera da final",
+   "nota": "Véspera da final e derrota da seleção feminina",
    "itens": [
+    {
+     "kicker": "Copa do Brasil",
+     "quando": "Hoje",
+     "titulo": "Grêmio e Palmeiras decidem amanhã a Copa do Brasil em Brasília, em jogo único e com estádio lotado",
+     "resumo": "A final é às 16h no Mané Garrincha, que teve o gramado trocado para a decisão; a CBF marcou para a noite deste sábado uma entrevista conjunta de Renato Gaúcho e Abel Ferreira no estádio. Campeão da Libertadores, o Palmeiras viaja na segunda para Doha, para a Copa Intercontinental; o Grêmio busca o sexto título.",
+     "fontes": [
+      {
+       "n": "CBF",
+       "u": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil/a/cbf-reune-renato-gaucho-e-abel-ferreira-em-coletiva-antes-da-final-entre-gremio-e-palmeiras"
+      },
+      {
+       "n": "O Tempo",
+       "u": "https://www.otempo.com.br/sports/onde-assistir/2026/12/5/gremio-x-palmeiras-onde-assistir-ao-vivo-horario-e-escalacoes-da-final-da-copa-do-brasil"
+      },
+      {
+       "n": "GPS Brasília",
+       "u": "https://gpsbrasilia.com.br/gremio-e-palmeiras-decidem-a-copa-do-brasil-bra/"
+      },
+      {
+       "n": "Lance!",
+       "u": "https://lance.com.br/palmeiras/abel-ferreira-e-sosa-sao-ovacionados-em-chegada-do-palmeiras-a-brasilia.html"
+      },
+      {
+       "n": "TMC",
+       "u": "https://tmc.com.br/esporte/gramado-mane-garrincha-trocado-e-preparado-final-copa-do-brasil"
+      }
+     ]
+    },
+    {
+     "kicker": "Seleção feminina",
+     "quando": "Hoje",
+     "titulo": "Seleção feminina reage, mas perde para o Japão por 4 a 3 no último jogo de 2026",
+     "resumo": "Em Okayama, o Brasil abriu o placar com Priscila, viu o Japão virar e fazer 3 a 1, e empatou com Gio Garbelini e Raissa Bahia, mas Ishikawa marcou o gol da vitória japonesa aos 40 do segundo tempo. O time de Arthur Elias, anfitrião da Copa do Mundo de 2027, conhece os adversários no sorteio de 11 de dezembro, no Rio.",
+     "fontes": [
+      {
+       "n": "O Tempo",
+       "u": "https://www.otempo.com.br/sports/futebol-feminino/2026/12/5/brasil-perde-para-o-japao-por-4-a-3-no-ultimo-jogo-da-selecao-feminina-em-2026"
+      },
+      {
+       "n": "IstoÉ",
+       "u": "https://istoe.com.br/brasil-japao-4-a-3-selecao-feminina-2026"
+      },
+      {
+       "n": "VAVEL Brasil",
+       "u": "https://www.vavel.com/br/futebol/2026/12/05/futebol-feminino/1282246-japao-x-brasil-ao-vivo-placar-gols-escalacoes-e-tempo-real-no-amistoso-feminino.html"
+      }
+     ]
+    },
     {
      "kicker": "Fórmula 1",
      "quando": "Hoje",
@@ -759,34 +804,10 @@
      ]
     },
     {
-     "kicker": "Copa do Brasil",
-     "quando": "Hoje",
-     "titulo": "Grêmio e Palmeiras fazem amanhã a final da Copa do Brasil em Brasília, e técnicos estudam mudanças",
-     "resumo": "A decisão em jogo único é às 16h no Mané Garrincha, com ingressos esgotados; Abel Ferreira pode alterar a formação do Palmeiras, e Renato Gaúcho avalia jogar com três zagueiros. Campeão da Libertadores, o Palmeiras viaja na segunda para Doha, para a Copa Intercontinental; o Grêmio busca o sexto título.",
-     "fontes": [
-      {
-       "n": "CBF",
-       "u": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/gremio-e-palmeiras-decidem-copa-do-brasil-2026-no-dia-6-de-dezembro-as-16-h"
-      },
-      {
-       "n": "Placar",
-       "u": "https://placar.com.br/copa-do-brasil/abel-pode-mudar-escalacao-do-palmeiras-para-enfrentar-o-gremio-na-copa-do-brasil/?media=tv&content=geral"
-      },
-      {
-       "n": "O Tempo",
-       "u": "https://www.otempo.com.br/sports/onde-assistir/2026/12/5/gremio-x-palmeiras-onde-assistir-ao-vivo-horario-e-escalacoes-da-final-da-copa-do-brasil"
-      },
-      {
-       "n": "Metrópoles",
-       "u": "https://www.metropoles.com/esportes/palmeiras-desembarca-em-brasilia-neste-sabado-para-final-da-copa-do-brasil"
-      }
-     ]
-    },
-    {
      "kicker": "Futebol inglês",
      "quando": "Hoje",
      "titulo": "Estêvão sai do banco, marca e Chelsea vence o Liverpool por 3 a 0",
-     "resumo": "Moisés Caicedo abriu o placar no primeiro tempo em Stamford Bridge, e Emmanuel Emegha e Estêvão marcaram no fim da partida. O Chelsea foi a 22 pontos, em sexto, a um ponto do G4; o Liverpool, com 25, é o terceiro, e o Arsenal lidera o campeonato.",
+     "resumo": "Moisés Caicedo abriu o placar no primeiro tempo em Stamford Bridge, e Emmanuel Emegha e Estêvão marcaram no fim da partida; o Chelsea foi a 22 pontos, e o Liverpool, com 25, é o terceiro. À tarde, o Manchester City venceu o Brentford por 1 a 0, com gol de Erling Haaland, e segue na perseguição ao líder Arsenal.",
      "fontes": [
       {
        "n": "Gazeta Esportiva",
@@ -803,26 +824,10 @@
       {
        "n": "ESPN",
        "u": "https://www.espn.co.uk/football/match/_/gameId/401879213"
-      }
-     ]
-    },
-    {
-     "kicker": "Copa do Brasil Sub-20",
-     "quando": "Ontem",
-     "titulo": "Atlético-MG empata nos acréscimos e vence o Palmeiras nos pênaltis para ser bicampeão da Copa do Brasil Sub-20",
-     "resumo": "Em Barueri, o Palmeiras virou com gols de Heittor e João Gabriel depois de Mathias abrir o placar, mas Índio empatou em 2 a 2 aos 48 do segundo tempo; nos pênaltis, o Atlético venceu por 5 a 3, com defesa do goleiro Pedro Cobra. O time mineiro, campeão também em 2017, enfrenta o Vasco na Supercopa Sub-20.",
-     "fontes": [
-      {
-       "n": "CNN Brasil",
-       "u": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-brasil/atletico-mg-vence-palmeiras-nos-penaltis-e-conquista-copa-do-brasil-sub-20/"
       },
       {
-       "n": "Futebol Interior",
-       "u": "https://www.futebolinterior.com.br/atletico-mg-campeao-copa-brasil-sub-20/"
-      },
-      {
-       "n": "Portal do Palestra",
-       "u": "https://portaldopalestra.com.br/palmeiras-vice-copa-do-brasil-sub-20-2026-atletico-mg-penaltis/"
+       "n": "TNT Sports",
+       "u": "https://www.tntsports.co.uk/football/premier-league/2026-2027/brentford-manchester-city_mtc21883102/live-commentary.shtml"
       }
      ]
     },
@@ -852,28 +857,31 @@
    "id": "saude",
    "nome": "Saúde",
    "cor": "--sau",
-   "nota": "Mutirão de câncer de pele e canetas no SUS",
+   "nota": "Covid em alta e canetas no SUS",
    "itens": [
     {
-     "kicker": "Câncer de pele",
-     "quando": "Hoje",
-     "titulo": "Mutirão gratuito para identificar câncer de pele atende hoje, das 9h às 15h, em mais de 100 pontos do país",
-     "resumo": "Cerca de 2 mil dermatologistas voluntários da Sociedade Brasileira de Dermatologia vão examinar lesões suspeitas das 9h às 15h, dentro da campanha Dezembro Laranja. Basta levar documento com foto; a lista de locais está no site da campanha.",
+     "kicker": "Covid-19",
+     "quando": "Ontem",
+     "titulo": "Casos graves de covid sobem em dez estados e no DF, e São Paulo soma 1.871 casos graves no ano",
+     "resumo": "Segundo o boletim Infogripe da Fiocruz, a covid respondeu por metade das mortes com vírus identificado nas últimas quatro semanas; a alta atinge sobretudo adultos e idosos. Em São Paulo, a positividade sobe na capital e em Campinas; a Fiocruz recomenda reforço da vacina a cada seis meses para idosos e imunocomprometidos.",
      "foto": {
-      "src": "https://imagens.ebc.com.br/Vhy0sRA9PfBd6hoZMHaRFb_4kK0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/cancer_de_pele_melanoma20220520_0621.jpg?itok=JnkunaxZ",
-      "credito": "Marcello Casal Jr/Agência Brasil (arquivo)"
+      "src": "https://imagens.ebc.com.br/4414rGZeEUxieF5ydKVHwJpnfQI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/marcelo-queiroga-testagem-covid_mcamgo_abr_140820211818-5.jpg?itok=PndfFCGz",
+      "credito": "Marcelo Camargo/Agência Brasil (arquivo)"
      },
      "fontes": [
       {
        "n": "Agência Brasil",
-       "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mutirao-gratuito-para-identificar-cancer-de-pele-ocorre-neste-sabado"
+       "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-registra-1871-casos-de-covid-19-desde-o-inicio-do-ano"
       },
       {
-       "n": "Prensa Mercosur",
-       "u": "https://prensamercosur.org/2026/12/03/dezembro-laranja-alerta-para-prevencao-ao-cancer-de-pele-no-verao/"
+       "n": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/casos-graves-de-covid-19-aumentam-em-dez-estados-e-no-df-diz-fiocruz"
+      },
+      {
+       "n": "SBT News",
+       "u": "https://sbtnews.sbt.com.br/noticia/saude/vacina-contra-covid-19-saiba-quem-pode-tomar-em-2026"
       }
-     ],
-     "destaque": false
+     ]
     },
     {
      "kicker": "Obesidade",
@@ -896,30 +904,6 @@
      ]
     },
     {
-     "kicker": "Covid-19",
-     "quando": "Ontem",
-     "titulo": "São Paulo soma 1.871 casos graves de covid no ano, e positividade sobe na capital e em Campinas",
-     "resumo": "O número é quase três vezes menor que o do mesmo período de 2025, mas a Vigilância Epidemiológica paulista mantém o monitoramento; quase todas as crianças com menos de 4 anos que tiveram a forma grave não estavam vacinadas. A Fiocruz já havia apontado alta de casos graves em dez estados e no DF.",
-     "foto": {
-      "src": "https://imagens.ebc.com.br/4414rGZeEUxieF5ydKVHwJpnfQI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/marcelo-queiroga-testagem-covid_mcamgo_abr_140820211818-5.jpg?itok=PndfFCGz",
-      "credito": "Marcelo Camargo/Agência Brasil (arquivo)"
-     },
-     "fontes": [
-      {
-       "n": "Agência Brasil",
-       "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-registra-1871-casos-de-covid-19-desde-o-inicio-do-ano"
-      },
-      {
-       "n": "Agência Brasil",
-       "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/casos-graves-de-covid-19-aumentam-em-dez-estados-e-no-df-diz-fiocruz"
-      },
-      {
-       "n": "SBT News",
-       "u": "https://sbtnews.sbt.com.br/noticia/saude/vacina-contra-covid-19-saiba-quem-pode-tomar-em-2026"
-      }
-     ]
-    },
-    {
      "kicker": "Queimadas",
      "quando": "Ontem",
      "titulo": "Força Nacional do SUS vai atender aldeias afetadas por seca e queimadas no oeste do Pará",
@@ -934,6 +918,27 @@
        "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/santarem-tem-nova-ubs-para-fortalecer-assistencia-em-meio-queimadas"
       }
      ]
+    },
+    {
+     "kicker": "Câncer de pele",
+     "quando": "Hoje",
+     "titulo": "Mutirão gratuito da Sociedade Brasileira de Dermatologia examinou hoje lesões suspeitas de câncer de pele em mais de 100 pontos",
+     "resumo": "Cerca de 2 mil dermatologistas voluntários atenderam das 9h às 15h, dentro da campanha Dezembro Laranja, que orienta sobre proteção solar no verão. Quem tiver manchas que mudam de cor, tamanho ou formato deve procurar uma unidade de saúde.",
+     "foto": {
+      "src": "https://imagens.ebc.com.br/Vhy0sRA9PfBd6hoZMHaRFb_4kK0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/cancer_de_pele_melanoma20220520_0621.jpg?itok=JnkunaxZ",
+      "credito": "Marcello Casal Jr/Agência Brasil (arquivo)"
+     },
+     "fontes": [
+      {
+       "n": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mutirao-gratuito-para-identificar-cancer-de-pele-ocorre-neste-sabado"
+      },
+      {
+       "n": "Prensa Mercosur",
+       "u": "https://prensamercosur.org/2026/12/03/dezembro-laranja-alerta-para-prevencao-ao-cancer-de-pele-no-verao/"
+      }
+     ],
+     "destaque": false
     },
     {
      "kicker": "Dengue",
@@ -957,8 +962,20 @@
    "id": "educacao",
    "nome": "Educação",
    "cor": "--edu",
-   "nota": "Enamed, diplomas e currículo no DF",
+   "nota": "Escolas cívico-militares no STF e ocupação na Unilab",
    "itens": [
+    {
+     "kicker": "Escolas cívico-militares",
+     "quando": "Hoje",
+     "titulo": "Moraes pede vista, e STF suspende julgamento sobre o programa de escolas cívico-militares de São Paulo",
+     "resumo": "A ação do PSOL questiona a lei estadual de 2024 que leva policiais militares da reserva a escolas para atividades extracurriculares e de disciplina. O relator, Gilmar Mendes, votou pela validade da lei, e Cristiano Zanin abriu divergência ao apontar incompatibilidade com a Constituição; não há data para a retomada.",
+     "fontes": [
+      {
+       "n": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/alexandre-moraes-pede-vista-em-julgamento-sobre-escola-civico-militar"
+      }
+     ]
+    },
     {
      "kicker": "Medicina",
      "quando": "Ontem",
@@ -984,6 +1001,18 @@
      ]
     },
     {
+     "kicker": "Universidades",
+     "quando": "Hoje",
+     "titulo": "Ocupação estudantil na Unilab, no Ceará, completa 18 dias com cobrança por restaurante, auxílios e moradia",
+     "resumo": "Os alunos pedem a volta do restaurante universitário, suspenso desde 1º de dezembro, o pagamento de auxílios e a entrega da residência estudantil. A universidade atribui os atrasos ao orçamento e diz que distribui cestas básicas e contrata nova empresa; o MEC afirma ter repassado R$ 3,5 milhões extras em 2026.",
+     "fontes": [
+      {
+       "n": "O Povo",
+       "u": "https://opovo.com.br/noticias/ceara/redencao/2026/12/05/ocupacao-estudantil-na-unilab-completa-18-dias-entenda.html"
+      }
+     ]
+    },
+    {
      "kicker": "IBGE",
      "quando": "Ontem",
      "titulo": "Quase 4 em cada 10 trabalhadores com diploma estão em ocupações que não exigem ensino superior",
@@ -1000,22 +1029,6 @@
       {
        "n": "SpaceMoney",
        "u": "https://www.spacemoney.com.br/economia/ibge-sobreeducacao-diplomados/"
-      }
-     ]
-    },
-    {
-     "kicker": "Distrito Federal",
-     "quando": "Ontem",
-     "titulo": "Conselho adia decisão sobre corte de aulas de educação física, artes e filosofia no DF, e sindicato fala em greve",
-     "resumo": "A Secretaria de Educação quer mais espaço para português e matemática nos anos finais do fundamental e no ensino médio, depois de o DF ser a única unidade da federação com queda no Ideb, e diz que nenhuma disciplina será eliminada. Um conselheiro pediu vista, e o tema volta à pauta em 15 a 30 dias; o sindicato rejeita qualquer mudança.",
-     "fontes": [
-      {
-       "n": "Agência Brasil",
-       "u": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/professores-fazem-ato-em-brasilia-contra-reducao-de-disciplinas"
-      },
-      {
-       "n": "Agência Tocantins",
-       "u": "https://www.agenciatocantins.com.br/noticia/113727/professores-fazem-ato-em-brasilia-contra-reducao-de-disciplinas"
       }
      ]
     },
@@ -1045,29 +1058,29 @@
    "id": "ciencia",
    "nome": "Ciência e tecnologia",
    "cor": "--cie",
-   "nota": "Criptografia pós-quântica e Nvidia sob investigação",
+   "nota": "Corrida pós-quântica e Nvidia sob investigação",
    "itens": [
     {
      "kicker": "Segurança digital",
      "quando": "Hoje",
-     "titulo": "Desenvolvedores do bitcoin aceleram proposta de assinaturas resistentes à computação quântica após alerta da NSA",
-     "resumo": "Nove desenvolvedores do protocolo priorizam um novo tipo de assinatura, com propostas previstas até o fim de janeiro de 2027; a Ethereum Foundation mira 2029. A NSA pediu migração imediata para a criptografia pós-quântica e listou seis tarefas, a começar pelo inventário dos algoritmos em uso; as empresas que apoiaram o pedido ainda não fecharam um cronograma comum.",
+     "titulo": "Corretoras transferem bitcoins para endereços mais protegidos, e desenvolvedores aceleram assinaturas resistentes à computação quântica",
+     "resumo": "A Binance move suas reservas em lotes para endereços cujas chaves públicas nunca foram expostas, e a River transfere cerca de 32 mil bitcoins para um novo sistema de custódia; as duas dizem que clientes não precisam fazer nada. Desenvolvedores do protocolo preveem propostas de novas assinaturas até o fim de janeiro de 2027, depois do alerta da NSA e da nota de Anthropic e OpenAI.",
      "fontes": [
       {
-       "n": "Terra",
-       "u": "https://www.terra.com.br/byte/a-nsa-pede-para-migrar-imediatamente-para-uma-criptografia-pos-quantica-apple-openai-anthropic-e-outras-gigantes-da-tecnologia-concordam,d540ef9a42e42832f978d13e5b23c2c4lnfvpjtl.html"
+       "n": "The Block",
+       "u": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786"
       },
       {
-       "n": "Investing.com",
-       "u": "https://br.investing.com/news/cryptocurrency-news/bitcoin-abaixo-de-us-45-mil-com-temores-de-seguranca-abalando-confianca-institucional-2146128"
-      },
-      {
-       "n": "CNN Brasil",
-       "u": "https://www.cnnbrasil.com.br/economia/money/tecnologia/entenda-corrida-para-proteger-criptografia-contra-ia-e-computacao-quantica/"
+       "n": "The Hacker News",
+       "u": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
       },
       {
        "n": "InfoMoney",
        "u": "https://www.infomoney.com.br/onde-investir/computacao-quantica-ameaca-o-bitcoin-entenda-o-alerta-que-derrubou-a-criptomoeda/"
+      },
+      {
+       "n": "CNN Brasil",
+       "u": "https://www.cnnbrasil.com.br/economia/money/tecnologia/entenda-corrida-para-proteger-criptografia-contra-ia-e-computacao-quantica/"
       }
      ]
     },
@@ -1153,25 +1166,29 @@
    "id": "cultura",
    "nome": "Cultura e entretenimento",
    "cor": "--cul",
-   "nota": "Stallone fora da CCXP e Trem do Samba no Rio",
+   "nota": "Fim de semana da CCXP e Trem do Samba no Rio",
    "itens": [
     {
      "kicker": "CCXP26",
-     "quando": "Ontem",
-     "titulo": "Stallone cancela participação na CCXP26 na véspera, e Samuel L. Jackson mantém painel de Tulsa King neste sábado",
-     "resumo": "A organização atribuiu a desistência a compromissos de gravação da quinta temporada da série e informou que o painel com Samuel L. Jackson segue confirmado. Fãs que viajaram a São Paulo para ver o ator reclamaram nas redes; o comunicado não tratou de reembolso.",
+     "quando": "Hoje",
+     "titulo": "CCXP26 tem sábado com Samuel L. Jackson e Jake Gyllenhaal, sem Stallone; domingo terá anúncio de Avenida Brasil 2",
+     "resumo": "Com ingressos esgotados, o penúltimo dia teve painéis de Tulsa King, de Matador de Aluguel 2 e de Percy Jackson; Sylvester Stallone cancelou a vinda na véspera, alegando gravações da série. O evento, que já mostrou o trailer de Além do Aranhaverso e reuniu atores de O Senhor dos Anéis, termina no domingo com painel da série de Harry Potter.",
      "fontes": [
+      {
+       "n": "CNN Brasil",
+       "u": "https://www.cnnbrasil.com.br/pop/ccxp-26-comeca-com-marvel-day-christopher-lloyd-e-cancelamentos-confira/"
+      },
       {
        "n": "Exame",
        "u": "https://exame.com/pop/sylvester-stallone-cancela-participacao-na-ccxp26-veja-motivo/"
       },
       {
-       "n": "Jornal de Brasília",
-       "u": "https://jornaldebrasilia.com.br/entretenimento/katia-flavia/stallone-cancela-ccxp-na-vespera-e-revolta-fas-que-viajaram-para-ve-lo/"
+       "n": "Terra",
+       "u": "https://www.terra.com.br/diversao/entre-telas/ccxp/ccxp-2026-programacao-deste-sabado-reune-astros-de-hollywood-e-novidades-de-streaming,9c55ca26e9c44b65686af77cd3e3a88atp311top.html"
       },
       {
-       "n": "Poltrona Nerd",
-       "u": "https://poltronanerd.com.br/eventos/ccxp/sylvester-stallone-cancela-participacao-na-ccxp26-samuel-l-jackson-esta-confirmado-216494/"
+       "n": "Diario de Pernambuco",
+       "u": "https://www.diariodepernambuco.com.br/viver/2026/12/11730807-25-anos-de-um-icone-aranhaverso-e-christopher-lloyd-veja-o-que-rolou-no-2-dia-de-ccxp26.html"
       }
      ]
     },
@@ -1179,7 +1196,7 @@
      "kicker": "Samba",
      "quando": "Hoje",
      "titulo": "Trem do Samba chega à 31ª edição neste sábado, com velhas guardas de cinco escolas e 20 rodas em Oswaldo Cruz",
-     "resumo": "O primeiro trem sai às 18h04 da Central do Brasil, seguido de outros dois, com rodas de samba nos vagões; no bairro da zona norte do Rio haverá três palcos, com Leci Brandão e Neguinho da Beija-Flor entre as atrações. A TV Brasil transmite a partir das 21h.",
+     "resumo": "O primeiro trem saiu às 18h04 da Central do Brasil, seguido de outros dois, com rodas de samba nos vagões; em Oswaldo Cruz, na zona norte do Rio, três palcos recebem Leci Brandão e Neguinho da Beija-Flor, entre outros. A TV Brasil transmite a partir das 21h.",
      "foto": {
       "src": "https://imagens.ebc.com.br/qch74W_YSQK-IHsnq0gqpBFgEtE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/12/29/trem-do-samba-com-marquinhos-de-oswaldo-cruz-credito-fernando-frazao-agencia-brasil.jpg?itok=x2JIabyc",
       "credito": "Fernando Frazão/Agência Brasil (arquivo)"
@@ -1200,34 +1217,26 @@
      ]
     },
     {
-     "kicker": "CCXP26",
+     "kicker": "Morte",
      "quando": "Ontem",
-     "titulo": "CCXP26 tem primeiro trailer de Além do Aranhaverso, Christopher Lloyd num DeLorean e reencontro de O Senhor dos Anéis",
-     "resumo": "A Sony mostrou o trailer da animação que fecha a trilogia e estreia em 17 de junho de 2027; Elijah Wood, Dominic Monaghan, Billy Boyd e John Rhys-Davies celebraram os 25 anos do primeiro filme da saga. Neste sábado, de ingressos esgotados, sobem ao palco Jake Gyllenhaal, Sylvester Stallone e Samuel L. Jackson.",
+     "titulo": "Morre aos 100 anos o compositor Laurence Rosenthal, de trilhas de O Milagre de Anne Sullivan e Becket",
+     "resumo": "O americano, vencedor de Emmys e indicado ao Oscar, morreu num hospital em Genebra, na Suíça, segundo a filha, Maria. Entre seus trabalhos para a TV está a minissérie Pedro, o Grande.",
      "fontes": [
       {
-       "n": "Diario de Pernambuco",
-       "u": "https://www.diariodepernambuco.com.br/viver/2026/12/11730807-25-anos-de-um-icone-aranhaverso-e-christopher-lloyd-veja-o-que-rolou-no-2-dia-de-ccxp26.html"
+       "n": "NewsPrisma (Variety)",
+       "u": "https://newsprisma.com/en/story/96932-laurence-rosenthal-emmy-winning-and-oscar-nominated-composer-of-the/"
       },
       {
-       "n": "Terra",
-       "u": "https://www.terra.com.br/diversao/entre-telas/ccxp/ccxp-2026-programacao-deste-sabado-reune-astros-de-hollywood-e-novidades-de-streaming,9c55ca26e9c44b65686af77cd3e3a88atp311top.html"
-      },
-      {
-       "n": "CNN Brasil",
-       "u": "https://www.cnnbrasil.com.br/pop/ccxp-2026-25-anos-de-primeiro-o-senhor-dos-aneis-e-destaque-do-2o-dia/"
-      },
-      {
-       "n": "Poltrona Vip",
-       "u": "https://poltronavip.com/senhor-dos-aneis-ccxp26-elijah-wood"
+       "n": "Deadline",
+       "u": "https://deadline.com/gallery/2026-hollywood-media-deaths-photo-gallery-obituaries/"
       }
      ]
     },
     {
      "kicker": "Artes visuais",
      "quando": "Hoje",
-     "titulo": "Centenário da morte de Claude Monet é lembrado hoje com homenagens; premiê francês visita a casa do pintor",
-     "resumo": "O impressionista morreu em 5 de dezembro de 1926, em Giverny, onde o primeiro-ministro Sébastien Lecornu visita neste sábado a casa e os jardins que inspiraram a série das Ninfeias. Exposições e eventos em vários países marcam a data.",
+     "titulo": "Centenário da morte de Claude Monet é lembrado com homenagens; premiê francês visita a casa do pintor em Giverny",
+     "resumo": "O impressionista morreu em 5 de dezembro de 1926, em Giverny, onde o primeiro-ministro Sébastien Lecornu visitou neste sábado a casa e os jardins que inspiraram a série das Ninfeias. Exposições e eventos em vários países marcam a data.",
      "fontes": [
       {
        "n": "EFE",
@@ -1236,26 +1245,22 @@
       {
        "n": "EFE",
        "u": "https://unitel.bo/noticias/agencias/temas-del-dia-de-efe-internacional-del-viernes-4-de-diciembre-de-2026-1200-gmt-AE25301573"
+      },
+      {
+       "n": "O Liberal",
+       "u": "https://www.oliberal.com/cultura/monet-morreu-ha-100-anos-mas-suas-obras-ainda-tem-muito-a-revelar-1.1201672"
       }
      ]
     },
     {
-     "kicker": "Carnaval",
-     "quando": "Ontem",
-     "titulo": "Morre aos 50 anos Alex Carvalho, diretor do Salgueiro",
-     "resumo": "Ele era diretor de captação de projetos e conselheiro da escola de samba do Grupo Especial do Rio; a causa da morte não foi divulgada. Integrantes da escola e a rainha de bateria Viviane Araujo lamentaram a perda.",
+     "kicker": "Música gaúcha",
+     "quando": "Hoje",
+     "titulo": "Trovador e compositor João Maciel morre em acidente na BR-285, nas Missões gaúchas",
+     "resumo": "O carro que ele dirigia bateu de frente com outro veículo na madrugada, entre São Luiz Gonzaga e Santo Antônio das Missões. Natural de Bossoroca, ele ajudou a criar o Festival de Trovas e Pajadas Jayme Caetano Braun e foi professor na cidade.",
      "fontes": [
       {
-       "n": "Metrópoles",
-       "u": "https://www.metropoles.com/celebridades/morre-diretor-do-salgueiro-alex-carvalho-viviane-araujo-e-membros-lamentam"
-      },
-      {
-       "n": "Agenda do Poder",
-       "u": "https://agendadopoder.com.br/morre-alex-carvalho-diretor-do-salgueiro-aos-50-anos/"
-      },
-      {
-       "n": "OFuxico",
-       "u": "https://ofuxico.com.br/morte/salgueiro-lamenta-morte-de-diretor-e-recebe-mensagens-de-famosos/"
+       "n": "Mix Vale",
+       "u": "https://www.mixvale.com.br/2026/12/05/tres-acidentes-na-br-285-deixam-3-mortos-e-um-deles-mata-cantor-joao-maciel/"
       }
      ]
     }
