@@ -1,15 +1,15 @@
 {
- "data": "Sábado, 5 de dezembro de 2026",
- "edicao": "Edição da noite",
- "atualizado": "05/12/2026 · 19h05 (Brasília)",
- "proxima": "Próxima atualização: amanhã, 7h",
- "mercado_hora": "Cotações de 18h30",
- "fontes": 87,
+ "data": "Domingo, 6 de dezembro de 2026",
+ "edicao": "Edição da manhã",
+ "atualizado": "06/12/2026 · 07h04 (Brasília)",
+ "proxima": "Próxima atualização: 12h30",
+ "mercado_hora": "Cotações de 06h30",
+ "fontes": 82,
  "mercado": [
   {
-   "nome": "Bitcoin · 18h30",
-   "valor": "US$ 43.560",
-   "var": "-9,8% em 24h (mínima perto de US$ 41 mil)",
+   "nome": "Bitcoin · 06h30",
+   "valor": "US$ 44.029",
+   "var": "-1,2% em 24h (-25,9% em 7 dias)",
    "dir": "down"
   },
   {
@@ -33,7 +33,7 @@
   {
    "nome": "Selic · em vigor",
    "valor": "13,75% a.a.",
-   "var": "Copom decide em 9/12",
+   "var": "Copom decide na quarta (9/12)",
    "dir": ""
   }
  ],
@@ -44,29 +44,29 @@
    "cat": "esporte"
   },
   {
+   "hora": "Dom 06/12 · 11h",
+   "txt": "Lula faz transmissão ao vivo com o deputado André Janones; Gâmbia deve divulgar o resultado oficial da eleição",
+   "cat": "politica"
+  },
+  {
    "hora": "Dom 06/12 · 16h",
-   "txt": "Final da Copa do Brasil, Grêmio x Palmeiras, no Mané Garrincha, em jogo único",
+   "txt": "Final da Copa do Brasil, Palmeiras x Grêmio, no Mané Garrincha, em jogo único e com ingressos esgotados",
    "cat": "esporte"
   },
   {
    "hora": "Dom 06/12",
-   "txt": "Último dia da CCXP26, com anúncio de Avenida Brasil 2 e painel da série de Harry Potter; Gâmbia divulga resultado oficial da eleição",
+   "txt": "Último dia da CCXP26, em São Paulo, com painel da Globo sobre Avenida Brasil 2",
    "cat": "cultura"
   },
   {
    "hora": "Seg 07/12",
-   "txt": "Governo deve protocolar no Senado a PEC do ajuste fiscal; BC divulga o boletim Focus",
+   "txt": "Governo deve protocolar no Senado a PEC do ajuste fiscal; Lula retoma a agenda; BC divulga o boletim Focus",
    "cat": "economia"
   },
   {
    "hora": "Qua 09/12",
-   "txt": "Copom e Fed decidem juros; até 15/12, STF julga no plenário virtual a Lei da Dosimetria e o recurso do PSD sobre a eleição no Rio",
+   "txt": "Copom e Fed decidem juros; até 15/12, STF julga no plenário virtual a Lei da Dosimetria",
    "cat": "economia"
-  },
-  {
-   "hora": "Sex 11/12",
-   "txt": "Sorteio dos grupos da Copa do Mundo Feminina de 2027, no Museu de Arte Moderna do Rio",
-   "cat": "esporte"
   }
  ],
  "acervo": [
@@ -162,45 +162,40 @@
   }
  ],
  "manchete": {
-  "kicker": "Criptografia e criptomoedas",
-  "titulo": "Anthropic e OpenAI dizem que falhas de criptografia achadas por IA não são ameaça imediata; bitcoin segue perto de US$ 43 mil",
-  "resumo": "Em declaração conjunta neste sábado, as duas empresas afirmaram que modelos ainda não lançados encontraram fraquezas matemáticas antigas em parte da criptografia da internet, mas que os padrões pós-quânticos do NIST não são afetados. O bitcoin, que chegou perto de US$ 41 mil, era negociado a cerca de US$ 43,5 mil no fim da tarde, ainda em queda de quase 10% em 24 horas.",
-  "entenda": "A sequência de quedas começou na quarta-feira (2), quando a Agência de Segurança Nacional dos EUA (NSA) pediu que empresas migrem \"imediatamente\" para a criptografia pós-quântica, apoio que Apple, OpenAI, Anthropic e outras empresas de tecnologia deram citando avanços recentes da inteligência artificial em pesquisa de segurança. Na nota deste sábado, Anthropic e OpenAI disseram ter avisado o governo americano sobre as descobertas, mas não informaram quais algoritmos têm as fraquezas nem se as assinaturas digitais usadas pelo bitcoin estão entre eles; as duas anteciparam para o primeiro semestre de 2027 a migração dos próprios sistemas. Não há demonstração pública de que a criptografia do bitcoin tenha sido quebrada. Mesmo assim, corretoras passaram a transferir moedas para endereços considerados mais protegidos, e a semana somou liquidações de apostas alavancadas acima de US$ 4 bilhões e resgates de US$ 716 milhões em fundos de bitcoin na quinta. O Standard Chartered cortou sua projeção para o fim de 2026 de US$ 100 mil para US$ 60 mil.",
+  "kicker": "Oriente Médio",
+  "titulo": "Israel diz ter matado em Gaza o chefe do braço armado do Hamas, apesar do cessar-fogo",
+  "resumo": "O Exército israelense afirmou que um ataque aéreo na madrugada deste domingo contra um apartamento na Cidade de Gaza matou Nafez Sabih, comandante das Brigadas Al-Qassam; fontes ligadas ao Hamas confirmaram a morte à AFP. A agência palestina Wafa relatou ao menos quatro mortos no prédio, e o Hamas ainda não havia se manifestado oficialmente.",
+  "entenda": "O cessar-fogo em Gaza, mediado pelos Estados Unidos, está em vigor desde outubro do ano passado, mas as conversas sobre a segunda fase, que trata do desarmamento do Hamas e da desmilitarização do território, estão paradas. Israel defende que o desarmamento venha primeiro e tem mantido ataques contra lideranças do grupo durante a trégua; o Hamas e os mediadores propõem um processo em etapas, ligado à retirada das tropas israelenses e à reconstrução. Em nota conjunta, o premiê Benjamin Netanyahu e o ministro da Defesa, Israel Katz, disseram que Sabih tentava reconstruir a capacidade militar do grupo e atrapalhava o desarmamento, o que, segundo eles, viola os termos da trégua. Katz afirmou que a política continuará até o Hamas ser desmantelado.",
   "fatos": [
-   "Na semana, o bitcoin acumula perda de cerca de 25% e precisaria subir mais de 180% para voltar ao recorde de outubro de 2025",
-   "A Binance começou a mover reservas para endereços cujas chaves públicas nunca apareceram na rede e criou um fundo de US$ 10 milhões para a transição pós-quântica; a River transfere cerca de 32 mil bitcoins",
-   "O mercado cripto funciona sem pausa; a bolsa brasileira e o câmbio só voltam a operar na segunda-feira, dia em que o governo deve apresentar a PEC do ajuste fiscal"
+   "Sabih é o quinto chefe do braço armado do Hamas morto por Israel desde o início da guerra, em outubro de 2023; o antecessor, Mohammed Odeh, foi morto em maio",
+   "Segundo Katz, as forças israelenses controlam cerca de 70% da Faixa de Gaza como \"zona de segurança\"",
+   "As autoridades de saúde de Gaza contabilizam 74.812 palestinos mortos e mais de 176 mil feridos desde 2023; a mídia palestina diz que uma criança de 6 anos está entre os mortos do ataque desta madrugada"
   ],
   "fontes": [
    {
-    "n": "The Block",
-    "u": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
-    "d": "declaração e corretoras"
+    "n": "Euronews",
+    "u": "https://www.euronews.com/2026/12/06/israel-says-its-forces-targeted-head-of-hamas-military-wing-in-gaza",
+    "d": "confirmação e contexto"
    },
    {
-    "n": "Bitcoin Magazine",
-    "u": "https://bitcoinmagazine.com/news/anthropic-openai-encryption-no-threat",
-    "d": "sem ameaça imediata"
+    "n": "Times of Israel",
+    "u": "https://www.timesofisrael.com/liveblog_entry/latest-chief-of-hamass-military-wing-killed-in-gaza-strike-palestinian-media-reports/",
+    "d": "relatos palestinos"
    },
    {
-    "n": "The Hacker News",
-    "u": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-    "d": "falhas na criptografia"
+    "n": "Il Sole 24 Ore",
+    "u": "https://en.ilsole24ore.com/art/israel-kills-hamas-military-leader-in-gaza-AJwTuedC",
+    "d": "vítimas e local"
    },
    {
-    "n": "SpaceMoney",
-    "u": "https://www.spacemoney.com.br/investimentos/bitcoin-hoje/bitcoin-recupera-us-44-6-mil-alerta-criptografico",
-    "d": "cotação deste sábado"
+    "n": "SBS News",
+    "u": "https://news.sbs.co.kr/english/article.do?news_id=N1008879950",
+    "d": "impasse da trégua"
    },
    {
-    "n": "Seu Dinheiro",
-    "u": "https://www.seudinheiro.com/2026/bolsa-dolar/bitcoin-btc-derrete-mais-15-se-aproxima-dos-us-40-mil-e-liquidacoes-superam-os-us-4-bilhoes-mlim/",
-    "d": "liquidações e ETFs"
-   },
-   {
-    "n": "Economic News Brasil",
-    "u": "https://economicnewsbrasil.com.br/2026/12/05/queda-do-bitcoin-recuperacao-recorde/",
-    "d": "distância do recorde"
+    "n": "TSF",
+    "u": "https://www.tsf.pt/mundo/artigo/israel-anuncia-morte-do-chefe-militar-do-hamas-em-gaza/18156003",
+    "d": "anúncio israelense"
    }
   ]
  },
@@ -209,13 +204,67 @@
    "id": "politica",
    "nome": "Política",
    "cor": "--pol",
-   "nota": "Dosimetria a um voto da maioria e oposição mira anistia",
+   "nota": "Bolsonaro deixa hospital e Lula volta ao trabalho na segunda",
    "itens": [
     {
+     "kicker": "Bolsonaro",
+     "quando": "Ontem",
+     "titulo": "Bolsonaro recebe alta após 16 dias internado em Brasília e volta à prisão domiciliar",
+     "resumo": "O ex-presidente deixou o hospital DF Star no sábado, onde estava desde 20 de novembro, quando foi tratado de obstrução intestinal e de pneumonia por broncoaspiração nos dois pulmões. Ele seguirá com acompanhamento médico em casa, onde cumpre a pena de 27 anos e 3 meses pela trama golpista, em regime domiciliar autorizado por Alexandre de Moraes em março.",
+     "foto": {
+      "src": "https://imagens.ebc.com.br/TFOuOSXEZsk9nP8IR3o0g22YBBQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/12/24/mcm_1720.jpg?itok=uTwtw3Tw",
+      "credito": "Marcelo Camargo/Agência Brasil (arquivo)"
+     },
+     "fontes": [
+      {
+       "n": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/jair-bolsonaro-recebe-alta-apos-16-dias-internado-em-brasilia"
+      },
+      {
+       "n": "SBT News",
+       "u": "https://sbtnews.sbt.com.br/noticia/politica/ex-presidente-bolsonaro-recebe-alta-do-hospital"
+      },
+      {
+       "n": "O Antagonista",
+       "u": "https://oantagonista.com.br/brasil/bolsonaro-recebe-alta-apos-16-dias-internado/"
+      }
+     ]
+    },
+    {
+     "kicker": "Presidência",
+     "quando": "Ontem",
+     "titulo": "Lula retira lesão de pele do braço e faz cirurgia nas pálpebras; presidente faz live hoje às 11h",
+     "resumo": "No Hospital Sírio-Libanês, em São Paulo, o presidente teve retirada uma lesão basocelular do braço direito e passou por blefaroplastia nas pálpebras inferiores; segundo o boletim, sem intercorrências. Ele voltou a Brasília e deve retomar a agenda na segunda, mesmo dia previsto para o envio da PEC fiscal; neste domingo, faz transmissão ao vivo com o deputado André Janones.",
+     "fontes": [
+      {
+       "n": "Times Brasil",
+       "u": "https://timesbrasil.com.br/brasil/politica/lula-lesao-basocelular-braco-cirurgia-palpebras/"
+      },
+      {
+       "n": "Correio",
+       "u": "https://www.correio24horas.com.br/brasil/lula-passa-por-duas-cirurgias-em-sao-paulo-saiba-o-estado-de-saude-1226"
+      },
+      {
+       "n": "InfoMoney",
+       "u": "https://www.infomoney.com.br/politica/janones-anuncia-que-lula-fara-transmissao-ao-vivo-neste-domingo-6/"
+      }
+     ]
+    },
+    {
      "kicker": "STF",
-     "quando": "Hoje",
-     "titulo": "Lei da Dosimetria tem 5 votos a 0 no STF e fica a um voto da maioria; faltam cinco ministros",
-     "resumo": "Kassio Nunes Marques acompanhou o relator, Alexandre de Moraes, ao considerar que derrubar as regras seria interferência desproporcional do Judiciário na política penal definida pelo Congresso. Ainda não votaram Edson Fachin, Cármen Lúcia, Luiz Fux, André Mendonça e Flávio Dino; a sessão virtual vai até 23h59 de 15 de dezembro, salvo pedido de vista ou destaque.",
+     "quando": "Ontem",
+     "titulo": "Lei da Dosimetria tem 5 votos a 0 no STF e fica a um voto da maioria",
+     "resumo": "Kassio Nunes Marques acompanhou o relator, Alexandre de Moraes, pela validade das regras que podem reduzir penas dos condenados pelo 8 de Janeiro, entre eles Bolsonaro. Faltam votar Fachin, Cármen Lúcia, Fux, Mendonça e Dino; a sessão virtual vai até 15 de dezembro, salvo pedido de vista ou destaque.",
+     "lados": [
+      {
+       "quem": "Oposição (PL)",
+       "txt": "Sóstenes Cavalcante diz que a lei pouco ajuda os condenados e que a luta pela anistia continua; Carlos Jordy afirma que a dosimetria nunca foi o objetivo do grupo."
+      },
+      {
+       "quem": "Autores das ações",
+       "txt": "PT, PSOL, PDT e ABI sustentam que a lei teve vício na tramitação e funciona como anistia indireta a crimes contra a democracia; Moraes escreveu em seu voto que uma anistia a esses crimes seria inconstitucional."
+      }
+     ],
      "foto": {
       "src": "https://imagens.ebc.com.br/Y0MdHLowVhQ7hfF8kYU46OeB2TU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/_supremo_tribunal_federal250620213574.jpg?itok=pYUuoiCA",
       "credito": "Fabio Rodrigues Pozzebom/Agência Brasil (arquivo)"
@@ -234,48 +283,18 @@
        "u": "https://sbtnews.sbt.com.br/noticia/politica/stf-tem-5x0-a-favor-da-dosimetria-que-pode-beneficiar-bolsonaro"
       },
       {
-       "n": "CNN Brasil",
-       "u": "https://www.cnnbrasil.com.br/politica/stf-julga-constitucionalidade-lei-da-dosimetria/"
-      }
-     ]
-    },
-    {
-     "kicker": "Anistia",
-     "quando": "Hoje",
-     "titulo": "Oposição diz que a dosimetria não encerra a disputa e aposta na eleição do comando do Congresso para retomar a anistia",
-     "resumo": "Líderes do PL afirmam que a redução de penas chega tarde e que a prioridade segue sendo a anistia aos condenados do 8 de Janeiro; o partido quer lançar Rogério Marinho contra Davi Alcolumbre no Senado e ter candidato próprio na Câmara em fevereiro. A defesa de Jair Bolsonaro prepara pedido de revisão da pena caso a lei seja validada.",
-     "lados": [
-      {
-       "quem": "Oposição (PL)",
-       "txt": "Sóstenes Cavalcante diz que a lei pouco ajuda os condenados e que a luta pela anistia continua; Carlos Jordy afirma que a dosimetria nunca foi o objetivo do grupo."
-      },
-      {
-       "quem": "Autores das ações",
-       "txt": "PT, PSOL, PDT e ABI sustentam que a lei teve vício na tramitação e funciona como anistia indireta a crimes contra a democracia; Moraes escreveu em seu voto que uma anistia a esses crimes seria inconstitucional."
-      }
-     ],
-     "fontes": [
-      {
-       "n": "Alagoas 24 Horas",
-       "u": "https://www.alagoas24horas.com.br/1779071/oposicao-diz-que-dosimetria-nao-encerra-batalha-e-insistira-em-anistia/"
-      },
-      {
        "n": "Vermelho",
        "u": "https://vermelho.org.br/2026/12/05/stf-chega-a-cinco-votos-pela-dosimetria-e-pl-insiste-em-anistia/"
       },
       {
-       "n": "Acesse Política",
-       "u": "https://acessepolitica.com.br/noticia/184991/oposicao-mantem-ofensiva-pela-anistia-e-aposta-na-eleicao-do-comando-do-congresso"
-      },
-      {
-       "n": "Diário do Centro do Mundo",
-       "u": "https://www.diariodocentrodomundo.com.br/defesa-bolsonaro-pedido-reducao-pena-lei-dosimetria-stf"
+       "n": "Alagoas 24 Horas",
+       "u": "https://www.alagoas24horas.com.br/1779071/oposicao-diz-que-dosimetria-nao-encerra-batalha-e-insistira-em-anistia/"
       }
      ]
     },
     {
      "kicker": "Eleição no Rio",
-     "quando": "Ontem",
+     "quando": "04/12",
      "titulo": "Zanin e Moraes votam para rejeitar o recurso do PSD que pede segundo turno entre Douglas Ruas e Eduardo Paes no Rio",
      "resumo": "O relator, Cristiano Zanin, propôs encerrar a ação sem analisar o mérito, porque ainda há recursos pendentes no TSE pelos quais o tema pode chegar ao STF; Moraes o acompanhou, e o placar está em 2 a 0. Com a anulação dos votos de Anthony Garotinho, Ruas (PL) passou a 50,88% dos válidos e foi declarado eleito no primeiro turno; o julgamento vai até 15 de dezembro, três dias antes da diplomação.",
      "lados": [
@@ -306,54 +325,6 @@
        "u": "https://www.metropoles.com/brasil/douglas-ruas-defende-dialogo-com-lula-e-hora-de-tratarmos-do-que-nos-une"
       }
      ]
-    },
-    {
-     "kicker": "Supremo",
-     "quando": "Ontem",
-     "titulo": "Lula diz que \"não há pressa\" para indicar uma ministra negra ao STF e lembra que terá quatro vagas no novo mandato",
-     "resumo": "A declaração foi feita no Uruguai, onde Lula recebeu o primeiro Prêmio Pepe Mujica, ao ver um cartaz com o pedido. Segue aberta a vaga de Luís Roberto Barroso, depois que o Senado rejeitou Jorge Messias em abril; Fux, Cármen Lúcia e Gilmar Mendes completam 75 anos até 2030.",
-     "fontes": [
-      {
-       "n": "CNN Brasil",
-       "u": "https://www.cnnbrasil.com.br/politica/lula-reage-a-pedidos-de-ministra-negra-no-stf-nao-podem-ter-pressa/"
-      },
-      {
-       "n": "SBT News",
-       "u": "https://sbtnews.sbt.com.br/noticia/politica/nao-podem-ter-pressa-diz-lula-sobre-ministra-negra-no-stf"
-      },
-      {
-       "n": "Revista Oeste",
-       "u": "https://revistaoeste.com/politica/lula-diz-que-nao-tem-pressa-para-indicar-ministra-negra-ao-stf/"
-      },
-      {
-       "n": "O Tempo",
-       "u": "https://www.otempo.com.br/politica/governo/2026/12/4/apos-pedido-em-cartaz-lula-diz-que-nao-e-preciso-ter-pressa-para-ministra-negra-no-stf"
-      }
-     ]
-    },
-    {
-     "kicker": "Caso Master",
-     "quando": "Ontem",
-     "titulo": "FGC afasta o presidente após revelação de mensagens com Daniel Vorcaro; Zanin vota contra obrigar o Senado a instalar a CPI do Master",
-     "resumo": "O conselho do Fundo Garantidor de Créditos afastou Daniel Lima de forma preventiva e abriu investigação interna com profissionais externos, depois que a revista piauí revelou a proximidade dele com o ex-controlador do Banco Master; Genaro Dueire Lins assume interinamente. No STF, Zanin votou contra o pedido do senador Alessandro Vieira (MDB-SE) para obrigar Davi Alcolumbre a dar andamento à CPI, afirmando que não há prazo legal para isso.",
-     "fontes": [
-      {
-       "n": "SBT News",
-       "u": "https://sbtnews.sbt.com.br/noticia/economia/fgc-afasta-presidente-apos-revelacao-de-conversa-com-vorcaro"
-      },
-      {
-       "n": "Bahia Notícias",
-       "u": "https://www.bahianoticias.com.br/noticia/324328-fgc-afasta-diretor-presidente-daniel-lima-apos-vazamento-de-conversas-com-dono-do-banco-master"
-      },
-      {
-       "n": "NeoFeed",
-       "u": "https://neofeed.com.br/negocios/bc-brb-e-agora-fgc-o-efeito-domino-das-relacoes-de-daniel-vorcaro-no-sistema-financeiro/"
-      },
-      {
-       "n": "Metrópoles",
-       "u": "https://www.metropoles.com/colunas/grande-angular/zanin-vota-contra-acao-para-obrigar-alcolumbre-a-instalar-cpi-do-master"
-      }
-     ]
     }
    ]
   },
@@ -361,59 +332,69 @@
    "id": "economia",
    "nome": "Economia",
    "cor": "--eco",
-   "nota": "PEC fiscal na segunda e bitcoin ainda em baixa",
+   "nota": "PEC fiscal na segunda e bitcoin no fundo do poço do medo",
    "itens": [
     {
      "kicker": "Contas públicas",
-     "quando": "Hoje",
-     "titulo": "Lula dá aval à PEC do ajuste fiscal, que deve ser protocolada no Senado na segunda; meta é aprovar antes do Orçamento, em 17/12",
-     "resumo": "O texto prevê corte de emendas parlamentares, travas para gastos obrigatórios como os da Previdência quando a dívida pública subir e mudanças no pagamento de precatórios; o Planalto diz que os pisos de saúde e educação e os benefícios sociais ficam de fora. O relator deve ser o senador Camilo Santana (PT-CE), escolhido para a Casa Civil, e as medidas são preparadas com Luiz Carlos Trabuco, futuro ministro da Fazenda. Como é emenda constitucional, precisa de 49 votos em dois turnos no Senado antes de seguir para a Câmara.",
+     "quando": "Ontem",
+     "titulo": "PEC do ajuste fiscal, aprovada por Lula, deve chegar ao Senado amanhã e mira até R$ 80 bilhões em 2027",
+     "resumo": "Segundo relatos da imprensa, a proposta reúne corte de emendas parlamentares, limites a despesas obrigatórias quando a dívida atingir certos níveis e regras para gastos hoje fora do arcabouço; o Planalto diz que pisos de saúde e educação e benefícios sociais ficam de fora. Camilo Santana (PT-CE) deve relatar o texto, e a meta é aprová-lo antes da votação do Orçamento, em 17 de dezembro.",
+     "lados": [
+      {
+       "quem": "Governo",
+       "txt": "Diz que o objetivo é equilibrar as contas sem reduzir direitos nem cortar benefícios sociais, e escalou senadores do PT para acelerar a tramitação."
+      },
+      {
+       "quem": "Congresso e oposição",
+       "txt": "A líder do PP no Senado, Tereza Cristina, cobra transparência sobre o texto final; o relator do Orçamento, Eduardo Braga, diz não ver base para prever superávit sem novas medidas; o PL critica ajuste centrado em arrecadação."
+      }
+     ],
      "foto": {
       "src": "fotos/real.jpg",
       "credito": "José Cruz/Agência Brasil (arquivo)"
      },
      "fontes": [
       {
-       "n": "Rádio Pampa (CNN)",
-       "u": "https://www.radiopampa.com.br/lula-da-aval-a-pec-de-ajuste-fiscal-texto-sera-apresentado-nesta-segunda-feira/"
+       "n": "CNN Brasil",
+       "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/lula-da-aval-a-pec-de-ajuste-fiscal-texto-sera-apresentado-na-segunda-7/"
       },
       {
-       "n": "O Povo",
-       "u": "https://www.opovo.com.br/noticias/politica/2026/12/05/lula-negocia-ministerios-stf-julga-dosimetria-fachin-cobra-pf-resumo-da-semana-em-brasilia.html"
+       "n": "Hora Brasília",
+       "u": "https://horabrasilia.com.br/2026/12/nova-pec-do-ajuste-fiscal/"
       },
       {
-       "n": "Tribuna do Sertão",
-       "u": "https://www.tribunadosertao.com.br/financas/2026/12/04/1037058-alcolumbre-defendeu-em-reuniao-com-lula-que-novo-pacote-fiscal-comece-pelo-senado-dizem-aliados"
+       "n": "Midiamax",
+       "u": "https://midiamax.com.br/brasil/2026/lula-aprova-pec-ajuste-fiscal-texto-deve-ser-protocolado-nesta-segunda/"
       },
       {
-       "n": "Brasil em Folhas",
-       "u": "https://brasilemfolhas.com.br/2026/12/governo-lula-envia-novo-pacote-fiscal-ao-senado-na-segunda-feira/"
+       "n": "Congresso em Foco",
+       "u": "https://www.congressoemfoco.com.br/noticia/131578/pacote-fiscal-atrai-criticas-da-esquerda-a-direita-no-congresso"
       }
      ]
     },
     {
      "kicker": "Criptomoedas",
      "quando": "Hoje",
-     "titulo": "Bitcoin cai até perto de US$ 41 mil, ensaia alta após nota de Anthropic e OpenAI e termina o sábado em baixa",
-     "resumo": "A moeda chegou a cerca de US$ 41 mil, subiu a US$ 44,6 mil depois da declaração das empresas de IA e voltou a US$ 43,5 mil no fim da tarde, segundo o The Block. Ether e solana recuaram de 12% a 14% em 24 horas; as liquidações em contratos futuros passaram de US$ 4 bilhões, segundo a CoinGlass.",
+     "titulo": "Bitcoin amanhece perto de US$ 44 mil e índice de medo do mercado cripto bate mínima histórica",
+     "resumo": "Na manhã deste domingo, a moeda era negociada a cerca de US$ 44 mil, ainda em queda de 1,2% em 24 horas e de quase 26% em sete dias, depois de tocar US$ 41 mil no sábado. O índice de medo e ganância da CoinMarketCap chegou a 2, o menor da série, e as liquidações de apostas alavancadas somaram US$ 4,34 bilhões no sábado, segundo a CoinGlass.",
      "fontes": [
       {
+       "n": "BitNotícias",
+       "u": "https://bitnoticias.com.br/noticias/preco-do-bitcoin-hoje-06-de-dezembro-de-2026/"
+      },
+      {
+       "n": "Bitbase",
+       "u": "https://bitbase.com/pt-BR/news/why-is-bitcoin-price-down-today-5"
+      },
+      {
        "n": "SpaceMoney",
-       "u": "https://www.spacemoney.com.br/investimentos/bitcoin-hoje/bitcoin-recupera-us-44-6-mil-alerta-criptografico"
-      },
-      {
-       "n": "The Block",
-       "u": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786"
-      },
-      {
-       "n": "Seu Dinheiro",
-       "u": "https://www.seudinheiro.com/2026/bolsa-dolar/bitcoin-btc-derrete-mais-15-se-aproxima-dos-us-40-mil-e-liquidacoes-superam-os-us-4-bilhoes-mlim/"
+       "u": "https://www.spacemoney.com.br/investimentos/bitcoin-hoje/ciclo-quatro-anos-bitcoin-piso-29-mil"
       }
      ]
     },
     {
      "kicker": "Mercado",
-     "quando": "Ontem",
+     "quando": "04/12",
      "titulo": "Dólar fecha a semana com alta de 3,5%, e Ibovespa acumula queda de 3,56% com o pacote fiscal adiado",
      "resumo": "Na sexta, a moeda subiu pelo quinto pregão seguido e terminou a R$ 5,708, enquanto a bolsa caiu 0,25%, para 170,3 mil pontos, na quarta baixa consecutiva. Os juros dos títulos do Tesouro também subiram, e os prefixados voltaram a pagar mais de 14% ao ano, devolvendo parte do alívio que se seguiu ao anúncio de Trabuco para a Fazenda.",
      "fontes": [
@@ -434,26 +415,6 @@
        "u": "https://infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-04122026"
       }
      ]
-    },
-    {
-     "kicker": "Estados Unidos",
-     "quando": "Ontem",
-     "titulo": "EUA fecham 6 mil vagas em novembro, mas mercado ainda espera alta de juros do Fed na quarta",
-     "resumo": "A previsão era de abertura de 90 mil postos, e os dados de setembro e outubro foram revisados para baixo; a taxa de desemprego caiu de 4,1% para 4,0%, com menos gente procurando trabalho. Analistas ouvidos pelo InfoMoney apontam a inflação como a preocupação do Fed, e as apostas indicam alta de 0,25 ponto, para a faixa de 4% a 4,25%, na reunião de 9 de dezembro, mesmo dia da decisão do Copom.",
-     "fontes": [
-      {
-       "n": "InfoMoney",
-       "u": "https://www.infomoney.com.br/mercados/payroll-dos-eua-estagnacao-juros-fed/"
-      },
-      {
-       "n": "BP Money",
-       "u": "https://bpmoney.com.br/economia/internacional-economia/payroll-eua-novembro-fecha-6-mil-vagas/"
-      },
-      {
-       "n": "Seu Dinheiro",
-       "u": "https://www.seudinheiro.com/2026/bolsa-dolar/wall-street-4-12-26-lils/"
-      }
-     ]
     }
    ]
   },
@@ -461,39 +422,55 @@
    "id": "brasil",
    "nome": "Brasil",
    "cor": "--bra",
-   "nota": "Domingo de temporais e violência policial em debate",
+   "nota": "Domingo ainda de temporais e praia cercada para Shakira",
    "itens": [
     {
      "kicker": "Clima",
      "quando": "Hoje",
-     "titulo": "Inmet alerta para tempestades no Sudeste, Sul e Centro-Oeste, com domingo mais crítico na Grande SP, na Zona da Mata e na serra do Rio",
-     "resumo": "O instituto aponta risco de alagamentos, enxurradas e deslizamentos no Sudeste, onde o solo já está encharcado; a Defesa Civil de São Paulo mantém alerta até domingo para chuva forte, raios, ventos e granizo. No Sul, o domingo deve ter temporais em boa parte da região, e a chuva continua na segunda no Paraná e no leste de Santa Catarina.",
+     "titulo": "Domingo segue com risco de temporais no Sudeste e no Centro-Oeste; Cuiabá volta a ter ruas alagadas",
+     "resumo": "A Defesa Civil de São Paulo mantém alerta até este domingo para chuva forte, ventos e granizo, e o Inmet chegou a ter 221 avisos em 19 estados e no DF no sábado, com nível de perigo em boa parte de SP, RJ e MG. Em Mato Grosso, depois de alagamentos em avenidas de Cuiabá no sábado, 141 municípios estão sob aviso de tempestade até a noite; o Sul deve ter nova instabilidade entre hoje e segunda.",
      "foto": {
       "src": "https://imagens.ebc.com.br/mkkkb_6IiPWVr4nQg-p5WTqirag=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/tnrgo_abr_130220193111.jpg?itok=zxp2ihDE",
       "credito": "Tânia Rêgo/Agência Brasil (arquivo)"
      },
      "fontes": [
       {
-       "n": "Agência Brasil",
-       "u": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/tempestades-atingem-sudeste-centro-oeste-e-sul-neste-fim-de-semana"
-      },
-      {
        "n": "Agência SP",
-       "u": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-mantem-alerta-ate-domingo-6-no-estado-de-sao-paulo-com-previsao-de-chuvas-ventos-e-granizo/"
+       "u": "https://www.agenciasp.sp.gov.br/defesa-civil/temperaturas-amenas-e-chuvas-persistentes-marcam-o-primeiro-fim-de-semana-de-dezembro-em-sao-paulo/"
       },
       {
-       "n": "InfoMoney",
-       "u": "https://www.infomoney.com.br/brasil/defesa-civil-de-sp-preve-tempo-instavel-e-temperaturas-amenas-no-final-de-semana/"
+       "n": "Mix Vale",
+       "u": "https://www.mixvale.com.br/2026/12/05/alerta-do-inmet-coloca-19-estados-e-o-df-sob-risco-de-tempestade-com-ventos-de-100-km-h-e-granizo/"
       },
       {
-       "n": "Blog do Lago (Simepar)",
-       "u": "https://blogdolago.com.br/manchetes-do-dia-5-de-dezembro-de-2026"
+       "n": "JB News",
+       "u": "https://jbnews.com.br/apos-alagamentos-em-cuiaba-inmet-alerta-para-tempestades-em-141-municipios-de-mt-neste-domingo/"
+      }
+     ]
+    },
+    {
+     "kicker": "Santa Catarina",
+     "quando": "Hoje",
+     "titulo": "Balneário Camboriú cerca 9% da Praia Central para show pago de Shakira no Réveillon, e MP apura legalidade",
+     "resumo": "A área cedida soma quase 55 mil metros quadrados, em 1,3 km dos 5,8 km de orla, no trecho do Pontal Norte. O Ministério Público de Santa Catarina deu cinco dias para a prefeitura enviar a planta do evento e dados sobre gasto público, e a Superintendência do Patrimônio da União analisa a cessão; a prefeitura nega bloqueio total e cita ganhos para o turismo.",
+     "fontes": [
+      {
+       "n": "Folha de S.Paulo (via Piranot)",
+       "u": "https://www.piranot.com.br/2026/12/06/noticias/brasil/balneario-camboriu-cerca-praia-central-show-shakira-reveillon/"
+      },
+      {
+       "n": "Gazeta do Povo",
+       "u": "https://www.gazetadopovo.com.br/turismo/como-sera-o-reveillon-de-balneario-camboriu-com-shakira-e-15-minutos-de-fogos/"
+      },
+      {
+       "n": "Portal Pop Mais",
+       "u": "https://portalpopmais.com.br/mp-investiga-show-shakira-na-praia/"
       }
      ]
     },
     {
      "kicker": "Segurança pública",
-     "quando": "Hoje",
+     "quando": "Ontem",
      "titulo": "Estudo da UFF aponta danos duradouros à saúde e à rotina de moradores após as operações Escudo e Verão na Baixada Santista",
      "resumo": "O relatório, feito com a Defensoria Pública de SP, contabiliza 82 civis mortos nas operações de 2023 a 2025 e relata ansiedade, insônia e interrupção de aulas e atendimentos de saúde. A Secretaria da Segurança Pública afirma que cada morte é investigada pela polícia, com acompanhamento do Ministério Público e do Judiciário, e que as imagens das câmeras corporais foram compartilhadas.",
      "foto": {
@@ -516,20 +493,8 @@
      ]
     },
     {
-     "kicker": "Rio de Janeiro",
-     "quando": "Ontem",
-     "titulo": "Polícia Civil do Rio faz operação contra lavagem de dinheiro do tráfico ligado ao Comando Vermelho em quatro estados",
-     "resumo": "A Operação Véu de Ouro cumpriu mandados contra 25 pessoas e empresas no Rio, no Amazonas, no Paraná e no DF; um escritório de contabilidade com faturamento declarado de cerca de R$ 14 mil por mês teria movimentado R$ 18,8 milhões. A mulher do ex-deputado estadual TH Joias, preso desde 2025, foi alvo, mas não foi encontrada.",
-     "fontes": [
-      {
-       "n": "Agência Brasil",
-       "u": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/operacao-no-rio-mira-lavagem-de-dinheiro-pelo-comando-vermelho"
-      }
-     ]
-    },
-    {
      "kicker": "Queimadas",
-     "quando": "Ontem",
+     "quando": "04/12",
      "titulo": "PF abre inquéritos sobre incêndios em quatro municípios do Pará e prepara novas investigações",
      "resumo": "As apurações, sigilosas, tratam de focos em Alter do Chão, Santarém, Uruará e Mojuí; Juruti, Oriximiná e Óbidos devem ser os próximos. A medida vem depois de a Justiça Federal mandar a PF investigar as queimadas, que já atingem aldeias indígenas; o estado teve 14.582 focos em novembro, o maior número do país.",
      "foto": {
@@ -554,26 +519,6 @@
        "u": "https://www.correiobraziliense.com.br/brasil/2026/12/7549497-justica-manda-pf-investigar-queimadas-e-cobra-dados-sobre-ar-no-para.html"
       }
      ]
-    },
-    {
-     "kicker": "São Paulo",
-     "quando": "Ontem",
-     "titulo": "Diretor da Defesa Civil de Salto morre três semanas após explosão em fábrica de solventes",
-     "resumo": "Márcio José Paludeto, de 62 anos, estava internado desde o incêndio de 13 de novembro, que durou mais de 24 horas e deixou 12 feridos, entre eles quatro bombeiros. Segundo o Jornal de Itu, ele é a segunda vítima fatal do caso; um bombeiro segue em estado grave.",
-     "fontes": [
-      {
-       "n": "Metrópoles",
-       "u": "https://www.metropoles.com/sao-paulo/diretor-da-defesa-civil-de-salto-morre-3-semanas-apos-explosao-em-fabrica"
-      },
-      {
-       "n": "Cruzeiro FM",
-       "u": "https://www.cruzeirofm.com.br/2026/12/04/noticias/diretor-da-defesa-civil-de-salto-morre-tres-semanas-apos-explosao-em-fabrica-quimica/"
-      },
-      {
-       "n": "Jornal de Itu",
-       "u": "https://www.jornaldeitu.com.br/morre-diretor-da-defesa-civil-de-salto-segunda-vitima-fatal-da-explosao-na-pyrozzar"
-      }
-     ]
     }
    ]
   },
@@ -581,35 +526,61 @@
    "id": "mundo",
    "nome": "Mundo",
    "cor": "--int",
-   "nota": "Fuzilamento no Texas, ataques na Ucrânia e Irã em Doha",
+   "nota": "Morte de chefe do Hamas, Ormuz em chamas e Gâmbia apura",
    "itens": [
     {
-     "kicker": "Estados Unidos",
+     "kicker": "Irã",
      "quando": "Hoje",
-     "titulo": "EUA executam por fuzilamento o autor do massacre de Fort Hood, no primeiro caso da Justiça Militar desde 1945",
-     "resumo": "O ex-major Nidal Hasan, de 56 anos, que matou 13 pessoas na base do Texas em 2009, teve a morte confirmada às 13h17 locais (16h17 em Brasília), diante de 55 sobreviventes e parentes de vítimas. O pelotão teve 14 militares voluntários; o governo chegou a cogitar transmitir a execução pela internet, mas desistiu após críticas.",
+     "titulo": "Irã diz que cinco petroleiros pegaram fogo perto de Ormuz; EUA afirmam que rota está livre de minas",
+     "resumo": "Segundo a Guarda Revolucionária, os navios usavam uma rota não autorizada, com localização desligada, e sofreram explosões na noite de sábado; não há informação sobre vítimas, e a versão não foi verificada de forma independente. O Comando Central dos EUA diz que mais de 4 mil navios cruzaram o estreito sob escolta nos últimos meses; no Fórum de Doha, o chanceler Abbas Araghchi afirmou que só uma solução negociada encerra a guerra.",
+     "lados": [
+      {
+       "quem": "Irã",
+       "txt": "Diz que o estreito segue fechado, que o tráfego caiu para cinco ou seis navios por dia e que o bloqueio é consequência dos ataques de EUA e Israel."
+      },
+      {
+       "quem": "Estados Unidos",
+       "txt": "Afirmam que milhares de navios passaram sob proteção americana e que as rotas internacionais estão desimpedidas."
+      }
+     ],
      "fontes": [
       {
-       "n": "Gazeta do Povo",
-       "u": "https://www.gazetadopovo.com.br/mundo/eua-fuzilamento-militar-nidal-hasan-fort-hood/"
+       "n": "Infobae/EFE",
+       "u": "https://www.infobae.com/america/agencias/2026/12/06/iran-dice-que-cinco-petroleros-se-incendiaron-durante-un-trasvase-de-crudo-en-ormuz/"
       },
       {
-       "n": "Diário do Nordeste",
-       "u": "https://diariodonordeste.verdesmares.com.br/ultima-hora/mundo/quem-foi-nidal-hasan-militar-executado-por-fuzilamento-nos-eua-pela-primeira-vez-desde-a-2-guerra-1.3810115"
+       "n": "O Liberal",
+       "u": "https://www.oliberal.com/mundo/araghchi-diz-que-negociacao-e-unica-saida-para-encerrar-guerra-dos-eua-contra-o-ira-1.1201625"
       },
       {
-       "n": "ICL Notícias",
-       "u": "https://iclnoticias.com.br/eua-fuzilam-ex-major-na-primeria-execucao/"
+       "n": "Terra Brasil Notícias",
+       "u": "https://terrabrasilnoticias.com/2026/12/ira-diz-ter-apreendido-embarcacao-nao-tripulada-dos-eua-apos-queda-de-f-16-proximo-a-ormuz/"
+      }
+     ]
+    },
+    {
+     "kicker": "África",
+     "quando": "Hoje",
+     "titulo": "Barrow lidera apuração parcial na Gâmbia e resultado oficial é esperado para hoje",
+     "resumo": "Com cerca de 19% dos votos contados, o presidente Adama Barrow, que busca o terceiro mandato, tinha 49%, contra 30% de Ousainou Darboe e 15% de Talib Bensouda. Nos primeiros distritos, em Banjul, o desempenho de Barrow ficou bem abaixo do de 2021, e só o presidente da comissão eleitoral pode anunciar o resultado oficial.",
+     "fontes": [
+      {
+       "n": "N Globe News",
+       "u": "https://nglobenews.com/en/article/gambia-presidential-election-barrow-early-lead-2026-12-06"
       },
       {
-       "n": "Observador",
-       "u": "https://observador.pt/especiais/major-do-exercito-dos-eua-e-o-primeiro-fuzilado-em-80-anos-quem-e-nidal-hasan"
+       "n": "Afreeque",
+       "u": "https://afreeque.com/en/news/gambia-election-barrow-falls-to-38-6-in-banjul"
+      },
+      {
+       "n": "News Ghana",
+       "u": "https://newsghana.com.gh/gambia-election-barrow-leads-after-eight-of-53-constituencies/"
       }
      ]
     },
     {
      "kicker": "Guerra na Ucrânia",
-     "quando": "Hoje",
+     "quando": "Ontem",
      "titulo": "Ataques russos matam ao menos 12 na Ucrânia e atingem a hidrelétrica de Kaniv; Europa pede retomada das negociações",
      "resumo": "Seis mortes foram registradas na região de Zaporíjia, e houve vítimas também em Rivne, Izium e Kiev; mísseis balísticos atingiram a usina no rio Dnipro, cuja barragem, única travessia da cidade, foi fechada. Na sexta, UE, Otan, Ucrânia e cinco países europeus pediram novas conversas com russos e americanos; o Kremlin questionou a participação de França e Reino Unido e nega atacar civis.",
      "fontes": [
@@ -632,94 +603,46 @@
      ]
     },
     {
-     "kicker": "Oriente Médio",
-     "quando": "Hoje",
-     "titulo": "No Fórum de Doha, Guterres defende reabrir Ormuz e manter direito do Irã de enriquecer urânio para encerrar a guerra",
-     "resumo": "O secretário-geral da ONU disse que a saída para a guerra iniciada por EUA e Israel em fevereiro deve seguir o direito internacional e criticou a paralisia do Conselho de Segurança. No mesmo fórum, o chanceler iraniano, Abbas Araghchi, afirmou que o país reabre o estreito se Washington cumprir as condições do plano de Teerã; não há data para nova rodada de conversas.",
-     "lados": [
-      {
-       "quem": "Irã",
-       "txt": "Condiciona a navegação normal em Ormuz à retirada das sanções mais recentes, ao desbloqueio de ativos e ao fim do bloqueio naval; diz que a escolha entre guerra e paz cabe aos EUA."
-      },
-      {
-       "quem": "Estados Unidos",
-       "txt": "O governo Trump discorda das condições iranianas e exige o fim do enriquecimento de urânio, posição distante da referência de 3,75% citada por Guterres."
-      }
-     ],
-     "fontes": [
-      {
-       "n": "Agência Brasil (Lusa)",
-       "u": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/guterres-defente-garantias-ao-ira-para-fim-da-guerra-no-oriente-medio"
-      },
-      {
-       "n": "IstoÉ",
-       "u": "https://istoe.com.br/ira-eua-paquistao-negociacoes-paz-estreito-ormuz"
-      },
-      {
-       "n": "Tribuna do Sertão (Sputnik)",
-       "u": "https://www.tribunadosertao.com.br/geral/2026/12/05/1037920-o-ira-abrira-o-estreito-de-ormuz-se-os-eua-atenderem-as-suas-exigencias-diz-chanceler"
-      },
-      {
-       "n": "Jerusalem Post",
-       "u": "https://www.jpost.com/middle-east/iran-news/article-917188"
-      }
-     ]
-    },
-    {
-     "kicker": "Mercosul",
+     "kicker": "Estados Unidos",
      "quando": "Ontem",
-     "titulo": "Lula acusa sócios do Mercosul de violar o acordo e diz que o Brasil também negociará sozinho; Milei assume a presidência do bloco",
-     "resumo": "Na cúpula de Montevidéu, Lula afirmou que acordos fechados fora do bloco cruzam uma linha vermelha e anunciou que o Brasil vai propor revisão das regras de origem e mais controle aduaneiro. Os dois presidentes não se cumprimentaram na foto oficial; o uruguaio Yamandú Orsi defendeu flexibilidade quando as negociações conjuntas não avançam.",
-     "lados": [
-      {
-       "quem": "Brasil",
-       "txt": "Lula disse que a fragmentação deixa produtos de fora entrarem no bloco por vias indiretas e que agir sozinho é questão de reciprocidade, já que os apelos aos sócios não deram resultado."
-      },
-      {
-       "quem": "Argentina",
-       "txt": "Milei afirmou que um sócio que prefere esperar tem esse direito, mas não pode ter poder de veto sobre os acordos argentinos; propôs um mecanismo de transparência e a revisão da Tarifa Externa Comum."
-      }
-     ],
+     "titulo": "Trump escolhe Mike Waltz, embaixador na ONU, como novo porta-voz da Casa Branca",
+     "resumo": "Waltz, que deixou o cargo de conselheiro de Segurança Nacional em 2025, assume a função em 1º de janeiro, no lugar ocupado por Karoline Leavitt até a saída dela, anunciada em agosto. O substituto na ONU será anunciado depois.",
      "fontes": [
       {
-       "n": "Agência Brasil",
-       "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-acusa-paises-do-mercosul-de-violar-acordo-e-ameaca-revisar-regras"
+       "n": "CNN Brasil",
+       "u": "https://www.cnnbrasil.com.br/internacional/trump-anuncia-michael-waltz-como-novo-secretario-de-imprensa-da-casa-branca/"
       },
       {
-       "n": "Jovem Pan",
-       "u": "https://jovempan.com.br/politica/lula-diz-que-vai-negociar-com-paises-fora-do-mercosul-questao-de-reciprocidade/"
+       "n": "The Hill",
+       "u": "https://thehill.com/homenews/administration/6261025-trump-names-waltz-press-secretary/"
       },
       {
-       "n": "SBT News",
-       "u": "https://sbtnews.sbt.com.br/noticia/politica/milei-expoe-divergencia-com-lula-e-nega-limites-do-mercosul"
-      },
-      {
-       "n": "O Tempo",
-       "u": "https://www.otempo.com.br/politica/governo/2026/12/4/lula-defende-uniao-do-mercosul-e-manda-indireta-para-milei-separados-vamos-continuar-fracos"
-      },
-      {
-       "n": "Infobae",
-       "u": "https://www.infobae.com/politica/2026/12/04/cumbre-del-mercosur-en-vivo-milei-asume-la-presidencia-del-bloque-en-un-contexto-de-maxima-tension-con-brasil/"
+       "n": "CBS News",
+       "u": "https://www.cbsnews.com/news/trump-mike-waltz-white-house-press-secretary/"
       }
      ]
     },
     {
-     "kicker": "África",
-     "quando": "Hoje",
-     "titulo": "Urnas fecham na Gâmbia, onde Adama Barrow tenta o terceiro mandato; resultado oficial deve sair no domingo",
-     "resumo": "Barrow, no poder desde 2017, enfrentou seis adversários, entre eles o ex-vice-presidente Ousainou Darboe e Isatou Touray, primeira mulher a disputar a Presidência; mais de 1,14 milhão de pessoas podiam votar. Os primeiros resultados parciais eram esperados para a noite deste sábado, e os eleitores votam depositando bolinhas de gude em tambores de cada candidato.",
+     "kicker": "Estados Unidos",
+     "quando": "Ontem",
+     "titulo": "EUA executam por fuzilamento o autor do massacre de Fort Hood, no primeiro caso da Justiça Militar desde 1945",
+     "resumo": "O ex-major Nidal Hasan, de 56 anos, que matou 13 pessoas na base do Texas em 2009, teve a morte confirmada às 13h17 locais (16h17 em Brasília), diante de 55 sobreviventes e parentes de vítimas. O pelotão teve 14 militares voluntários; o governo chegou a cogitar transmitir a execução pela internet, mas desistiu após críticas.",
      "fontes": [
       {
-       "n": "Al Jazeera",
-       "u": "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term"
+       "n": "Gazeta do Povo",
+       "u": "https://www.gazetadopovo.com.br/mundo/eua-fuzilamento-militar-nidal-hasan-fort-hood/"
       },
       {
-       "n": "US News/Reuters",
-       "u": "https://www.usnews.com/news/world/articles/2026-12-05/incumbent-barrow-seeks-third-term-as-gambia-votes-for-president"
+       "n": "Diário do Nordeste",
+       "u": "https://diariodonordeste.verdesmares.com.br/ultima-hora/mundo/quem-foi-nidal-hasan-militar-executado-por-fuzilamento-nos-eua-pela-primeira-vez-desde-a-2-guerra-1.3810115"
       },
       {
-       "n": "CT Post/AP",
-       "u": "https://www.ctpost.com/news/world/article/gambianos-eligen-con-canicas-a-su-pr-ximo-22565799.php"
+       "n": "ICL Notícias",
+       "u": "https://iclnoticias.com.br/eua-fuzilam-ex-major-na-primeria-execucao/"
+      },
+      {
+       "n": "Observador",
+       "u": "https://observador.pt/especiais/major-do-exercito-dos-eua-e-o-primeiro-fuzilado-em-80-anos-quem-e-nidal-hasan"
       }
      ]
     }
@@ -729,61 +652,37 @@
    "id": "esporte",
    "nome": "Esporte",
    "cor": "--esp",
-   "nota": "Véspera da final e derrota da seleção feminina",
+   "nota": "Dia de final da Copa do Brasil e fim da F1",
    "itens": [
     {
      "kicker": "Copa do Brasil",
      "quando": "Hoje",
-     "titulo": "Grêmio e Palmeiras decidem amanhã a Copa do Brasil em Brasília, em jogo único e com estádio lotado",
-     "resumo": "A final é às 16h no Mané Garrincha, que teve o gramado trocado para a decisão; a CBF marcou para a noite deste sábado uma entrevista conjunta de Renato Gaúcho e Abel Ferreira no estádio. Campeão da Libertadores, o Palmeiras viaja na segunda para Doha, para a Copa Intercontinental; o Grêmio busca o sexto título.",
+     "titulo": "Palmeiras e Grêmio decidem a Copa do Brasil às 16h em Brasília, em jogo único e com estádio lotado",
+     "resumo": "Pela primeira vez a final é disputada em partida única, no Mané Garrincha, com ingressos esgotados. O Palmeiras de Abel Ferreira, campeão da Libertadores em 28 de novembro, busca o terceiro título do ano; o Grêmio de Renato Gaúcho tenta a sexta Copa do Brasil, o que o igualaria ao Cruzeiro. O campeão recebe R$ 78 milhões pela conquista.",
      "fontes": [
       {
-       "n": "CBF",
-       "u": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil/a/cbf-reune-renato-gaucho-e-abel-ferreira-em-coletiva-antes-da-final-entre-gremio-e-palmeiras"
-      },
-      {
-       "n": "O Tempo",
-       "u": "https://www.otempo.com.br/sports/onde-assistir/2026/12/5/gremio-x-palmeiras-onde-assistir-ao-vivo-horario-e-escalacoes-da-final-da-copa-do-brasil"
-      },
-      {
-       "n": "GPS Brasília",
-       "u": "https://gpsbrasilia.com.br/gremio-e-palmeiras-decidem-a-copa-do-brasil-bra/"
+       "n": "Metrópoles",
+       "u": "https://www.metropoles.com/esportes/e-hoje-palmeiras-e-gremio-jogam-final-da-copa-do-brasil-no-mane-garrincha"
       },
       {
        "n": "Lance!",
-       "u": "https://lance.com.br/palmeiras/abel-ferreira-e-sosa-sao-ovacionados-em-chegada-do-palmeiras-a-brasilia.html"
+       "u": "https://www.lance.com.br/onde-assistir/gremio-x-palmeiras-horario-e-onde-assistir-a-final-da-copa-do-brasil.html"
       },
       {
-       "n": "TMC",
-       "u": "https://tmc.com.br/esporte/gramado-mane-garrincha-trocado-e-preparado-final-copa-do-brasil"
-      }
-     ]
-    },
-    {
-     "kicker": "Seleção feminina",
-     "quando": "Hoje",
-     "titulo": "Seleção feminina reage, mas perde para o Japão por 4 a 3 no último jogo de 2026",
-     "resumo": "Em Okayama, o Brasil abriu o placar com Priscila, viu o Japão virar e fazer 3 a 1, e empatou com Gio Garbelini e Raissa Bahia, mas Ishikawa marcou o gol da vitória japonesa aos 40 do segundo tempo. O time de Arthur Elias, anfitrião da Copa do Mundo de 2027, conhece os adversários no sorteio de 11 de dezembro, no Rio.",
-     "fontes": [
-      {
-       "n": "O Tempo",
-       "u": "https://www.otempo.com.br/sports/futebol-feminino/2026/12/5/brasil-perde-para-o-japao-por-4-a-3-no-ultimo-jogo-da-selecao-feminina-em-2026"
+       "n": "Revista Oeste",
+       "u": "https://revistaoeste.com/esporte/palmeiras-premiacao-final-copa-do-brasil-2026/"
       },
       {
-       "n": "IstoÉ",
-       "u": "https://istoe.com.br/brasil-japao-4-a-3-selecao-feminina-2026"
-      },
-      {
-       "n": "VAVEL Brasil",
-       "u": "https://www.vavel.com/br/futebol/2026/12/05/futebol-feminino/1282246-japao-x-brasil-ao-vivo-placar-gols-escalacoes-e-tempo-real-no-amistoso-feminino.html"
+       "n": "Futebol Interior",
+       "u": "https://www.futebolinterior.com.br/gremio-e-palmeiras-ingressos-esgotados/"
       }
      ]
     },
     {
      "kicker": "Fórmula 1",
      "quando": "Hoje",
-     "titulo": "Hadjar conquista a primeira pole da carreira em Abu Dhabi; Bortoleto tem falha hidráulica e larga em 16º",
-     "resumo": "Isack Hadjar fez 1min23s956 e ficou 0s117 à frente de Kimi Antonelli; George Russell, Max Verstappen, Oscar Piastri e Lewis Hamilton completam as seis primeiras posições. O carro de Gabriel Bortoleto parou no Q2 e provocou bandeira vermelha; a última corrida do ano é no domingo, às 10h.",
+     "titulo": "GP de Abu Dhabi fecha a temporada da F1 às 10h, com Hadjar na pole e Bortoleto largando em 16º",
+     "resumo": "Isack Hadjar marcou 1min23s956, 0s117 à frente de Kimi Antonelli; George Russell, Max Verstappen, Oscar Piastri e Lewis Hamilton completam as seis primeiras posições. O carro de Gabriel Bortoleto parou no Q2 com falha hidráulica e provocou bandeira vermelha.",
      "fontes": [
       {
        "n": "Gazeta Esportiva",
@@ -804,50 +703,58 @@
      ]
     },
     {
-     "kicker": "Futebol inglês",
-     "quando": "Hoje",
-     "titulo": "Estêvão sai do banco, marca e Chelsea vence o Liverpool por 3 a 0",
-     "resumo": "Moisés Caicedo abriu o placar no primeiro tempo em Stamford Bridge, e Emmanuel Emegha e Estêvão marcaram no fim da partida; o Chelsea foi a 22 pontos, e o Liverpool, com 25, é o terceiro. À tarde, o Manchester City venceu o Brentford por 1 a 0, com gol de Erling Haaland, e segue na perseguição ao líder Arsenal.",
+     "kicker": "Futebol espanhol",
+     "quando": "Ontem",
+     "titulo": "Raphinha marca dois, chega a 100 gols pelo Barcelona e líder abre vantagem sobre o Real Madrid",
+     "resumo": "O Barcelona venceu o Celta por 4 a 1 no Camp Nou, com gols de Gavi, Anthony Gordon e dois do brasileiro, que soma 21 gols no Espanhol. O time catalão terminou a rodada nove pontos à frente do Real Madrid, que enfrenta o Athletic Bilbao neste domingo.",
      "fontes": [
       {
-       "n": "Gazeta Esportiva",
-       "u": "https://www.gazetaesportiva.com/times/chelsea/chelsea-vence-liverpool-premier-league-estevao/"
+       "n": "A Bola",
+       "u": "https://www.abola.pt/noticias/barcelona-vence-em-casa-e-poe-real-madrid-em-sentido-2026120522170100503"
       },
       {
-       "n": "Lance!",
-       "u": "https://www.lance.com.br/futebol-internacional/estevao-marca-chelsea-vence-o-liverpool-por-3-a-0-na-premier-league.html"
-      },
-      {
-       "n": "Goal",
-       "u": "https://www.goal.com/br/not%C3%ADcias/chelsea-vence-o-liverpool-por-3-a-0-e-consegue-sua-maior-vitoria-sobre-o-rival-em-21-anos/bltbd120bba17ef6c27"
-      },
-      {
-       "n": "ESPN",
-       "u": "https://www.espn.co.uk/football/match/_/gameId/401879213"
-      },
-      {
-       "n": "TNT Sports",
-       "u": "https://www.tntsports.co.uk/football/premier-league/2026-2027/brentford-manchester-city_mtc21883102/live-commentary.shtml"
+       "n": "Placar",
+       "u": "https://placar.com.br/futebol-europeu/raphinha-ultrapassa-os-100-gols-na-europa/"
       }
      ]
     },
     {
-     "kicker": "Flamengo",
+     "kicker": "MMA",
      "quando": "Ontem",
-     "titulo": "Flamengo fica perto de acertar com André Jardine para substituir Leonardo Jardim",
-     "resumo": "Segundo o Terra, faltam detalhes para a assinatura, e o anúncio deve ser feito nos próximos dias pelo presidente do clube. Jardine deixou o Shabab Al-Ahli, dos Emirados Árabes, depois de cinco temporadas no México; o atacante Samuel Lino, do Flamengo campeão, foi eleito o melhor jogador do Brasileirão.",
+     "titulo": "Três brasileiros vencem no UFC em Riade, e Kopylov derrota Adesanya na luta principal",
+     "resumo": "Mairon Santos e Elves Brener venceram estrangeiros no segundo round, e Jafel Filho finalizou o compatriota Bruno Silva no primeiro; Mairon e Jafel ganharam bônus de performance. Na luta principal, o russo Roman Kopylov venceu o ex-campeão Israel Adesanya por decisão unânime.",
      "fontes": [
       {
-       "n": "Terra",
-       "u": "https://www.terra.com.br/esportes/flamengo/flamengo-fica-perto-de-acertar-com-o-tecnico-andre-jardine,834d4caa6d8b18d5883b005d2cbdfe077iurimhr.html"
+       "n": "Metrópoles",
+       "u": "https://www.metropoles.com/esportes/tres-brasileiros-vencem-no-ufc-fight-night-em-riade-na-arabia-saudita"
       },
       {
-       "n": "365Scores",
-       "u": "https://www.365scores.com/pt-br/news/magazine/flamengo-se-aproxima-acerto-andre-jardine/"
+       "n": "UFC",
+       "u": "https://www.ufc.com.br/news/ufc-fight-night-arabia-saudita-adesanya-kopylov-resultados"
       },
       {
-       "n": "Revista Oeste",
-       "u": "https://revistaoeste.com/esporte/noticias-do-flamengo-hoje-04-12-2026/"
+       "n": "UFC (bônus)",
+       "u": "https://www.ufc.com.br/news/mairon-santos-jafel-filho-recebem-bonus-performance-noite-ufc-arabia-saudita"
+      }
+     ]
+    },
+    {
+     "kicker": "Seleção feminina",
+     "quando": "Ontem",
+     "titulo": "Seleção feminina reage, mas perde para o Japão por 4 a 3 no último jogo de 2026",
+     "resumo": "Em Okayama, o Brasil abriu o placar com Priscila, viu o Japão virar e fazer 3 a 1, e empatou com Gio Garbelini e Raissa Bahia, mas Ishikawa marcou o gol da vitória japonesa aos 40 do segundo tempo. O time de Arthur Elias, anfitrião da Copa do Mundo de 2027, conhece os adversários no sorteio de 11 de dezembro, no Rio.",
+     "fontes": [
+      {
+       "n": "O Tempo",
+       "u": "https://www.otempo.com.br/sports/futebol-feminino/2026/12/5/brasil-perde-para-o-japao-por-4-a-3-no-ultimo-jogo-da-selecao-feminina-em-2026"
+      },
+      {
+       "n": "IstoÉ",
+       "u": "https://istoe.com.br/brasil-japao-4-a-3-selecao-feminina-2026"
+      },
+      {
+       "n": "VAVEL Brasil",
+       "u": "https://www.vavel.com/br/futebol/2026/12/05/futebol-feminino/1282246-japao-x-brasil-ao-vivo-placar-gols-escalacoes-e-tempo-real-no-amistoso-feminino.html"
       }
      ]
     }
@@ -857,11 +764,56 @@
    "id": "saude",
    "nome": "Saúde",
    "cor": "--sau",
-   "nota": "Covid em alta e canetas no SUS",
+   "nota": "Fumaça adoece Santarém",
    "itens": [
     {
-     "kicker": "Covid-19",
+     "kicker": "Queimadas",
+     "quando": "Hoje",
+     "titulo": "Santarém chega a 434 casos de intoxicação por fumaça e mantém aulas presenciais suspensas até sexta",
+     "resumo": "Foram 42 notificações em 24 horas, de moradores da cidade e de mais de 20 municípios vizinhos, e um paciente segue internado. A cidade está em emergência de saúde pública desde 27 de novembro, e o índice de qualidade do ar do Inpe estava em nível ruim no sábado.",
+     "foto": {
+      "src": "fotos/amazonia.jpg",
+      "credito": "Rafa Neddermeyer/Agência Brasil (arquivo)"
+     },
+     "fontes": [
+      {
+       "n": "Piranot",
+       "u": "https://www.piranot.com.br/2026/12/06/noticias/saude-qualidade-vida/intoxicacao-fumaca-santarem-suspende-aulas/"
+      },
+      {
+       "n": "eJornais",
+       "u": "https://ejornais.com.br/index.php/2026/12/06/santarem-atinge-434-casos-de-intoxicacao-por-fumaca-em-2026/"
+      },
+      {
+       "n": "O Liberal",
+       "u": "https://www.oliberal.com/para/santarem-decreta-emergencia-em-saude-publica-por-causa-da-fumaca-das-queimadas-1.1199250"
+      }
+     ]
+    },
+    {
+     "kicker": "Câncer de pele",
      "quando": "Ontem",
+     "titulo": "Mutirão gratuito da Sociedade Brasileira de Dermatologia examinou lesões suspeitas de câncer de pele em mais de 100 pontos",
+     "resumo": "Cerca de 2 mil dermatologistas voluntários atenderam das 9h às 15h, dentro da campanha Dezembro Laranja, que orienta sobre proteção solar no verão. Quem tiver manchas que mudam de cor, tamanho ou formato deve procurar uma unidade de saúde.",
+     "foto": {
+      "src": "https://imagens.ebc.com.br/Vhy0sRA9PfBd6hoZMHaRFb_4kK0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/cancer_de_pele_melanoma20220520_0621.jpg?itok=JnkunaxZ",
+      "credito": "Marcello Casal Jr/Agência Brasil (arquivo)"
+     },
+     "fontes": [
+      {
+       "n": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mutirao-gratuito-para-identificar-cancer-de-pele-ocorre-neste-sabado"
+      },
+      {
+       "n": "Prensa Mercosur",
+       "u": "https://prensamercosur.org/2026/12/03/dezembro-laranja-alerta-para-prevencao-ao-cancer-de-pele-no-verao/"
+      }
+     ],
+     "destaque": false
+    },
+    {
+     "kicker": "Covid-19",
+     "quando": "04/12",
      "titulo": "Casos graves de covid sobem em dez estados e no DF, e São Paulo soma 1.871 casos graves no ano",
      "resumo": "Segundo o boletim Infogripe da Fiocruz, a covid respondeu por metade das mortes com vírus identificado nas últimas quatro semanas; a alta atinge sobretudo adultos e idosos. Em São Paulo, a positividade sobe na capital e em Campinas; a Fiocruz recomenda reforço da vacina a cada seis meses para idosos e imunocomprometidos.",
      "foto": {
@@ -882,79 +834,6 @@
        "u": "https://sbtnews.sbt.com.br/noticia/saude/vacina-contra-covid-19-saiba-quem-pode-tomar-em-2026"
       }
      ]
-    },
-    {
-     "kicker": "Obesidade",
-     "quando": "Ontem",
-     "titulo": "Pacientes de teste do SUS com caneta de semaglutida perdem em média 4 kg no primeiro mês",
-     "resumo": "O projeto-piloto, no Grupo Hospitalar Conceição, em Porto Alegre, acompanha pessoas com obesidade grave que aguardam cirurgia bariátrica; dos 38 primeiros participantes, 14 perderam 5 kg ou mais. O estudo deve seguir até 2028 com 250 pacientes, e o Ministério da Saúde pediu à Conitec que analise a incorporação das canetas à rede pública.",
-     "fontes": [
-      {
-       "n": "O Tempo",
-       "u": "https://www.otempo.com.br/saude-e-bem-estar/2026/12/4/projeto-do-sus-com-canetas-emagrecedoras-leva-a-perda-media-de-4-kg-apos-30-dias"
-      },
-      {
-       "n": "RD News",
-       "u": "https://www.rdnews.com.br/nacional/pacientes-de-projeto-do-ministerio-da-saude-que-testa-semaglutida-no-sus-perdem-em-media-4-kg-em-um-mes/253091"
-      },
-      {
-       "n": "Tribuna NF",
-       "u": "https://www.tribunanf.com.br/pacientes-perdem-4-kg-em-um-mes-em-teste-de-caneta-emagrecedora-para-o-sus/"
-      }
-     ]
-    },
-    {
-     "kicker": "Queimadas",
-     "quando": "Ontem",
-     "titulo": "Força Nacional do SUS vai atender aldeias afetadas por seca e queimadas no oeste do Pará",
-     "resumo": "As ações, previstas de 7 a 21 de dezembro e em janeiro, alcançam 86 aldeias em Santarém, Belterra e Óbidos, com quase 10 mil indígenas. O Ministério da Saúde também entregou em Manaus uma fábrica de oxigênio medicinal com capacidade 80% acima do consumo do estado e recomenda máscaras PFF2 em áreas com fumaça.",
-     "fontes": [
-      {
-       "n": "Agência Brasil",
-       "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/em-meio-queimadas-saude-entrega-fabrica-de-oxigenio-em-manaus"
-      },
-      {
-       "n": "Agência Brasil",
-       "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/santarem-tem-nova-ubs-para-fortalecer-assistencia-em-meio-queimadas"
-      }
-     ]
-    },
-    {
-     "kicker": "Câncer de pele",
-     "quando": "Hoje",
-     "titulo": "Mutirão gratuito da Sociedade Brasileira de Dermatologia examinou hoje lesões suspeitas de câncer de pele em mais de 100 pontos",
-     "resumo": "Cerca de 2 mil dermatologistas voluntários atenderam das 9h às 15h, dentro da campanha Dezembro Laranja, que orienta sobre proteção solar no verão. Quem tiver manchas que mudam de cor, tamanho ou formato deve procurar uma unidade de saúde.",
-     "foto": {
-      "src": "https://imagens.ebc.com.br/Vhy0sRA9PfBd6hoZMHaRFb_4kK0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/cancer_de_pele_melanoma20220520_0621.jpg?itok=JnkunaxZ",
-      "credito": "Marcello Casal Jr/Agência Brasil (arquivo)"
-     },
-     "fontes": [
-      {
-       "n": "Agência Brasil",
-       "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mutirao-gratuito-para-identificar-cancer-de-pele-ocorre-neste-sabado"
-      },
-      {
-       "n": "Prensa Mercosur",
-       "u": "https://prensamercosur.org/2026/12/03/dezembro-laranja-alerta-para-prevencao-ao-cancer-de-pele-no-verao/"
-      }
-     ],
-     "destaque": false
-    },
-    {
-     "kicker": "Dengue",
-     "quando": "Ontem",
-     "titulo": "Sorocaba confirma a primeira morte por dengue do ano, de um bebê de 1 ano e 6 meses",
-     "resumo": "A confirmação saiu na quinta-feira, mais de um mês após a morte. A cidade tem 104 casos em 2026, contra cerca de 14 mil no ano passado, mas a segunda dose da vacina chegou a apenas 26,9% do público-alvo.",
-     "fontes": [
-      {
-       "n": "Cruzeiro FM",
-       "u": "https://www.cruzeirofm.com.br/2026/12/04/noticias/sorocaba-registra-primeira-morte-por-dengue-em-2026-vitima-e-bebe-de-um-ano-e-seis-meses/"
-      },
-      {
-       "n": "Sorocabanices",
-       "u": "https://sorocabanices.com.br/noticias/sorocaba-e-regiao/sorocaba-confirma-primeira-morte-por-dengue-em-2026-vitima-era-um-bebe-de-1-ano-e-6-meses/"
-      }
-     ]
     }
    ]
   },
@@ -962,11 +841,11 @@
    "id": "educacao",
    "nome": "Educação",
    "cor": "--edu",
-   "nota": "Escolas cívico-militares no STF e ocupação na Unilab",
+   "nota": "Cívico-militares no STF e ocupação na Unilab",
    "itens": [
     {
      "kicker": "Escolas cívico-militares",
-     "quando": "Hoje",
+     "quando": "Ontem",
      "titulo": "Moraes pede vista, e STF suspende julgamento sobre o programa de escolas cívico-militares de São Paulo",
      "resumo": "A ação do PSOL questiona a lei estadual de 2024 que leva policiais militares da reserva a escolas para atividades extracurriculares e de disciplina. O relator, Gilmar Mendes, votou pela validade da lei, e Cristiano Zanin abriu divergência ao apontar incompatibilidade com a Constituição; não há data para a retomada.",
      "fontes": [
@@ -977,8 +856,20 @@
      ]
     },
     {
-     "kicker": "Medicina",
+     "kicker": "Universidades",
      "quando": "Ontem",
+     "titulo": "Ocupação estudantil na Unilab, no Ceará, completa 18 dias com cobrança por restaurante, auxílios e moradia",
+     "resumo": "Os alunos pedem a volta do restaurante universitário, suspenso desde 1º de dezembro, o pagamento de auxílios e a entrega da residência estudantil. A universidade atribui os atrasos ao orçamento e diz que distribui cestas básicas e contrata nova empresa; o MEC afirma ter repassado R$ 3,5 milhões extras em 2026.",
+     "fontes": [
+      {
+       "n": "O Povo",
+       "u": "https://opovo.com.br/noticias/ceara/redencao/2026/12/05/ocupacao-estudantil-na-unilab-completa-18-dias-entenda.html"
+      }
+     ]
+    },
+    {
+     "kicker": "Medicina",
+     "quando": "04/12",
      "titulo": "Inep divulga os resultados individuais do Enamed, que passa a ser exigido para o registro de novos médicos",
      "resumo": "As notas estão no Sistema Enamed; estudantes do 4º ano recebem o boletim a partir de 12 de janeiro. Pela lei sancionada em novembro, quem entrou em medicina a partir de junho de 2026 precisará atingir o desempenho mínimo para exercer a profissão, e o resultado poderá ser usado no acesso à residência e no lugar da prova teórica do Revalida.",
      "foto": {
@@ -997,38 +888,6 @@
       {
        "n": "Agência Brasil",
        "u": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/enamed-2026-resultados-individuais-serao-divulgados-nesta-sexta"
-      }
-     ]
-    },
-    {
-     "kicker": "Universidades",
-     "quando": "Hoje",
-     "titulo": "Ocupação estudantil na Unilab, no Ceará, completa 18 dias com cobrança por restaurante, auxílios e moradia",
-     "resumo": "Os alunos pedem a volta do restaurante universitário, suspenso desde 1º de dezembro, o pagamento de auxílios e a entrega da residência estudantil. A universidade atribui os atrasos ao orçamento e diz que distribui cestas básicas e contrata nova empresa; o MEC afirma ter repassado R$ 3,5 milhões extras em 2026.",
-     "fontes": [
-      {
-       "n": "O Povo",
-       "u": "https://opovo.com.br/noticias/ceara/redencao/2026/12/05/ocupacao-estudantil-na-unilab-completa-18-dias-entenda.html"
-      }
-     ]
-    },
-    {
-     "kicker": "IBGE",
-     "quando": "Ontem",
-     "titulo": "Quase 4 em cada 10 trabalhadores com diploma estão em ocupações que não exigem ensino superior",
-     "resumo": "A Síntese de Indicadores Sociais do IBGE mostra que a taxa subiu de 32,5% em 2010 para 39,4% em 2022, o equivalente a 7,5 milhões de pessoas. O índice é menor entre formados em medicina (5,3%) e maior em gestão e administração (54,4%), e atinge mais pretos e pardos do que brancos.",
-     "fontes": [
-      {
-       "n": "InfoMoney",
-       "u": "https://www.infomoney.com.br/economia/quase-40-dos-brasileiros-com-diploma-exercem-funcoes-que-nao-exigem-formacao/"
-      },
-      {
-       "n": "Agência Gov",
-       "u": "https://agenciagov.ebc.com.br/noticias/202612/quase-4-em-cada-10-trabalhadores-com-ensino-superior-exercem-ocupacoes-que-nao-exigem-essa-formacao"
-      },
-      {
-       "n": "SpaceMoney",
-       "u": "https://www.spacemoney.com.br/economia/ibge-sobreeducacao-diplomados/"
       }
      ]
     },
@@ -1058,35 +917,63 @@
    "id": "ciencia",
    "nome": "Ciência e tecnologia",
    "cor": "--cie",
-   "nota": "Corrida pós-quântica e Nvidia sob investigação",
+   "nota": "Bitcoin testa assinaturas pós-quânticas",
    "itens": [
     {
-     "kicker": "Segurança digital",
+     "kicker": "Criptografia",
      "quando": "Hoje",
-     "titulo": "Corretoras transferem bitcoins para endereços mais protegidos, e desenvolvedores aceleram assinaturas resistentes à computação quântica",
-     "resumo": "A Binance move suas reservas em lotes para endereços cujas chaves públicas nunca foram expostas, e a River transfere cerca de 32 mil bitcoins para um novo sistema de custódia; as duas dizem que clientes não precisam fazer nada. Desenvolvedores do protocolo preveem propostas de novas assinaturas até o fim de janeiro de 2027, depois do alerta da NSA e da nota de Anthropic e OpenAI.",
+     "titulo": "Quatro grandes pools de mineração incluem transações de bitcoin com assinatura resistente a computadores quânticos",
+     "resumo": "Foundry USA, F2Pool, AntPool e ViaBTC registraram sete transações no formato experimental da Espresso Systems, que usa assinaturas de uso único baseadas em funções hash. Os pesquisadores alertam que o código não foi auditado e não substitui uma atualização definitiva da rede, que um grupo de desenvolvedores quer propor até o fim de janeiro.",
      "fontes": [
       {
-       "n": "The Block",
-       "u": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786"
+       "n": "Crypto.news",
+       "u": "https://crypto.news/bitcoin-mining-pools-espresso-quantum-resistant-transactions/"
       },
       {
-       "n": "The Hacker News",
-       "u": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
+       "n": "TokenPost",
+       "u": "https://www.tokenpost.com/news/technology/69700"
       },
       {
-       "n": "InfoMoney",
-       "u": "https://www.infomoney.com.br/onde-investir/computacao-quantica-ameaca-o-bitcoin-entenda-o-alerta-que-derrubou-a-criptomoeda/"
+       "n": "BitNotícias",
+       "u": "https://bitnoticias.com.br/noticias/preco-do-bitcoin-hoje-06-de-dezembro-de-2026/"
+      }
+     ]
+    },
+    {
+     "kicker": "Inteligência artificial",
+     "quando": "Ontem",
+     "titulo": "Chefe do serviço secreto britânico alerta para riscos \"potencialmente catastróficos\" da IA e período de disrupção cibernética",
+     "resumo": "No Fórum de Doha, Blaise Metreweli, do MI6, disse que a agência monitora o uso de IA para desenvolver armas, atacar infraestrutura e minar a criptografia, e defendeu mecanismos para manter a tecnologia sob supervisão humana. Na véspera, Bill Gates publicou carta ao Congresso dos EUA propondo uma agenda de 100 dias sobre IA, com foco em cibersegurança, proteção de crianças e armas biológicas.",
+     "fontes": [
+      {
+       "n": "Diário do Grande ABC",
+       "u": "https://dgabc.com.br/Noticia/4372654/inteligencia-britanica-alerta-sobre-os-riscos-catastroficos-da-ia-e-disrupcao-cibernetica"
       },
       {
-       "n": "CNN Brasil",
-       "u": "https://www.cnnbrasil.com.br/economia/money/tecnologia/entenda-corrida-para-proteger-criptografia-contra-ia-e-computacao-quantica/"
+       "n": "TV Sim Brasil",
+       "u": "https://tvsimbrasil.com.br/brasil/tecnologia/noticia/2026/12/05/bill-gates-diz-congresso-eua-ia-vai-superar-humanos"
+      },
+      {
+       "n": "Olhar Digital",
+       "u": "https://olhardigital.com.br/2026/12/06/seguranca/a-corrida-pela-ia-deu-origem-a-outra-corrida-a-da-ciberseguranca-gitex-2026"
+      }
+     ]
+    },
+    {
+     "kicker": "Astronomia",
+     "quando": "Ontem",
+     "titulo": "Catálogo da missão Gaia revela o buraco negro mais próximo da Terra, a cerca de 650 anos-luz",
+     "resumo": "Batizado de Gaia BH21, o objeto tem cerca de dez vezes a massa do Sol e foi identificado pelo movimento da estrela que o orbita, não por imagem. O quarto catálogo da missão europeia lista 26 sistemas com buracos negros de alta confiança, 23 deles desconhecidos, e tem participação de pesquisador da USP.",
+     "fontes": [
+      {
+       "n": "ND Mais",
+       "u": "https://ndmais.com.br/ciencia-e-espaco/buraco-negro-gaia-bh21/"
       }
      ]
     },
     {
      "kicker": "Mercado de tecnologia",
-     "quando": "Ontem",
+     "quando": "04/12",
      "titulo": "Nvidia perde prazo de relatório à SEC e admite falhas de controle interno em meio a investigação sobre Jensen Huang",
      "resumo": "É a primeira vez desde 2006 que a empresa atrasa o formulário trimestral; o conselho apura desde novembro se a relação do presidente-executivo com uma ex-executiva da fornecedora Megaspeed violou leis ou regras internas, além de possíveis falhas no controle de exportações. As ações caíram quase 8% na sexta e acumularam queda de 25% em novembro.",
      "fontes": [
@@ -1103,62 +990,6 @@
        "u": "https://www.seudinheiro.com/2026/bolsa-dolar/wall-street-4-12-26-lils/"
       }
      ]
-    },
-    {
-     "kicker": "Inteligência artificial",
-     "quando": "Ontem",
-     "titulo": "OpenAI fica quase 20% abaixo da própria meta de receita, segundo o Wall Street Journal",
-     "resumo": "A empresa teria terminado novembro com ritmo de receita anual de cerca de US$ 50 bilhões, praticamente igual ao de dois meses antes. A notícia derrubou ações de empresas ligadas à infraestrutura de IA, como a SoftBank, que caiu 7% em Tóquio.",
-     "fontes": [
-      {
-       "n": "Executive Digest",
-       "u": "https://executivedigest.sapo.pt/bolsas-europeias-em-baixa-preocupadas-com-setor-da-ia/"
-      },
-      {
-       "n": "Times Brasil",
-       "u": "https://timesbrasil.com.br/mundo/bolsas-asiaticas-revertem-ganhos-e-fecham-em-queda-com-tombo-do-bitcoin-e-temores-sobre-ia/"
-      },
-      {
-       "n": "Seeking Alpha",
-       "u": "https://seekingalpha.com/news/4679421-openai-falls-short-of-internal-revenue-targets-as-year-end-push-intensifies-wsj-reports"
-      }
-     ]
-    },
-    {
-     "kicker": "Semicondutores",
-     "quando": "Ontem",
-     "titulo": "Trump visita no Arizona as obras da nova fase da fábrica da TSMC que produz chips para a Nvidia",
-     "resumo": "A visita ocorre depois de uma semana em que o presidente da Nvidia, Jensen Huang, foi questionado no Senado sobre o desvio de chips para a China. A TSMC prometeu US$ 265 bilhões em investimentos nos EUA, e a Casa Branca fala em mais de 12 mil empregos na construção.",
-     "fontes": [
-      {
-       "n": "Boston Globe/AP",
-       "u": "https://www.bostonglobe.com/2026/12/04/nation/trump-arizona-vitsi/"
-      },
-      {
-       "n": "Forbes Portugal",
-       "u": "https://www.forbespt.com/trump-inaugura-fabrica-que-produz-chips-para-a-nvidia-depois-do-regresso-de-jensen-huang/"
-      },
-      {
-       "n": "Executive Digest",
-       "u": "https://executivedigest.sapo.pt/governo-dos-eua-podera-entrar-no-capital-da-nvidia-trump-inaugura-fabrica-de-chips-para-empresa-em-plena-polemica-com-jensen-huang/"
-      }
-     ]
-    },
-    {
-     "kicker": "Espaço",
-     "quando": "Ontem",
-     "titulo": "SpaceX planeja retirar de órbita cerca de mil satélites Starlink que não cumprem novas regras de segurança",
-     "resumo": "Os aparelhos perderam a conexão contínua com estações em terra que a empresa passou a exigir, e serão substituídos por modelos mais novos; a SpaceX diz que eles vão se desintegrar sobre o oceano. Pesquisadores alertam que reentradas em massa liberam partículas que podem afetar a camada de ozônio.",
-     "fontes": [
-      {
-       "n": "Estado de Minas",
-       "u": "https://www.em.com.br/tecnologia/2026/12/7549111-spacex-planeja-retirar-mil-satelites-starlink-em-limpeza-historica.html"
-      },
-      {
-       "n": "Starlust",
-       "u": "https://starlust.org/space-weekly-recap-november-28-december-4-2026-key-stories-you-may-have-missed/"
-      }
-     ]
     }
    ]
   },
@@ -1166,37 +997,57 @@
    "id": "cultura",
    "nome": "Cultura e entretenimento",
    "cor": "--cul",
-   "nota": "Fim de semana da CCXP e Trem do Samba no Rio",
+   "nota": "Adeus à enfermeira de Chicago Med e último dia de CCXP",
    "itens": [
+    {
+     "kicker": "Morte",
+     "quando": "Ontem",
+     "titulo": "Morre aos 48 anos Marlyne Barrett, a enfermeira Maggie da série Chicago Med",
+     "resumo": "A atriz interpretou a personagem por dez temporadas, também em Chicago Fire e Chicago P.D., e atuou em The Wire, The Good Wife e no filme Hitch. Segundo a família, a morte, após doença diagnosticada recentemente, não tem relação com o câncer que ela tratou em 2022.",
+     "fontes": [
+      {
+       "n": "Metrópoles",
+       "u": "https://www.metropoles.com/celebridades/marlyne-barrett-estrela-da-serie-chicago-med-morre-aos-48-anos"
+      },
+      {
+       "n": "AdoroCinema",
+       "u": "https://www.adorocinema.com/noticias/series/noticia-1000235766/"
+      },
+      {
+       "n": "CNN Portugal",
+       "u": "https://cnnportugal.iol.pt/marlyne-barrett/chicago-med/morreu-marlyne-barrett-atriz-da-serie-chicago-med-tinha-48-anos/20261205/6b1489b50cf29f111c0f5e84"
+      }
+     ]
+    },
     {
      "kicker": "CCXP26",
      "quando": "Hoje",
-     "titulo": "CCXP26 tem sábado com Samuel L. Jackson e Jake Gyllenhaal, sem Stallone; domingo terá anúncio de Avenida Brasil 2",
-     "resumo": "Com ingressos esgotados, o penúltimo dia teve painéis de Tulsa King, de Matador de Aluguel 2 e de Percy Jackson; Sylvester Stallone cancelou a vinda na véspera, alegando gravações da série. O evento, que já mostrou o trailer de Além do Aranhaverso e reuniu atores de O Senhor dos Anéis, termina no domingo com painel da série de Harry Potter.",
+     "titulo": "CCXP26 termina hoje com painel de Avenida Brasil 2, depois de sábado com Samuel L. Jackson, Alok e Percy Jackson",
+     "resumo": "No sábado, o Prime Video levou Jake Gyllenhaal e Jensen Ackles e anunciou datas de Matador de Aluguel 2 e Vought: A Origem, e o Paramount+ estreou Samuel L. Jackson no evento. Também foram revelados o elenco da versão brasileira de Hadestown e a novela Paraíso Perdido, da Globo, prevista para 2027.",
      "fontes": [
       {
-       "n": "CNN Brasil",
-       "u": "https://www.cnnbrasil.com.br/pop/ccxp-26-comeca-com-marvel-day-christopher-lloyd-e-cancelamentos-confira/"
+       "n": "OFuxico",
+       "u": "https://ofuxico.com.br/cinema-e-serie/ccxp26-percy-jackson-alok-gloria-groove-e-jensen-ackles-animaram-o-dia/"
       },
       {
-       "n": "Exame",
-       "u": "https://exame.com/pop/sylvester-stallone-cancela-participacao-na-ccxp26-veja-motivo/"
+       "n": "Band",
+       "u": "https://www.band.com.br/entretenimento/filmes-e-series/ccxp-2026-veja-os-famosos-que-movimentam-o-evento-neste-fim-de-semana"
       },
       {
-       "n": "Terra",
-       "u": "https://www.terra.com.br/diversao/entre-telas/ccxp/ccxp-2026-programacao-deste-sabado-reune-astros-de-hollywood-e-novidades-de-streaming,9c55ca26e9c44b65686af77cd3e3a88atp311top.html"
+       "n": "Portal da TV",
+       "u": "https://portaldatv.com.br/globoplay-painel-ccxp26-series-2027/"
       },
       {
-       "n": "Diario de Pernambuco",
-       "u": "https://www.diariodepernambuco.com.br/viver/2026/12/11730807-25-anos-de-um-icone-aranhaverso-e-christopher-lloyd-veja-o-que-rolou-no-2-dia-de-ccxp26.html"
+       "n": "Jornal do Tocantins",
+       "u": "https://www.jornaldotocantins.com.br/magazine/tv-globo-vai-antecipar-novidades-de-avenida-brasil-2-durante-a-ccxp26-1.3488351"
       }
      ]
     },
     {
      "kicker": "Samba",
-     "quando": "Hoje",
-     "titulo": "Trem do Samba chega à 31ª edição neste sábado, com velhas guardas de cinco escolas e 20 rodas em Oswaldo Cruz",
-     "resumo": "O primeiro trem saiu às 18h04 da Central do Brasil, seguido de outros dois, com rodas de samba nos vagões; em Oswaldo Cruz, na zona norte do Rio, três palcos recebem Leci Brandão e Neguinho da Beija-Flor, entre outros. A TV Brasil transmite a partir das 21h.",
+     "quando": "Ontem",
+     "titulo": "Trem do Samba fez sua 31ª edição no sábado, com velhas guardas de cinco escolas e 20 rodas em Oswaldo Cruz",
+     "resumo": "Três trens saíram da Central do Brasil a partir das 18h04, com rodas de samba nos vagões, rumo a Oswaldo Cruz, na zona norte do Rio, onde três palcos receberam nomes como Leci Brandão e Neguinho da Beija-Flor. A festa foi transmitida pela TV Brasil.",
      "foto": {
       "src": "https://imagens.ebc.com.br/qch74W_YSQK-IHsnq0gqpBFgEtE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/12/29/trem-do-samba-com-marquinhos-de-oswaldo-cruz-credito-fernando-frazao-agencia-brasil.jpg?itok=x2JIabyc",
       "credito": "Fernando Frazão/Agência Brasil (arquivo)"
@@ -1217,24 +1068,20 @@
      ]
     },
     {
-     "kicker": "Morte",
+     "kicker": "Música gaúcha",
      "quando": "Ontem",
-     "titulo": "Morre aos 100 anos o compositor Laurence Rosenthal, de trilhas de O Milagre de Anne Sullivan e Becket",
-     "resumo": "O americano, vencedor de Emmys e indicado ao Oscar, morreu num hospital em Genebra, na Suíça, segundo a filha, Maria. Entre seus trabalhos para a TV está a minissérie Pedro, o Grande.",
+     "titulo": "Trovador e compositor João Maciel morre em acidente na BR-285, nas Missões gaúchas",
+     "resumo": "O carro que ele dirigia bateu de frente com outro veículo na madrugada, entre São Luiz Gonzaga e Santo Antônio das Missões. Natural de Bossoroca, ele ajudou a criar o Festival de Trovas e Pajadas Jayme Caetano Braun e foi professor na cidade.",
      "fontes": [
       {
-       "n": "NewsPrisma (Variety)",
-       "u": "https://newsprisma.com/en/story/96932-laurence-rosenthal-emmy-winning-and-oscar-nominated-composer-of-the/"
-      },
-      {
-       "n": "Deadline",
-       "u": "https://deadline.com/gallery/2026-hollywood-media-deaths-photo-gallery-obituaries/"
+       "n": "Mix Vale",
+       "u": "https://www.mixvale.com.br/2026/12/05/tres-acidentes-na-br-285-deixam-3-mortos-e-um-deles-mata-cantor-joao-maciel/"
       }
      ]
     },
     {
      "kicker": "Artes visuais",
-     "quando": "Hoje",
+     "quando": "Ontem",
      "titulo": "Centenário da morte de Claude Monet é lembrado com homenagens; premiê francês visita a casa do pintor em Giverny",
      "resumo": "O impressionista morreu em 5 de dezembro de 1926, em Giverny, onde o primeiro-ministro Sébastien Lecornu visitou neste sábado a casa e os jardins que inspiraram a série das Ninfeias. Exposições e eventos em vários países marcam a data.",
      "fontes": [
@@ -1249,18 +1096,6 @@
       {
        "n": "O Liberal",
        "u": "https://www.oliberal.com/cultura/monet-morreu-ha-100-anos-mas-suas-obras-ainda-tem-muito-a-revelar-1.1201672"
-      }
-     ]
-    },
-    {
-     "kicker": "Música gaúcha",
-     "quando": "Hoje",
-     "titulo": "Trovador e compositor João Maciel morre em acidente na BR-285, nas Missões gaúchas",
-     "resumo": "O carro que ele dirigia bateu de frente com outro veículo na madrugada, entre São Luiz Gonzaga e Santo Antônio das Missões. Natural de Bossoroca, ele ajudou a criar o Festival de Trovas e Pajadas Jayme Caetano Braun e foi professor na cidade.",
-     "fontes": [
-      {
-       "n": "Mix Vale",
-       "u": "https://www.mixvale.com.br/2026/12/05/tres-acidentes-na-br-285-deixam-3-mortos-e-um-deles-mata-cantor-joao-maciel/"
       }
      ]
     }
