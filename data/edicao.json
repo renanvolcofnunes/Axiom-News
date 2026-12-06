@@ -1,21 +1,21 @@
 {
  "data": "Domingo, 6 de dezembro de 2026",
- "edicao": "Edição da manhã",
- "atualizado": "06/12/2026 · 07h04 (Brasília)",
- "proxima": "Próxima atualização: 12h30",
- "mercado_hora": "Cotações de 06h30",
- "fontes": 82,
+ "edicao": "Edição do meio-dia",
+ "atualizado": "06/12/2026 · 12h35 (Brasília)",
+ "proxima": "Próxima atualização: 19h",
+ "mercado_hora": "Cotações de 12h30",
+ "fontes": 73,
  "mercado": [
   {
-   "nome": "Bitcoin · 06h30",
-   "valor": "US$ 44.029",
-   "var": "-1,2% em 24h (-25,9% em 7 dias)",
+   "nome": "Bitcoin · 12h30",
+   "valor": "cerca de US$ 44 mil",
+   "var": "-35% em um mês; índice de medo em mínima histórica",
    "dir": "down"
   },
   {
    "nome": "Ibovespa · fechamento de sexta",
    "valor": "170.284 pts",
-   "var": "-0,25% (-3,56% na semana)",
+   "var": "-0,25% (-3,56% na semana); B3 reabre na segunda",
    "dir": "down"
   },
   {
@@ -39,34 +39,34 @@
  ],
  "agenda": [
   {
-   "hora": "Dom 06/12 · 10h",
-   "txt": "GP de Abu Dhabi, última corrida da F1 no ano, com Hadjar na pole e Bortoleto em 16º",
-   "cat": "esporte"
-  },
-  {
-   "hora": "Dom 06/12 · 11h",
-   "txt": "Lula faz transmissão ao vivo com o deputado André Janones; Gâmbia deve divulgar o resultado oficial da eleição",
+   "hora": "Dom 06/12 · até 17h",
+   "txt": "Sete municípios de SP, MG, MA e RN escolhem prefeito em eleições suplementares",
    "cat": "politica"
   },
   {
    "hora": "Dom 06/12 · 16h",
-   "txt": "Final da Copa do Brasil, Palmeiras x Grêmio, no Mané Garrincha, em jogo único e com ingressos esgotados",
+   "txt": "Final da Copa do Brasil, Palmeiras x Grêmio, no Mané Garrincha, em jogo único",
    "cat": "esporte"
   },
   {
-   "hora": "Dom 06/12",
-   "txt": "Último dia da CCXP26, em São Paulo, com painel da Globo sobre Avenida Brasil 2",
+   "hora": "Dom 06/12 · 15h15",
+   "txt": "Painel da Globo sobre Avenida Brasil 2 no último dia da CCXP26; Harry Potter da HBO Max às 18h30",
    "cat": "cultura"
   },
   {
    "hora": "Seg 07/12",
-   "txt": "Governo deve protocolar no Senado a PEC do ajuste fiscal; Lula retoma a agenda; BC divulga o boletim Focus",
+   "txt": "Equipe econômica apresenta a segunda fase do ajuste fiscal (PEC e projeto de lei); BC divulga o Focus; observadores da UE avaliam a eleição na Gâmbia",
    "cat": "economia"
   },
   {
    "hora": "Qua 09/12",
-   "txt": "Copom e Fed decidem juros; até 15/12, STF julga no plenário virtual a Lei da Dosimetria",
+   "txt": "Copom e Fed decidem juros; prazo previsto para votar a LDO no Congresso",
    "cat": "economia"
+  },
+  {
+   "hora": "Até 15/12",
+   "txt": "STF julga no plenário virtual a Lei da Dosimetria e o recurso do PSD sobre a eleição no Rio",
+   "cat": "politica"
   }
  ],
  "acervo": [
@@ -163,13 +163,13 @@
  ],
  "manchete": {
   "kicker": "Oriente Médio",
-  "titulo": "Israel diz ter matado em Gaza o chefe do braço armado do Hamas, apesar do cessar-fogo",
-  "resumo": "O Exército israelense afirmou que um ataque aéreo na madrugada deste domingo contra um apartamento na Cidade de Gaza matou Nafez Sabih, comandante das Brigadas Al-Qassam; fontes ligadas ao Hamas confirmaram a morte à AFP. A agência palestina Wafa relatou ao menos quatro mortos no prédio, e o Hamas ainda não havia se manifestado oficialmente.",
+  "titulo": "Hamas confirma morte do chefe do braço armado e de outros três comandantes em ataque israelense em Gaza",
+  "resumo": "O grupo confirmou que Nafez Sabih, comandante das Brigadas Al-Qassam, morreu no bombardeio da madrugada deste domingo a um prédio residencial no bairro de Al-Daraj, na Cidade de Gaza, junto com os comandantes Malek Shubeir, Mustafa Ammar e Mahmoud al-Hosari. Fontes médicas contam seis mortos, entre eles duas crianças, e oito feridos; o Hamas responsabilizou Israel e advertiu para consequências.",
   "entenda": "O cessar-fogo em Gaza, mediado pelos Estados Unidos, está em vigor desde outubro do ano passado, mas as conversas sobre a segunda fase, que trata do desarmamento do Hamas e da desmilitarização do território, estão paradas. Israel defende que o desarmamento venha primeiro e tem mantido ataques contra lideranças do grupo durante a trégua; o Hamas e os mediadores propõem um processo em etapas, ligado à retirada das tropas israelenses e à reconstrução. Em nota conjunta, o premiê Benjamin Netanyahu e o ministro da Defesa, Israel Katz, disseram que Sabih tentava reconstruir a capacidade militar do grupo e atrapalhava o desarmamento, o que, segundo eles, viola os termos da trégua. Katz afirmou que a política continuará até o Hamas ser desmantelado.",
   "fatos": [
    "Sabih é o quinto chefe do braço armado do Hamas morto por Israel desde o início da guerra, em outubro de 2023; o antecessor, Mohammed Odeh, foi morto em maio",
    "Segundo Katz, as forças israelenses controlam cerca de 70% da Faixa de Gaza como \"zona de segurança\"",
-   "As autoridades de saúde de Gaza contabilizam 74.812 palestinos mortos e mais de 176 mil feridos desde 2023; a mídia palestina diz que uma criança de 6 anos está entre os mortos do ataque desta madrugada"
+   "As autoridades de saúde de Gaza contabilizam 74.812 palestinos mortos e mais de 176 mil feridos desde 2023; no ataque deste domingo, as vítimas incluem duas crianças, segundo fontes médicas"
   ],
   "fontes": [
    {
@@ -188,14 +188,14 @@
     "d": "vítimas e local"
    },
    {
-    "n": "SBS News",
-    "u": "https://news.sbs.co.kr/english/article.do?news_id=N1008879950",
-    "d": "impasse da trégua"
-   },
-   {
     "n": "TSF",
     "u": "https://www.tsf.pt/mundo/artigo/israel-anuncia-morte-do-chefe-militar-do-hamas-em-gaza/18156003",
     "d": "anúncio israelense"
+   },
+   {
+    "n": "Madhyamam",
+    "u": "https://madhyamamonline.com/world/israeli-strike-kills-hamas-military-chief-5-others-in-gaza-1579355",
+    "d": "confirmação do Hamas"
    }
   ]
  },
@@ -204,8 +204,32 @@
    "id": "politica",
    "nome": "Política",
    "cor": "--pol",
-   "nota": "Bolsonaro deixa hospital e Lula volta ao trabalho na segunda",
+   "nota": "Lula fala em live; Bolsonaro em casa após alta",
    "itens": [
+    {
+     "kicker": "Planalto",
+     "quando": "Hoje",
+     "titulo": "Em live com Janones, Lula diz estar livre de câncer de pele um dia após procedimentos em São Paulo",
+     "resumo": "Na transmissão das 11h, o presidente, de óculos escuros, recomendou protetor solar, atenção a manchas novas na pele e evitar o sol no início da tarde. No sábado, no Sírio-Libanês, ele retirou uma lesão basocelular do braço direito e fez cirurgia nas pálpebras inferiores; a live ocorre na véspera da apresentação da segunda fase do ajuste fiscal, prevista para segunda.",
+     "fontes": [
+      {
+       "n": "Metrópoles",
+       "u": "https://metropoles.com/brasil/apos-cirurgia-lula-alerta-sobre-cancer-de-pele-e-sugere-uso-de-protetor"
+      },
+      {
+       "n": "Gazeta do Povo",
+       "u": "https://www.gazetadopovo.com.br/republica/lula-retira-lesao-de-cancer-de-pele-no-braco-e-faz-cirurgia-nas-palpebras/"
+      },
+      {
+       "n": "BP Money",
+       "u": "https://bpmoney.com.br/politica/janones-lula-live-domingo-vespera-pacote-fiscal/"
+      },
+      {
+       "n": "InfoMoney",
+       "u": "https://www.infomoney.com.br/politica/janones-anuncia-que-lula-fara-transmissao-ao-vivo-neste-domingo-6/"
+      }
+     ]
+    },
     {
      "kicker": "Bolsonaro",
      "quando": "Ontem",
@@ -227,26 +251,6 @@
       {
        "n": "O Antagonista",
        "u": "https://oantagonista.com.br/brasil/bolsonaro-recebe-alta-apos-16-dias-internado/"
-      }
-     ]
-    },
-    {
-     "kicker": "Presidência",
-     "quando": "Ontem",
-     "titulo": "Lula retira lesão de pele do braço e faz cirurgia nas pálpebras; presidente faz live hoje às 11h",
-     "resumo": "No Hospital Sírio-Libanês, em São Paulo, o presidente teve retirada uma lesão basocelular do braço direito e passou por blefaroplastia nas pálpebras inferiores; segundo o boletim, sem intercorrências. Ele voltou a Brasília e deve retomar a agenda na segunda, mesmo dia previsto para o envio da PEC fiscal; neste domingo, faz transmissão ao vivo com o deputado André Janones.",
-     "fontes": [
-      {
-       "n": "Times Brasil",
-       "u": "https://timesbrasil.com.br/brasil/politica/lula-lesao-basocelular-braco-cirurgia-palpebras/"
-      },
-      {
-       "n": "Correio",
-       "u": "https://www.correio24horas.com.br/brasil/lula-passa-por-duas-cirurgias-em-sao-paulo-saiba-o-estado-de-saude-1226"
-      },
-      {
-       "n": "InfoMoney",
-       "u": "https://www.infomoney.com.br/politica/janones-anuncia-que-lula-fara-transmissao-ao-vivo-neste-domingo-6/"
       }
      ]
     },
@@ -293,6 +297,26 @@
      ]
     },
     {
+     "kicker": "Eleições",
+     "quando": "Hoje",
+     "titulo": "Sete municípios de quatro estados votam hoje para prefeito em eleições suplementares",
+     "resumo": "Conchas e Sarutaiá (SP), Buritis, Grupiara e Santo Antônio do Rio Abaixo (MG), Nova Olinda (MA) e São Miguel do Gostoso (RN) escolhem prefeito e vice após decisões da Justiça Eleitoral ou, em Conchas, da Câmara Municipal. São 14 chapas e 213 seções, com votação até as 17h; Grupiara tem candidatura única, e os eleitos governam até 2028.",
+     "foto": {
+      "src": "https://imagens.ebc.com.br/FMWsaOMussSbwsE4a4vrtXyMYEQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/09/24/_pin5556.jpg-9.jpg?itok=FAB186g_",
+      "credito": "Paulo Pinto/Agência Brasil (arquivo)"
+     },
+     "fontes": [
+      {
+       "n": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/sete-municipios-tem-eleicoes-suplementares-neste-domingo"
+      },
+      {
+       "n": "Parlamento PB",
+       "u": "https://parlamentopb.com.br/sete-municipios-tem-eleicoes-suplementares-neste-domingo/"
+      }
+     ]
+    },
+    {
      "kicker": "Eleição no Rio",
      "quando": "04/12",
      "titulo": "Zanin e Moraes votam para rejeitar o recurso do PSD que pede segundo turno entre Douglas Ruas e Eduardo Paes no Rio",
@@ -332,13 +356,13 @@
    "id": "economia",
    "nome": "Economia",
    "cor": "--eco",
-   "nota": "PEC fiscal na segunda e bitcoin no fundo do poço do medo",
+   "nota": "Semana começa com ajuste fiscal e termina com Copom",
    "itens": [
     {
      "kicker": "Contas públicas",
-     "quando": "Ontem",
-     "titulo": "PEC do ajuste fiscal, aprovada por Lula, deve chegar ao Senado amanhã e mira até R$ 80 bilhões em 2027",
-     "resumo": "Segundo relatos da imprensa, a proposta reúne corte de emendas parlamentares, limites a despesas obrigatórias quando a dívida atingir certos níveis e regras para gastos hoje fora do arcabouço; o Planalto diz que pisos de saúde e educação e benefícios sociais ficam de fora. Camilo Santana (PT-CE) deve relatar o texto, e a meta é aprová-lo antes da votação do Orçamento, em 17 de dezembro.",
+     "quando": "Hoje",
+     "titulo": "Segunda fase do ajuste fiscal deve ser apresentada amanhã e mira até R$ 80 bilhões em 2027",
+     "resumo": "A equipe econômica deve levar ao Congresso na segunda uma PEC e um projeto de lei; segundo relatos da imprensa, as medidas incluem corte de emendas e limites a despesas obrigatórias, com pisos de saúde e educação e benefícios sociais preservados, segundo o Planalto. A meta é aprovar o texto antes da votação do Orçamento, em 17 de dezembro, e parte da base governista resiste a novos cortes.",
      "lados": [
       {
        "quem": "Governo",
@@ -369,14 +393,22 @@
       {
        "n": "Congresso em Foco",
        "u": "https://www.congressoemfoco.com.br/noticia/131578/pacote-fiscal-atrai-criticas-da-esquerda-a-direita-no-congresso"
+      },
+      {
+       "n": "Gazeta do Povo",
+       "u": "https://www.gazetadopovo.com.br/republica/pt-racha-governo-rejeita-segunda-parte-ajuste-fiscal/"
+      },
+      {
+       "n": "BP Money",
+       "u": "https://bpmoney.com.br/politica/janones-lula-live-domingo-vespera-pacote-fiscal/"
       }
      ]
     },
     {
      "kicker": "Criptomoedas",
      "quando": "Hoje",
-     "titulo": "Bitcoin amanhece perto de US$ 44 mil e índice de medo do mercado cripto bate mínima histórica",
-     "resumo": "Na manhã deste domingo, a moeda era negociada a cerca de US$ 44 mil, ainda em queda de 1,2% em 24 horas e de quase 26% em sete dias, depois de tocar US$ 41 mil no sábado. O índice de medo e ganância da CoinMarketCap chegou a 2, o menor da série, e as liquidações de apostas alavancadas somaram US$ 4,34 bilhões no sábado, segundo a CoinGlass.",
+     "titulo": "Bitcoin segue perto de US$ 44 mil, com queda de cerca de 35% em um mês e medo recorde no mercado cripto",
+     "resumo": "A moeda era negociada por volta de US$ 44 mil neste domingo, em baixa de quase 26% em sete dias; o índice de medo e ganância da CoinMarketCap chegou a 2, o menor da série. Analistas citam o temor de que avanços em IA e computação quântica ameacem a criptografia da rede, embora não haja registro de falha de segurança no bitcoin.",
      "fontes": [
       {
        "n": "BitNotícias",
@@ -387,8 +419,8 @@
        "u": "https://bitbase.com/pt-BR/news/why-is-bitcoin-price-down-today-5"
       },
       {
-       "n": "SpaceMoney",
-       "u": "https://www.spacemoney.com.br/investimentos/bitcoin-hoje/ciclo-quatro-anos-bitcoin-piso-29-mil"
+       "n": "Diário do Grande ABC",
+       "u": "https://www.dgabc.com.br/Noticia/4372682/temor-sobre-ia-e-computacao-quantica-pressiona-bitcoin-que-cai-35-em-um-mes"
       }
      ]
     },
@@ -422,29 +454,33 @@
    "id": "brasil",
    "nome": "Brasil",
    "cor": "--bra",
-   "nota": "Domingo ainda de temporais e praia cercada para Shakira",
+   "nota": "Alerta de tempestade em SP e praia cercada para Shakira",
    "itens": [
     {
      "kicker": "Clima",
      "quando": "Hoje",
-     "titulo": "Domingo segue com risco de temporais no Sudeste e no Centro-Oeste; Cuiabá volta a ter ruas alagadas",
-     "resumo": "A Defesa Civil de São Paulo mantém alerta até este domingo para chuva forte, ventos e granizo, e o Inmet chegou a ter 221 avisos em 19 estados e no DF no sábado, com nível de perigo em boa parte de SP, RJ e MG. Em Mato Grosso, depois de alagamentos em avenidas de Cuiabá no sábado, 141 municípios estão sob aviso de tempestade até a noite; o Sul deve ter nova instabilidade entre hoje e segunda.",
+     "titulo": "Inmet põe 160 cidades paulistas em alerta de perigo para tempestade, com ventos de até 100 km/h",
+     "resumo": "O aviso vale para este domingo em boa parte de São Paulo, no norte e centro do Paraná, no sul de Minas e no sudoeste do Rio, com chuva de até 100 mm, granizo e risco de falta de energia; entre sábado e segunda, o acumulado pode passar de 140 mm na divisa de SP com MG. A Defesa Civil paulista contabiliza 15 mortes ligadas às chuvas no estado desde 15 de outubro.",
      "foto": {
-      "src": "https://imagens.ebc.com.br/mkkkb_6IiPWVr4nQg-p5WTqirag=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/tnrgo_abr_130220193111.jpg?itok=zxp2ihDE",
-      "credito": "Tânia Rêgo/Agência Brasil (arquivo)"
+      "src": "https://imagens.ebc.com.br/wNnnzyC7JkI2YcG_16cHKZZ5o_M=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/11/06/chuva_sp_tarde_19.jpg?itok=SfsroZmT",
+      "credito": "Paulo Pinto/Agência Brasil (arquivo)"
      },
      "fontes": [
       {
-       "n": "Agência SP",
-       "u": "https://www.agenciasp.sp.gov.br/defesa-civil/temperaturas-amenas-e-chuvas-persistentes-marcam-o-primeiro-fim-de-semana-de-dezembro-em-sao-paulo/"
+       "n": "CNN Brasil",
+       "u": "https://cnnbrasil.com.br/nacional/sudeste/sp/inmet-emite-alerta-para-tempestade-e-ventos-de-ate-100-km-h-em-sp"
       },
       {
-       "n": "Mix Vale",
-       "u": "https://www.mixvale.com.br/2026/12/05/alerta-do-inmet-coloca-19-estados-e-o-df-sob-risco-de-tempestade-com-ventos-de-100-km-h-e-granizo/"
+       "n": "O Tempo",
+       "u": "https://www.otempo.com.br/tempo/2026/12/6/alerta-laranja-de-chuvas-em-presidente-prudente-ventos-de-100-km-h-e-risco-de-apagao-diz-inmet"
       },
       {
-       "n": "JB News",
-       "u": "https://jbnews.com.br/apos-alagamentos-em-cuiaba-inmet-alerta-para-tempestades-em-141-municipios-de-mt-neste-domingo/"
+       "n": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/sp-esta-em-alerta-para-chuvas-ate-domingo-com-risco-de-deslizamentos"
+      },
+      {
+       "n": "Correio do Estado",
+       "u": "https://correiodoestado.com.br/cidades/2026/12/06/alerta-de-tempestade-e-maxima-de-31c-em-campo-grande-neste-domingo.html"
       }
      ]
     },
@@ -526,11 +562,55 @@
    "id": "mundo",
    "nome": "Mundo",
    "cor": "--int",
-   "nota": "Morte de chefe do Hamas, Ormuz em chamas e Gâmbia apura",
+   "nota": "Ofensiva russa, apuração na Gâmbia e tensão em Ormuz",
    "itens": [
     {
-     "kicker": "Irã",
+     "kicker": "Guerra na Ucrânia",
      "quando": "Hoje",
+     "titulo": "Zelensky diz que ataques russos feriram 29 em Zaporíjia e acusa Moscou de preparar ofensiva contra a rede elétrica",
+     "resumo": "Segundo o presidente ucraniano, bombas aéreas atingiram prédios residenciais e drones acertaram uma biblioteca infantil, uma ferrovia e a hidrelétrica do Dnipro; em Kramatorsk, dois civis morreram. Na madrugada, usinas e subestações foram atingidas em Kiev, Dnipro, Kharkiv e Sumy; o Kremlin nega atacar civis e questiona a participação de França e Reino Unido em novas negociações.",
+     "fontes": [
+      {
+       "n": "O Liberal (Estadão Conteúdo)",
+       "u": "https://www.oliberal.com/mundo/ataques-russos-deixam-29-feridos-em-zaporizhzhia-moscou-deve-fazer-novas-ofensivas-1.1201733"
+      },
+      {
+       "n": "Jovem Pan",
+       "u": "https://jovempan.com.br/mundo/ataque-russo-deixa-cinco-feridos-perto-de-arvore-de-natal-na-ucrania/"
+      },
+      {
+       "n": "Terra (Reuters)",
+       "u": "https://www.terra.com.br/noticias/mundo/pelo-menos-12-pessoas-morrem-em-ataques-russos-a-ucrania,36cc7cad8c9addff4775c4d67f18ae0fb1o35etc.html"
+      }
+     ]
+    },
+    {
+     "kicker": "África",
+     "quando": "Hoje",
+     "titulo": "Barrow lidera com cerca de 50% após 34 dos 53 distritos apurados na Gâmbia",
+     "resumo": "O presidente Adama Barrow, que busca o terceiro mandato, tinha pouco menos de 50%, contra cerca de 28% de Ousainou Darboe, 10,5% do independente Almameh Gibba e quase 10% de Talib Bensouda; a disputa é em turno único. A comissão eleitoral ainda não anunciou o total nacional, e a missão de observadores da União Europeia apresenta a primeira avaliação na segunda.",
+     "fontes": [
+      {
+       "n": "Rio Times",
+       "u": "https://riotimesonline.com/gambia-barrow-leads-count-third-term-bid"
+      },
+      {
+       "n": "3News",
+       "u": "https://3news.com/news/world/gambia-presidential-election-barrow-results"
+      },
+      {
+       "n": "N Globe News",
+       "u": "https://nglobenews.com/en/article/gambia-presidential-election-barrow-early-lead-2026-12-06"
+      },
+      {
+       "n": "Afreeque",
+       "u": "https://afreeque.com/en/news/gambia-election-barrow-falls-to-38-6-in-banjul"
+      }
+     ]
+    },
+    {
+     "kicker": "Irã",
+     "quando": "Ontem",
      "titulo": "Irã diz que cinco petroleiros pegaram fogo perto de Ormuz; EUA afirmam que rota está livre de minas",
      "resumo": "Segundo a Guarda Revolucionária, os navios usavam uma rota não autorizada, com localização desligada, e sofreram explosões na noite de sábado; não há informação sobre vítimas, e a versão não foi verificada de forma independente. O Comando Central dos EUA diz que mais de 4 mil navios cruzaram o estreito sob escolta nos últimos meses; no Fórum de Doha, o chanceler Abbas Araghchi afirmou que só uma solução negociada encerra a guerra.",
      "lados": [
@@ -555,50 +635,22 @@
       {
        "n": "Terra Brasil Notícias",
        "u": "https://terrabrasilnoticias.com/2026/12/ira-diz-ter-apreendido-embarcacao-nao-tripulada-dos-eua-apos-queda-de-f-16-proximo-a-ormuz/"
+      },
+      {
+       "n": "Notícias ao Minuto (Lusa)",
+       "u": "https://www.noticiasaominuto.com/mundo/3095151/irao-cinco-petroleiros-atingidos-em-ormuz-guarda-revolucionaria"
       }
      ]
     },
     {
-     "kicker": "África",
+     "kicker": "Congo",
      "quando": "Hoje",
-     "titulo": "Barrow lidera apuração parcial na Gâmbia e resultado oficial é esperado para hoje",
-     "resumo": "Com cerca de 19% dos votos contados, o presidente Adama Barrow, que busca o terceiro mandato, tinha 49%, contra 30% de Ousainou Darboe e 15% de Talib Bensouda. Nos primeiros distritos, em Banjul, o desempenho de Barrow ficou bem abaixo do de 2021, e só o presidente da comissão eleitoral pode anunciar o resultado oficial.",
+     "titulo": "Dois trabalhadores que levavam suprimentos contra o ebola morrem em ataque armado no Congo, diz OMS",
+     "resumo": "Eles prestavam serviço a uma empresa de logística contratada pela OMS e foram atacados num posto de controle entre Kivu do Norte e Ituri, área que concentra a maior parte dos novos casos. O surto, o mais grave da história do país, é causado pela cepa Bundibugyo, sem vacina aprovada; Quênia e Nigéria também registram casos.",
      "fontes": [
       {
-       "n": "N Globe News",
-       "u": "https://nglobenews.com/en/article/gambia-presidential-election-barrow-early-lead-2026-12-06"
-      },
-      {
-       "n": "Afreeque",
-       "u": "https://afreeque.com/en/news/gambia-election-barrow-falls-to-38-6-in-banjul"
-      },
-      {
-       "n": "News Ghana",
-       "u": "https://newsghana.com.gh/gambia-election-barrow-leads-after-eight-of-53-constituencies/"
-      }
-     ]
-    },
-    {
-     "kicker": "Guerra na Ucrânia",
-     "quando": "Ontem",
-     "titulo": "Ataques russos matam ao menos 12 na Ucrânia e atingem a hidrelétrica de Kaniv; Europa pede retomada das negociações",
-     "resumo": "Seis mortes foram registradas na região de Zaporíjia, e houve vítimas também em Rivne, Izium e Kiev; mísseis balísticos atingiram a usina no rio Dnipro, cuja barragem, única travessia da cidade, foi fechada. Na sexta, UE, Otan, Ucrânia e cinco países europeus pediram novas conversas com russos e americanos; o Kremlin questionou a participação de França e Reino Unido e nega atacar civis.",
-     "fontes": [
-      {
-       "n": "Terra (Reuters)",
-       "u": "https://www.terra.com.br/noticias/mundo/pelo-menos-12-pessoas-morrem-em-ataques-russos-a-ucrania,36cc7cad8c9addff4775c4d67f18ae0fb1o35etc.html"
-      },
-      {
-       "n": "France 24",
-       "u": "https://france24.com/es/europa/20261205-al-menos-12-muertos-en-ataques-a%C3%A9reos-rusos-en-ucrania-europa-presiona-para-reanudar-los-di%C3%A1logos"
-      },
-      {
-       "n": "Transmissão Política (AFP)",
-       "u": "https://transmissaopolitica.com.br/politica-internacional/2026/12/05/russia-ucrania-ataques-negociacoes-paz/"
-      },
-      {
-       "n": "DNoticias (Lusa)",
-       "u": "https://www.dnoticias.pt/2026/12/5/515314-pelo-menos-oito-mortos-em-ataques-russos-ao-territorio-ucraniano/"
+       "n": "Juruá 24 Horas (Reuters)",
+       "u": "https://jurua24horas.com/noticia/trabalhadores-de-centro-de-ebola-sao-atacados-e-morrem-no-congo-diz-oms"
       }
      ]
     },
@@ -621,30 +673,6 @@
        "u": "https://www.cbsnews.com/news/trump-mike-waltz-white-house-press-secretary/"
       }
      ]
-    },
-    {
-     "kicker": "Estados Unidos",
-     "quando": "Ontem",
-     "titulo": "EUA executam por fuzilamento o autor do massacre de Fort Hood, no primeiro caso da Justiça Militar desde 1945",
-     "resumo": "O ex-major Nidal Hasan, de 56 anos, que matou 13 pessoas na base do Texas em 2009, teve a morte confirmada às 13h17 locais (16h17 em Brasília), diante de 55 sobreviventes e parentes de vítimas. O pelotão teve 14 militares voluntários; o governo chegou a cogitar transmitir a execução pela internet, mas desistiu após críticas.",
-     "fontes": [
-      {
-       "n": "Gazeta do Povo",
-       "u": "https://www.gazetadopovo.com.br/mundo/eua-fuzilamento-militar-nidal-hasan-fort-hood/"
-      },
-      {
-       "n": "Diário do Nordeste",
-       "u": "https://diariodonordeste.verdesmares.com.br/ultima-hora/mundo/quem-foi-nidal-hasan-militar-executado-por-fuzilamento-nos-eua-pela-primeira-vez-desde-a-2-guerra-1.3810115"
-      },
-      {
-       "n": "ICL Notícias",
-       "u": "https://iclnoticias.com.br/eua-fuzilam-ex-major-na-primeria-execucao/"
-      },
-      {
-       "n": "Observador",
-       "u": "https://observador.pt/especiais/major-do-exercito-dos-eua-e-o-primeiro-fuzilado-em-80-anos-quem-e-nidal-hasan"
-      }
-     ]
     }
    ]
   },
@@ -652,13 +680,13 @@
    "id": "esporte",
    "nome": "Esporte",
    "cor": "--esp",
-   "nota": "Dia de final da Copa do Brasil e fim da F1",
+   "nota": "Verstappen fecha a F1 vencendo; à tarde, final da Copa do Brasil",
    "itens": [
     {
      "kicker": "Copa do Brasil",
      "quando": "Hoje",
-     "titulo": "Palmeiras e Grêmio decidem a Copa do Brasil às 16h em Brasília, em jogo único e com estádio lotado",
-     "resumo": "Pela primeira vez a final é disputada em partida única, no Mané Garrincha, com ingressos esgotados. O Palmeiras de Abel Ferreira, campeão da Libertadores em 28 de novembro, busca o terceiro título do ano; o Grêmio de Renato Gaúcho tenta a sexta Copa do Brasil, o que o igualaria ao Cruzeiro. O campeão recebe R$ 78 milhões pela conquista.",
+     "titulo": "Palmeiras e Grêmio decidem a Copa do Brasil às 16h no Mané Garrincha, com Piquerez fora do time titular",
+     "resumo": "Pela primeira vez a final é em jogo único, com estádio lotado e arbitragem de Bruno Arleu usando câmera corporal. O Palmeiras de Abel Ferreira, campeão da Libertadores em 28 de novembro, deve ter Andreas Pereira e Vitor Roque no banco; o Grêmio de Renato Gaúcho conta com a volta de Wallace e busca o sexto título, que o igualaria ao Cruzeiro. O campeão recebe R$ 78 milhões.",
      "fontes": [
       {
        "n": "Metrópoles",
@@ -669,36 +697,36 @@
        "u": "https://www.lance.com.br/onde-assistir/gremio-x-palmeiras-horario-e-onde-assistir-a-final-da-copa-do-brasil.html"
       },
       {
-       "n": "Revista Oeste",
-       "u": "https://revistaoeste.com/esporte/palmeiras-premiacao-final-copa-do-brasil-2026/"
+       "n": "CNN Brasil",
+       "u": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-brasil/final-da-copa-do-brasil-veja-as-provaveis-escalacoes-de-gremio-e-palmeiras/"
       },
       {
-       "n": "Futebol Interior",
-       "u": "https://www.futebolinterior.com.br/gremio-e-palmeiras-ingressos-esgotados/"
+       "n": "Folha PE",
+       "u": "https://www.folhape.com.br/esportes/palmeiras-x-gremio-confira-escalacoes-e-onde-assistir-final-da-copa/527958/"
       }
      ]
     },
     {
      "kicker": "Fórmula 1",
      "quando": "Hoje",
-     "titulo": "GP de Abu Dhabi fecha a temporada da F1 às 10h, com Hadjar na pole e Bortoleto largando em 16º",
-     "resumo": "Isack Hadjar marcou 1min23s956, 0s117 à frente de Kimi Antonelli; George Russell, Max Verstappen, Oscar Piastri e Lewis Hamilton completam as seis primeiras posições. O carro de Gabriel Bortoleto parou no Q2 com falha hidráulica e provocou bandeira vermelha.",
+     "titulo": "Verstappen passa Piastri na penúltima volta e vence o GP de Abu Dhabi; Bortoleto abandona",
+     "resumo": "O holandês era quarto a dez voltas do fim e fez três ultrapassagens para vencer a última corrida do ano, à frente de Oscar Piastri e do campeão Kimi Antonelli; o pole Isack Hadjar perdeu a liderança na largada e terminou em oitavo. Gabriel Bortoleto parou o carro na pista na volta 38, e Rafa Câmara, que largou em 18º, chegou em 15º; Lando Norris, quarto, é investigado por ganhar vantagem fora da pista.",
      "fontes": [
       {
-       "n": "Gazeta Esportiva",
-       "u": "https://www.gazetaesportiva.com/motor/formula-1/hadjar-primeira-pole-gp-abu-dhabi/"
-      },
-      {
-       "n": "Grande Prêmio",
-       "u": "https://grandepremio.com/br/f1/hadjar-surpreende-e-leva-pole-do-gp-de-abu-dhabi-da-f1-bortoleto-quebra/"
-      },
-      {
-       "n": "F1Mania",
-       "u": "https://www.f1mania.net/f1/f1-hadjar-voa-na-classificacao-e-conquista-primeira-pole-da-carreira-no-gp-de-abu-dhabi/"
-      },
-      {
        "n": "Lance!",
-       "u": "https://www.lance.com.br/formula-1/ao-vivo-siga-a-classificacao-do-gp-de-abu-dhabi-ultima-etapa-da-f1.html"
+       "u": "https://www.lance.com.br/formula-1/verstappen-vence-ultimo-gp-da-f1-em-2026-bortoleto-abandona-e-camara-e-15o.html"
+      },
+      {
+       "n": "Sky Sports",
+       "u": "https://www.skysports.com/f1/news/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli"
+      },
+      {
+       "n": "Terra",
+       "u": "https://www.terra.com.br/esportes/automobilismo/formula1/f1-max-verstappen-vence-o-gp-de-abu-dhabi-2026-bortoleto-abandona-e-camara-e-15,5a80dab90d81fc83be6ea523df0a5a43rqhmumoq.html"
+      },
+      {
+       "n": "Gazeta Esportiva",
+       "u": "https://www.gazetaesportiva.com/motor/formula-1/bortoleto-abandona-e-camara-e-15o-no-gp-de-abu-dhabi-vencido-por-verstappen-veja-classificacao-final/"
       }
      ]
     },
@@ -764,7 +792,7 @@
    "id": "saude",
    "nome": "Saúde",
    "cor": "--sau",
-   "nota": "Fumaça adoece Santarém",
+   "nota": "Fumaça adoece Santarém e Dezembro Laranja",
    "itens": [
     {
      "kicker": "Queimadas",
@@ -868,30 +896,6 @@
      ]
     },
     {
-     "kicker": "Medicina",
-     "quando": "04/12",
-     "titulo": "Inep divulga os resultados individuais do Enamed, que passa a ser exigido para o registro de novos médicos",
-     "resumo": "As notas estão no Sistema Enamed; estudantes do 4º ano recebem o boletim a partir de 12 de janeiro. Pela lei sancionada em novembro, quem entrou em medicina a partir de junho de 2026 precisará atingir o desempenho mínimo para exercer a profissão, e o resultado poderá ser usado no acesso à residência e no lugar da prova teórica do Revalida.",
-     "foto": {
-      "src": "fotos/enamed.jpg",
-      "credito": "Marcelo Camargo/Agência Brasil (arquivo)"
-     },
-     "fontes": [
-      {
-       "n": "CNN Brasil",
-       "u": "https://www.cnnbrasil.com.br/educacao/inep-divulga-resultados-do-enamed-nesta-sexta-feira-4-veja-o-que-muda/"
-      },
-      {
-       "n": "O Tempo",
-       "u": "https://www.otempo.com.br/educacao/2026/12/4/nota-do-enem-da-medicina-ja-esta-no-ar-veja-como-consultar-e-quem-fica-fora-da-residencia"
-      },
-      {
-       "n": "Agência Brasil",
-       "u": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/enamed-2026-resultados-individuais-serao-divulgados-nesta-sexta"
-      }
-     ]
-    },
-    {
      "kicker": "Enem",
      "quando": "27/11",
      "titulo": "Reaplicação do Enem será em 15 e 16 de dezembro para quem teve o pedido aceito; notas saem em 18 de janeiro",
@@ -972,22 +976,14 @@
      ]
     },
     {
-     "kicker": "Mercado de tecnologia",
+     "kicker": "Cibersegurança",
      "quando": "04/12",
-     "titulo": "Nvidia perde prazo de relatório à SEC e admite falhas de controle interno em meio a investigação sobre Jensen Huang",
-     "resumo": "É a primeira vez desde 2006 que a empresa atrasa o formulário trimestral; o conselho apura desde novembro se a relação do presidente-executivo com uma ex-executiva da fornecedora Megaspeed violou leis ou regras internas, além de possíveis falhas no controle de exportações. As ações caíram quase 8% na sexta e acumularam queda de 25% em novembro.",
+     "titulo": "Tentativas de ataque a sistemas de inteligência artificial sobem quase 800% em 2026, segundo a AWS",
+     "resumo": "Os dados da rede de sensores-isca da Amazon mostram que as investidas contra sistemas de IA passaram de cerca de 680 mil no primeiro trimestre para 6,2 milhões no terceiro, enquanto em outras tecnologias a alta foi de cerca de 80%. A empresa registrou um agente autônomo que executou 94 ações de invasão em menos de 13 minutos.",
      "fontes": [
       {
-       "n": "Exame",
-       "u": "https://exame.com/invest/mercados/nvidia-atrasa-relatorio-trimestral-em-meio-a-investigacao-sobre-jensen-huang/"
-      },
-      {
-       "n": "Yahoo Finance",
-       "u": "https://sg.finance.yahoo.com/news/nvidia-delays-sec-filing-jensen-225026243.html"
-      },
-      {
-       "n": "Seu Dinheiro",
-       "u": "https://www.seudinheiro.com/2026/bolsa-dolar/wall-street-4-12-26-lils/"
+       "n": "CNN Brasil",
+       "u": "https://cnnbrasil.com.br/economia/money/inteligencia-artificial/ataques-a-sistemas-de-inteligencia-artificial-sobem-800-em-2026"
       }
      ]
     }
@@ -997,8 +993,32 @@
    "id": "cultura",
    "nome": "Cultura e entretenimento",
    "cor": "--cul",
-   "nota": "Adeus à enfermeira de Chicago Med e último dia de CCXP",
+   "nota": "Último dia de CCXP e adeus à atriz de Chicago Med",
    "itens": [
+    {
+     "kicker": "CCXP26",
+     "quando": "Hoje",
+     "titulo": "CCXP26 termina hoje com Christopher Lloyd, painel de Avenida Brasil 2 e a série de Harry Potter",
+     "resumo": "O último dia no São Paulo Expo tem Christopher Lloyd às 12h30, a Globo às 15h15 com os bastidores de Avenida Brasil 2 e da cinebiografia de Marta, Emicida em painel da Crunchyroll e a equipe da série Harry Potter, da HBO Max, às 18h30. No sábado, o evento teve Samuel L. Jackson, Jake Gyllenhaal, Alok e o elenco de Percy Jackson.",
+     "fontes": [
+      {
+       "n": "Terra",
+       "u": "https://www.terra.com.br/diversao/entre-telas/ccxp/ccxp-2026-neste-domingo-globo-detalha-avenida-brasil-2-e-mais,90c9fb8ed4fc9aca0bdb2c0aa806f674f4xwfnw3.html"
+      },
+      {
+       "n": "RD1",
+       "u": "https://rd1.com.br/globo-leva-avenida-brasil-2-ao-painel-de-domingo-612-da-ccxp26/"
+      },
+      {
+       "n": "OFuxico",
+       "u": "https://ofuxico.com.br/cinema-e-serie/ccxp26-percy-jackson-alok-gloria-groove-e-jensen-ackles-animaram-o-dia/"
+      },
+      {
+       "n": "Band",
+       "u": "https://www.band.com.br/entretenimento/filmes-e-series/ccxp-2026-veja-os-famosos-que-movimentam-o-evento-neste-fim-de-semana"
+      }
+     ]
+    },
     {
      "kicker": "Morte",
      "quando": "Ontem",
@@ -1020,26 +1040,14 @@
      ]
     },
     {
-     "kicker": "CCXP26",
-     "quando": "Hoje",
-     "titulo": "CCXP26 termina hoje com painel de Avenida Brasil 2, depois de sábado com Samuel L. Jackson, Alok e Percy Jackson",
-     "resumo": "No sábado, o Prime Video levou Jake Gyllenhaal e Jensen Ackles e anunciou datas de Matador de Aluguel 2 e Vought: A Origem, e o Paramount+ estreou Samuel L. Jackson no evento. Também foram revelados o elenco da versão brasileira de Hadestown e a novela Paraíso Perdido, da Globo, prevista para 2027.",
+     "kicker": "Música gaúcha",
+     "quando": "Ontem",
+     "titulo": "Trovador e compositor João Maciel morre em acidente na BR-285, nas Missões gaúchas",
+     "resumo": "O carro que ele dirigia bateu de frente com outro veículo na madrugada, entre São Luiz Gonzaga e Santo Antônio das Missões. Natural de Bossoroca, ele ajudou a criar o Festival de Trovas e Pajadas Jayme Caetano Braun e foi professor na cidade.",
      "fontes": [
       {
-       "n": "OFuxico",
-       "u": "https://ofuxico.com.br/cinema-e-serie/ccxp26-percy-jackson-alok-gloria-groove-e-jensen-ackles-animaram-o-dia/"
-      },
-      {
-       "n": "Band",
-       "u": "https://www.band.com.br/entretenimento/filmes-e-series/ccxp-2026-veja-os-famosos-que-movimentam-o-evento-neste-fim-de-semana"
-      },
-      {
-       "n": "Portal da TV",
-       "u": "https://portaldatv.com.br/globoplay-painel-ccxp26-series-2027/"
-      },
-      {
-       "n": "Jornal do Tocantins",
-       "u": "https://www.jornaldotocantins.com.br/magazine/tv-globo-vai-antecipar-novidades-de-avenida-brasil-2-durante-a-ccxp26-1.3488351"
+       "n": "Mix Vale",
+       "u": "https://www.mixvale.com.br/2026/12/05/tres-acidentes-na-br-285-deixam-3-mortos-e-um-deles-mata-cantor-joao-maciel/"
       }
      ]
     },
@@ -1064,18 +1072,6 @@
       {
        "n": "O Povo",
        "u": "https://www.opovo.com.br/noticias/brasil/2026/12/05/tv-brasil-transmite-ao-vivo-31-edicao-do-trem-do-samba-neste-sabado.html"
-      }
-     ]
-    },
-    {
-     "kicker": "Música gaúcha",
-     "quando": "Ontem",
-     "titulo": "Trovador e compositor João Maciel morre em acidente na BR-285, nas Missões gaúchas",
-     "resumo": "O carro que ele dirigia bateu de frente com outro veículo na madrugada, entre São Luiz Gonzaga e Santo Antônio das Missões. Natural de Bossoroca, ele ajudou a criar o Festival de Trovas e Pajadas Jayme Caetano Braun e foi professor na cidade.",
-     "fontes": [
-      {
-       "n": "Mix Vale",
-       "u": "https://www.mixvale.com.br/2026/12/05/tres-acidentes-na-br-285-deixam-3-mortos-e-um-deles-mata-cantor-joao-maciel/"
       }
      ]
     },
